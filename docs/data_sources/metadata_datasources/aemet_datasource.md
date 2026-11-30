@@ -27,7 +27,9 @@ AEMET is also the source of the **HARMONIE-AROME** forecast, which the SmartFlow
 
 Scheduled jobs collect the data every **10 minutes** and publish them as NGSI-LD entities through the connector of the provider:
 
-- `/ngsi-ld/v1/entities`: current state.
-- `/temporal/entities`: historical series.
+- Current state (Orion-LD): `https://apisix-aemet.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities`
+- Historical series (TimescaleDB, through Mintaka): `https://apisix-aemet.pgtec-vrain-dataspace.eu/temporal/entities`
+
+To query them you need to know the NGSI-LD API: see the [query examples](../../DataSpace/participants_and_services.md#querying-the-data).
 
 See [Real Time Data](../../pipeline/real_time_data_flow/index.md) for the flow and [Data transaction](../../DataSpace/verifiable_credentials.md) for an example of access.

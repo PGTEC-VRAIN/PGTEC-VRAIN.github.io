@@ -1,4 +1,6 @@
 ---
+hide:
+  - toc
 title: FDSC Dashboard
 ---
 
@@ -43,7 +45,7 @@ La vista **Registro de uso** muestra quién usa los servicios, en dos pestañas:
 La pestaña **Pedidos**:
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/dashboard_usage_orders.png" alt="Vista Registro de uso del FDSC Dashboard con los pedidos" width="900" height="auto">
+<img src="../../../assets/images/dataspace/dashboard_usage_orders.png" alt="Vista Registro de uso del FDSC Dashboard con los pedidos" width="100%" height="auto">
 </div>
 
 En cada acceso, la identidad de quien llama procede del **token de acceso** que recibió APISIX: nombre de usuario, roles, organización (`did:web`) y tipo de credencial. Para ello, el formato de registro de la pasarela se amplía con el contenido (nunca la firma) del JWT. En el registro solo se guarda el contenido, y el token en sí no se almacena nunca.

@@ -1,0 +1,13 @@
+{#- Language selector shown as two flags (overrides the theme's dropdown) -#}
+<nav class="pg-lang" aria-label="{{ lang.t('select.language') }}">
+  {% for alt in config.extra.alternate %}
+    <a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}" lang="{{ alt.lang }}" title="{{ alt.name }}" aria-label="{{ alt.name }}"
+       class="pg-lang__item{% if alt.lang == config.theme.language %} pg-lang__item--active{% endif %}">
+      {% if alt.lang == "es" %}
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#aa151b" d="M0 0h30v20H0z"/><path fill="#f1bf00" d="M0 5h30v10H0z"/></svg>
+      {% else %}
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 20M30 0L0 20"/><path stroke="#c8102e" stroke-width="1.6" d="M0 0l30 20M30 0L0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg>
+      {% endif %}
+    </a>
+  {% endfor %}
+</nav>

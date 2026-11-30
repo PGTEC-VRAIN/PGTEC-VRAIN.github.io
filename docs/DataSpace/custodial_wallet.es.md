@@ -8,6 +8,14 @@ Una cartera de credenciales verificables en el móvil es la forma estándar de e
 
 El Marketplace y los portales de servicios como TETIS, Water4Cast, Hidris y Nowcast ofrecen ambos modos: cartera (código QR) y certificado digital.
 
+## Tu cartera
+
+La cartera custodiada está en [wallet.pgtec-vrain-dataspace.eu](https://wallet.pgtec-vrain-dataspace.eu/). Tras identificarte con tu certificado, ves tus credenciales, puedes renovarlas y pedir otras nuevas a una organización. Los datos personales de la captura están difuminados:
+
+<div style="text-align: center;">
+<img src="../../../assets/images/dataspace/custodial_wallet.png" alt="Cartera custodiada con las credenciales de un usuario" width="627" height="auto">
+</div>
+
 ## Cómo funciona
 
 1. El usuario abre el acceso del servicio y elige **certificado digital**.

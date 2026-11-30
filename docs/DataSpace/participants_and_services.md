@@ -10,6 +10,8 @@ Hostnames follow the convention `<component>-<participant>.pgtec-vrain-dataspace
 
 ## Participants
 
+<div class="nowrap-first" markdown>
+
 | Participant | Organisation | Main role | Namespace |
 |---|---|---|---|
 | `iiama` | Instituto de Ingeniería del Agua y Medio Ambiente, UPV | Service provider (hydrological models and dashboards) | `iiama` |
@@ -22,24 +24,77 @@ Hostnames follow the convention `<component>-<participant>.pgtec-vrain-dataspace
 | *Trust Anchor* | TIR / TIL | Shared service | `trust-anchor` |
 | *Onboarding* | Membership portal | Shared service | `onboarding` |
 
+</div>
+
 !!! note "Namespace of VRAIN"
 
     VRAIN's namespace is `vrain-pgtec` because `vrain` is already used by another data space in the same cluster.
 
 ## Data providers
 
-AEMET, AVAMET and CHJ each run a connector plus a **real-time layer** (Airflow, Orion-LD, Mintaka, TimescaleDB). Airflow DAGs ingest the source every **10 minutes** and publish the data as NGSI-LD entities ([Data Flow](../pipeline/index.md), [Smart Data Models](../SmartDataModels/index.md)). Each offer exposes two endpoints behind the provider's APISIX gateway:
+AEMET, AVAMET and CHJ each run a connector plus a **real-time layer** (Airflow, Orion-LD, Mintaka, TimescaleDB). Airflow DAGs ingest the source every **10 minutes** and publish the data as NGSI-LD entities ([Data Flow](../pipeline/index.md), [Smart Data Models](../SmartDataModels/index.md)). Each offer exposes two endpoints behind the provider's APISIX gateway.
 
-- `/ngsi-ld/v1/entities`: current state (Orion-LD).
-- `/temporal/entities`: historical series (Mintaka).
-
-| Provider | Offer | Source | Gateway |
-|---|---|---|---|
-| AEMET | Weather observations of AEMET stations in the Comunitat Valenciana, real time and history | AEMET OpenData | `apisix-aemet.pgtec-vrain-dataspace.eu` |
-| AVAMET | Observations of the AVAMET station network, the densest in the region | AVAMET | `apisix-avamet.pgtec-vrain-dataspace.eu` |
-| CHJ | SAIH Júcar: gauging stations, reservoirs and rain gauges, real time and history | SAIH of the Confederación Hidrográfica del Júcar | `apisix-chj.pgtec-vrain-dataspace.eu` |
+| Provider | Offer | Source |
+|---|---|---|
+| AEMET | Weather observations of AEMET stations in the Comunitat Valenciana, real time and history | AEMET OpenData |
+| AVAMET | Observations of the AVAMET station network, the densest in the region | AVAMET |
+| CHJ | SAIH Júcar: gauging stations, reservoirs and rain gauges, real time and history | SAIH of the Confederación Hidrográfica del Júcar |
 
 For these providers a single policy covers both endpoints and filters by **entity type** (for instance `WeatherStation`) rather than by path.
+
+### Endpoints
+
+**Current data**, from the Orion-LD context broker:
+
+```text
+https://apisix-aemet.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities
+https://apisix-avamet.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities
+https://apisix-chj.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities
+```
+
+**Historical data**, stored in TimescaleDB and queried through Mintaka:
+
+```text
+https://apisix-aemet.pgtec-vrain-dataspace.eu/temporal/entities
+https://apisix-avamet.pgtec-vrain-dataspace.eu/temporal/entities
+https://apisix-chj.pgtec-vrain-dataspace.eu/temporal/entities
+```
+
+### Querying the data { #querying-the-data }
+
+!!! tip "You need to know NGSI-LD"
+
+    These endpoints follow the **NGSI-LD** standard. To build your requests you need to know its API and data model (entities, properties, `@context`, query and temporal query parameters): see the [ETSI NGSI-LD API specification](https://www.etsi.org/deliver/etsi_gs/CIM/001_099/009/01.06.01_60/gs_CIM009v010601p.pdf).
+
+    Every request also needs an access token in the `Authorization` header. [Data transaction](verifiable_credentials.md) explains how to obtain it.
+
+Current precipitation and position of the AEMET stations:
+
+```bash
+curl -G 'https://apisix-aemet.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities' \
+  -H "Authorization: Bearer $ACCESS_TOKEN" \
+  -H 'Accept: application/ld+json' \
+  -H 'Link: <https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context-v1.8.jsonld>; rel="http://www.w3.org/ns/json-ld#context"; type="application/ld+json"' \
+  --data-urlencode 'type=WeatherStation' \
+  --data-urlencode 'idPattern=^urn:ngsi-ld:WeatherObserved:AEMET:.*' \
+  --data-urlencode 'attrs=precipitation,latitude,longitude' | jq
+```
+
+Observations of the AEMET stations between two instants:
+
+```bash
+curl -G 'https://apisix-aemet.pgtec-vrain-dataspace.eu/temporal/entities' \
+  -H "Authorization: Bearer $ACCESS_TOKEN" \
+  -H 'Accept: application/ld+json' \
+  -H 'Link: <https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld>; rel="http://www.w3.org/ns/json-ld#context"; type="application/ld+json"' \
+  --data-urlencode 'type=WeatherStation' \
+  --data-urlencode 'idPattern=^urn:ngsi-ld:WeatherObserved:AEMET:.*' \
+  --data-urlencode 'timerel=between' \
+  --data-urlencode 'timeAt=2026-10-23T00:00:00Z' \
+  --data-urlencode 'endTimeAt=2026-10-23T00:10:00Z' | jq
+```
+
+For another provider, change the gateway host and the entity identifiers (for example `urn:ngsi-ld:WeatherObserved:AVAMET:.*`).
 
 ## Service providers
 
@@ -60,10 +115,6 @@ Roles of TETIS: `tetis_user` grants the weather-model forecasts (map, hydrograph
 | **Nowcast** | Very short-term rainfall prediction for early flood warning, combining AEMET radar and rain gauges, AVAMET gauges and numerical models; continuous verification against observations; interactive map, REST and NGSI-LD APIs. | [nowcast-vrain.pgtec-vrain-dataspace.eu](https://nowcast-vrain.pgtec-vrain-dataspace.eu/) |
 | **SmartFlow API** | Weather forecasts of several models in a single format. Machine-to-machine access with a `MachineCredential` or from web applications with a `ServiceCredential`, both with role `smartflow_user`. Swagger documentation at [smartflow-vrain.pgtec-vrain-dataspace.eu/docs](https://smartflow-vrain.pgtec-vrain-dataspace.eu/docs). | Web: [smartflow-vrain.pgtec-vrain-dataspace.eu/auth](https://smartflow-vrain.pgtec-vrain-dataspace.eu/auth)<br>API: `https://apisix-vrain.pgtec-vrain-dataspace.eu/smartflow/` |
 | **DEM service** | Terrain-model catalogue, clips and editing, with IGN 50 cm terrain import. Used by Hidris and exposed to other applications with role `dem_user`. Currently deployed in the development environment only. | via VRAIN's gateway |
-
-!!! info "Reorganisation of October 2026"
-
-    Hidris, nowcast, the terrain service and the SmartFlow API are **VRAIN** services. The old `*-iiama` addresses of Hidris and nowcast redirect to the new `*-vrain` ones. Access is controlled by VRAIN's connector, with VRAIN as policy assigner.
 
 ### Citizens
 

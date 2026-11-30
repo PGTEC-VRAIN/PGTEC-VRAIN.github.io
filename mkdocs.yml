@@ -169,3 +169,5 @@ plugins:
   - git-revision-date-localized:
       enable_creation_date: true
   - git-authors
+  # Clic en una imagen para ampliarla
+  - glightbox

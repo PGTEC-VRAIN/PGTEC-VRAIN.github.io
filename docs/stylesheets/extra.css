@@ -462,3 +462,46 @@ article > h1 {
   color: #ffffff !important;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
 }
+
+/* Tables whose first column must not wrap (identifiers) */
+.md-typeset .nowrap-first td:first-child,
+.md-typeset .nowrap-first th:first-child,
+.md-typeset .nowrap-first td:first-child code,
+.md-typeset .nowrap-first td:last-child code {
+  white-space: nowrap;
+  word-break: keep-all;
+}
+
+/* Language selector with flags */
+.pg-lang {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0.5rem;
+}
+
+.pg-lang__item {
+  display: block;
+  line-height: 0;
+  padding: 0.15rem;
+  border: 0.1rem solid transparent;
+  border-radius: 0.2rem;
+  opacity: 0.55;
+  transition: opacity 0.15s ease, border-color 0.15s ease;
+}
+
+.pg-lang__item:hover,
+.pg-lang__item:focus {
+  opacity: 1;
+}
+
+.pg-lang__item--active {
+  opacity: 1;
+  border-color: #e8953b;
+}
+
+.pg-lang__item svg {
+  width: 1.2rem;
+  height: 0.8rem;
+  border-radius: 0.1rem;
+}

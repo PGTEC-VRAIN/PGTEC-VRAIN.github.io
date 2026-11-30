@@ -1,4 +1,6 @@
 ---
+hide:
+  - toc
 title: FDSC Dashboard
 ---
 
@@ -43,7 +45,7 @@ The **Usage** view shows who is using the services, in two tabs:
 The **Orders** tab, with the interface in Spanish:
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/dashboard_usage_orders.png" alt="Usage view of the FDSC Dashboard with the list of orders" width="900" height="auto">
+<img src="../../assets/images/dataspace/dashboard_usage_orders.png" alt="Usage view of the FDSC Dashboard with the list of orders" width="100%" height="auto">
 </div>
 
 For each access, the identity of the caller comes from the **access token** that APISIX received: user name, roles, organisation (`did:web`) and credential type. To make this possible, the gateway log format is extended with the payload (never the signature) of the JWT. Only the payload is stored in the log, and the token itself is never persisted.

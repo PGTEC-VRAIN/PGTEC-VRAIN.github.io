@@ -35,32 +35,25 @@ Some key principles of the data space are:
 The PGTEC data space is built on several functional blocks, each described in its own section:
 
 - <strong>Data Sources and Services</strong>   
-  Description of climate and hydrological data providers, their variables, frequency, coverage and usage conditions.  
-  See [Data Sources](../data_sources/index.md) and [Data and services](../getting_started/data_and_services.md).
+  Description of climate and hydrological data providers, their variables, frequency, coverage and usage conditions. See [Data Sources](../data_sources/index.md) and [Data and services](../getting_started/data_and_services.md).
 
 - <strong>Common information models</strong>   
-  Shared data models for forecast series, observations and streamflow, based on Smart Data Models.  
-  See [Smart Data Models](../SmartDataModels/index.md).
+  Shared data models for forecast series, observations and streamflow, based on Smart Data Models. See [Smart Data Models](../SmartDataModels/index.md).
 
 - <strong>Data Flow and processing</strong>   
-  Ingestion, normalisation, historical storage and publication of data, implemented with scheduled jobs and FIWARE components.  
-  See [Data Flow](../pipeline/index.md).
+  Ingestion, normalisation, historical storage and publication of data, implemented with scheduled jobs and FIWARE components. See [Data Flow](../pipeline/index.md).
 
 - <strong>Identity, trust and access</strong>   
-  The identity layer of the data space, where participants, their identifiers and the credentials that control access are managed. Access is decided by credentials, trusted lists and ODRL policies.  
-  See [Identities and verifiable credentials](identities_and_credentials.md), [Access control](access_control.md) and the [Custodial wallet](custodial_wallet.md).
+  The identity layer of the data space, where participants, their identifiers and the credentials that control access are managed. Access is decided by credentials, trusted lists and ODRL policies. See [Identities and verifiable credentials](identities_and_credentials.md), [Access control](access_control.md) and the [Custodial wallet](custodial_wallet.md).
 
 - <strong>Marketplace and onboarding</strong>   
-  The central catalogue where providers publish offers and consumers acquire access, and the portal where organisations request membership.  
-  See [Marketplace](marketplace.md) and [Onboarding](../getting_started/onboarding.md).
+  The central catalogue where providers publish offers and consumers acquire access, and the portal where organisations request membership. See [Marketplace](marketplace.md) and [Onboarding](../getting_started/onboarding.md).
 
 - <strong>Participants and services</strong>   
-  Who is in the data space today and which services each participant publishes.  
-  See [Participants and services](participants_and_services.md).
+  Who is in the data space today and which services each participant publishes. See [Participants and services](participants_and_services.md).
 
 - <strong>Infrastructure and operations</strong>   
-  How the data space is deployed (Terraform on k3s), how networking and certificates work, the administration dashboard and troubleshooting.  
-  See [Deployment](deployment.md), [Network and certificates](network_and_certificates.md), [FDSC Dashboard](dashboard.md) and [Operations](operations.md).
+  How the data space is deployed (Terraform on k3s), how networking and certificates work, the administration dashboard and troubleshooting. See [Deployment](deployment.md), [Network and certificates](network_and_certificates.md), [FDSC Dashboard](dashboard.md) and [Operations](operations.md).
 
 ### How to use this section?
 

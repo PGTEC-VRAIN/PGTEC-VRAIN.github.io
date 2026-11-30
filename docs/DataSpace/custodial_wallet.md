@@ -8,6 +8,14 @@ A verifiable-credential wallet on a mobile phone is the standard way to log in t
 
 The Marketplace and the portals of services such as TETIS, Water4Cast, Hidris and Nowcast offer both modes: wallet (QR code) and digital certificate.
 
+## Your wallet
+
+The custodial wallet is at [wallet.pgtec-vrain-dataspace.eu](https://wallet.pgtec-vrain-dataspace.eu/). After identifying yourself with your certificate, you see your credentials, renew them and request new ones to an organisation. The interface in the screenshot is in Spanish, and personal data are blurred:
+
+<div style="text-align: center;">
+<img src="../../assets/images/dataspace/custodial_wallet.png" alt="Custodial wallet with the credentials of a user" width="627" height="auto">
+</div>
+
 ## How it works
 
 1. The user opens the login of the service and chooses **digital certificate**.

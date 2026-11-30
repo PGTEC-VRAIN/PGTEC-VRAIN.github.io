@@ -1,4 +1,6 @@
 ---
+hide:
+  - toc
 title: Marketplace
 ---
 
@@ -32,13 +34,13 @@ Access the central marketplace and log in with a verifiable credential. There ar
 - **Digital certificate**: choose the certificate option and select your FNMT/DNIe/ACCV certificate. The [custodial wallet](custodial_wallet.md) presents the credential on your behalf.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_login.png" alt="Marketplace sign-in: digital certificate or wallet" width="400" height="auto">
+<img src="../../assets/images/dataspace/mkt_login.png" alt="Marketplace sign-in: digital certificate or wallet" width="460" height="auto">
 </div>
 
 Once logged in, open the user menu and select **My Offerings**:
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_user_menu.png" alt="User menu of the marketplace with the My Offerings entry" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_user_menu.png" alt="User menu of the marketplace with the My Offerings entry" width="390" height="auto">
 </div>
 
 The left-hand menu of *My offerings* gives access to the catalogues, the product offers and the specifications. Each list has one tab per status.
@@ -50,7 +52,7 @@ A Product Specification describes the resource being offered - its metadata, fea
 In *My offerings*, select **Products** (under *Specifications*) and click **Add new product specification**:
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_product_specs.png" alt="List of product specifications" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_product_specs.png" alt="List of product specifications" width="100%" height="auto">
 </div>
 
 The form has eight steps. Move on with **Save and continue**.
@@ -58,19 +60,19 @@ The form has eight steps. Move on with **Save and continue**.
 **General info**: the name of the specification and a product image (both required), plus optional attachments.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_spec_general.png" alt="Product specification: general information" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_spec_general.png" alt="Product specification: general information" width="100%" height="auto">
 </div>
 
 **Product details**: the product description and how it works (both required). In the description, explain what you offer and add the link to the service.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_spec_details.png" alt="Product specification: product details" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_spec_details.png" alt="Product specification: product details" width="100%" height="auto">
 </div>
 
 **Dataspace configuration**: here you define the access to the product, with two entries.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_spec_dataspace.png" alt="Product specification: dataspace configuration with the two policies" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_spec_dataspace.png" alt="Product specification: dataspace configuration with the two policies" width="100%" height="auto">
 </div>
 
 Click **Add dataspace configuration** for each one, give it a name, choose its type, paste the JSON value and save it:
@@ -79,7 +81,7 @@ Click **Add dataspace configuration** for each one, give it a name, choose its t
 - **Authorization policy**: attaches an ODRL policy that restricts who can access the data or service.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_spec_dataspace_dialog.png" alt="Dialog to add a dataspace configuration option" width="450" height="auto">
+<img src="../../assets/images/dataspace/mkt_spec_dataspace_dialog.png" alt="Dialog to add a dataspace configuration option" width="560" height="auto">
 </div>
 
 The JSON of both entries is shown to consumers in plain language, with the original JSON available behind an information icon. The Guides section contains policy templates (service access by role, by organisation...). See [Writing policies](#writing-policies) below.
@@ -97,19 +99,19 @@ A Catalogue groups one or more product offers under a named collection visible i
 In *My offerings*, select **Catalogues** and click **Add new catalogue**:
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_catalogues.png" alt="List of catalogues" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_catalogues.png" alt="List of catalogues" width="100%" height="auto">
 </div>
 
 Fill in the name and description and click **Next step**:
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_catalogue_new.png" alt="Creating a new catalogue" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_catalogue_new.png" alt="Creating a new catalogue" width="100%" height="auto">
 </div>
 
 Review the summary and click **Create catalogue**:
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_catalogue_summary.png" alt="Summary of the new catalogue" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_catalogue_summary.png" alt="Summary of the new catalogue" width="100%" height="auto">
 </div>
 
 !!! warning "Publish the Catalogue"
@@ -123,37 +125,37 @@ The Product Offer is the published entry in the marketplace. It links the Produc
 In *My offerings*, select **Product offers** and click **New product offer**:
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offers.png" alt="List of product offers" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_offers.png" alt="List of product offers" width="100%" height="auto">
 </div>
 
 **Step 1, General info**: the name of the offer, the Product Specification created before, the catalogue and a short overview.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_general.png" alt="Product offer: general information" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_offer_general.png" alt="Product offer: general information" width="100%" height="auto">
 </div>
 
 **Step 2, Category**: the category of the offer and, optionally, some tags.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_category.png" alt="Product offer: category" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_offer_category.png" alt="Product offer: category" width="100%" height="auto">
 </div>
 
 **Step 3, Terms & Conditions**: the conditions of use that a consumer must accept before requesting the offer. You can write them or upload a document.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_terms.png" alt="Product offer: terms and conditions" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_offer_terms.png" alt="Product offer: terms and conditions" width="100%" height="auto">
 </div>
 
 **Step 4, Price plans**: choose **Free**, tailored pricing or an online paid price.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_price.png" alt="Product offer: price plans" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_offer_price.png" alt="Product offer: price plans" width="100%" height="auto">
 </div>
 
 **Step 5, Procurement mode**: choose how consumers get the offer and click **Create offer**.
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_procurement.png" alt="Product offer: procurement mode" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt_offer_procurement.png" alt="Product offer: procurement mode" width="100%" height="auto">
 </div>
 
 !!! warning "Publish the Product Offer"
@@ -165,7 +167,7 @@ In *My offerings*, select **Product offers** and click **New product offer**:
 As an example, the following screenshot shows several climate data and service offers published by different participants of the PGTEC Data Space:
 
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt.png" alt="PGTEC Marketplace: the offers published by the participants" width="700" height="auto">
+<img src="../../assets/images/dataspace/mkt.png" alt="PGTEC Marketplace: the offers published by the participants" width="100%" height="auto">
 </div>
 
 ## Writing policies

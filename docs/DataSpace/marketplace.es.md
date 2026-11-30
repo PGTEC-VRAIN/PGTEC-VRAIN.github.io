@@ -1,4 +1,6 @@
 ---
+hide:
+  - toc
 title: Marketplace
 ---
 
@@ -32,13 +34,13 @@ Accede al marketplace central e inicia sesión con una credencial verificable. H
 - **Certificado digital**: elige la opción de certificado y selecciona tu certificado FNMT/DNIe/ACCV. La [cartera custodiada](custodial_wallet.md) presenta la credencial en tu nombre.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_login.png" alt="Acceso al Marketplace: certificado digital o cartera" width="400" height="auto">
+<img src="../../../assets/images/dataspace/mkt_login.png" alt="Acceso al Marketplace: certificado digital o cartera" width="460" height="auto">
 </div>
 
 Una vez dentro, abre el menú de usuario y selecciona **My Offerings**:
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_user_menu.png" alt="Menú de usuario del marketplace con la entrada My Offerings" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_user_menu.png" alt="Menú de usuario del marketplace con la entrada My Offerings" width="390" height="auto">
 </div>
 
 El menú lateral de *My offerings* da acceso a los catálogos, las ofertas de producto y las especificaciones. Cada lista tiene una pestaña por estado.
@@ -50,7 +52,7 @@ La especificación de producto describe el recurso ofrecido: sus metadatos, cara
 En *My offerings*, selecciona **Products** (en *Specifications*) y pulsa **Add new product specification**:
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_product_specs.png" alt="Lista de especificaciones de producto" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_product_specs.png" alt="Lista de especificaciones de producto" width="100%" height="auto">
 </div>
 
 El formulario tiene ocho pasos. Avanza con **Save and continue**.
@@ -58,19 +60,19 @@ El formulario tiene ocho pasos. Avanza con **Save and continue**.
 **General info**: el nombre de la especificación y una imagen del producto (ambos obligatorios), y adjuntos opcionales.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_spec_general.png" alt="Especificación: información general" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_spec_general.png" alt="Especificación: información general" width="100%" height="auto">
 </div>
 
 **Product details**: la descripción del producto y cómo funciona (ambos obligatorios). En la descripción, explica qué ofreces y añade el enlace al servicio.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_spec_details.png" alt="Especificación: detalles del producto" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_spec_details.png" alt="Especificación: detalles del producto" width="100%" height="auto">
 </div>
 
 **Dataspace configuration**: aquí se define el acceso al producto, con dos entradas.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_spec_dataspace.png" alt="Especificación: configuración del espacio de datos con las dos políticas" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_spec_dataspace.png" alt="Especificación: configuración del espacio de datos con las dos políticas" width="100%" height="auto">
 </div>
 
 Pulsa **Add dataspace configuration** para cada una, ponle nombre, elige su tipo, pega el valor JSON y guarda:
@@ -79,7 +81,7 @@ Pulsa **Add dataspace configuration** para cada una, ponle nombre, elige su tipo
 - **Authorization policy**: adjunta una política ODRL que restringe quién puede acceder al dato o servicio.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_spec_dataspace_dialog.png" alt="Diálogo para añadir una configuración del espacio de datos" width="450" height="auto">
+<img src="../../../assets/images/dataspace/mkt_spec_dataspace_dialog.png" alt="Diálogo para añadir una configuración del espacio de datos" width="560" height="auto">
 </div>
 
 El JSON de ambas entradas se muestra a los consumidores en lenguaje natural, con el original disponible tras un icono de información. La sección Guides tiene plantillas de políticas (acceso por rol, por organización...). Consulta más abajo [Escribir políticas](#writing-policies).
@@ -97,19 +99,19 @@ Un catálogo agrupa una o varias ofertas de producto bajo un nombre visible en e
 En *My offerings*, selecciona **Catalogues** y pulsa **Add new catalogue**:
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_catalogues.png" alt="Lista de catálogos" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_catalogues.png" alt="Lista de catálogos" width="100%" height="auto">
 </div>
 
 Rellena el nombre y la descripción y pulsa **Next step**:
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_catalogue_new.png" alt="Creación de un catálogo" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_catalogue_new.png" alt="Creación de un catálogo" width="100%" height="auto">
 </div>
 
 Revisa el resumen y pulsa **Create catalogue**:
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_catalogue_summary.png" alt="Resumen del nuevo catálogo" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_catalogue_summary.png" alt="Resumen del nuevo catálogo" width="100%" height="auto">
 </div>
 
 !!! warning "Publica el catálogo"
@@ -123,37 +125,37 @@ La oferta de producto es la entrada publicada en el marketplace. Une la especifi
 En *My offerings*, selecciona **Product offers** y pulsa **New product offer**:
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_offers.png" alt="Lista de ofertas de producto" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_offers.png" alt="Lista de ofertas de producto" width="100%" height="auto">
 </div>
 
 **Paso 1, General info**: el nombre de la oferta, la especificación creada antes, el catálogo y un resumen breve.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_offer_general.png" alt="Oferta: información general" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_offer_general.png" alt="Oferta: información general" width="100%" height="auto">
 </div>
 
 **Paso 2, Category**: la categoría de la oferta y, opcionalmente, etiquetas.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_offer_category.png" alt="Oferta: categoría" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_offer_category.png" alt="Oferta: categoría" width="100%" height="auto">
 </div>
 
 **Paso 3, Terms & Conditions**: las condiciones de uso que el consumidor debe aceptar antes de pedir la oferta. Puedes escribirlas o subir un documento.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_offer_terms.png" alt="Oferta: términos y condiciones" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_offer_terms.png" alt="Oferta: términos y condiciones" width="100%" height="auto">
 </div>
 
 **Paso 4, Price plans**: elige gratis (**Free**), precio a medida o de pago en línea.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_offer_price.png" alt="Oferta: planes de precio" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_offer_price.png" alt="Oferta: planes de precio" width="100%" height="auto">
 </div>
 
 **Paso 5, Procurement mode**: elige cómo obtienen los consumidores la oferta y pulsa **Create offer**.
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt_offer_procurement.png" alt="Oferta: modo de adquisición" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt_offer_procurement.png" alt="Oferta: modo de adquisición" width="100%" height="auto">
 </div>
 
 !!! warning "Publica la oferta de producto"
@@ -165,7 +167,7 @@ En *My offerings*, selecciona **Product offers** y pulsa **New product offer**:
 La captura siguiente muestra, como ejemplo, varias ofertas de datos y servicios climáticos publicadas por distintos participantes del espacio de datos:
 
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/mkt.png" alt="Marketplace de PGTEC: ofertas publicadas por los participantes" width="700" height="auto">
+<img src="../../../assets/images/dataspace/mkt.png" alt="Marketplace de PGTEC: ofertas publicadas por los participantes" width="100%" height="auto">
 </div>
 
 ## Escribir políticas { #writing-policies }

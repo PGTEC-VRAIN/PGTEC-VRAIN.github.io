@@ -35,32 +35,25 @@ Algunos de sus principios clave son:
 El espacio de datos de PGTEC se construye con varios bloques funcionales, cada uno descrito en su sección:
 
 - <strong>Fuentes de datos y servicios</strong>   
-  Proveedores de datos climáticos e hidrológicos, sus variables, frecuencia, cobertura y condiciones de uso.  
-  Consulta [Fuentes de datos](../data_sources/index.md) y [Datos y servicios](../getting_started/data_and_services.md).
+  Proveedores de datos climáticos e hidrológicos, sus variables, frecuencia, cobertura y condiciones de uso. Consulta [Fuentes de datos](../data_sources/index.md) y [Datos y servicios](../getting_started/data_and_services.md).
 
 - <strong>Modelos de información comunes</strong>   
-  Modelos de datos compartidos para series de predicción, observaciones y caudales, basados en Smart Data Models.  
-  Consulta [Smart Data Models](../SmartDataModels/index.md).
+  Modelos de datos compartidos para series de predicción, observaciones y caudales, basados en Smart Data Models. Consulta [Smart Data Models](../SmartDataModels/index.md).
 
 - <strong>Flujo y procesado de datos</strong>   
-  Ingesta, normalización, almacenamiento histórico y publicación, implementados con tareas programadas y componentes FIWARE.  
-  Consulta [Flujo de datos](../pipeline/index.md).
+  Ingesta, normalización, almacenamiento histórico y publicación, implementados con tareas programadas y componentes FIWARE. Consulta [Flujo de datos](../pipeline/index.md).
 
 - <strong>Identidad, confianza y acceso</strong>   
-  La capa de identidad, donde se gestionan los participantes, sus identificadores y las credenciales que controlan el acceso. El acceso se decide con credenciales, listas de confianza y políticas ODRL.  
-  Consulta [Identidades y credenciales verificables](identities_and_credentials.md), [Control de acceso](access_control.md) y la [Cartera custodiada](custodial_wallet.md).
+  La capa de identidad, donde se gestionan los participantes, sus identificadores y las credenciales que controlan el acceso. El acceso se decide con credenciales, listas de confianza y políticas ODRL. Consulta [Identidades y credenciales verificables](identities_and_credentials.md), [Control de acceso](access_control.md) y la [Cartera custodiada](custodial_wallet.md).
 
 - <strong>Marketplace y alta</strong>   
-  El catálogo central donde los proveedores publican ofertas y los consumidores adquieren acceso, y el portal donde las organizaciones solicitan el alta.  
-  Consulta [Marketplace](marketplace.md) y [Alta en el espacio de datos](../getting_started/onboarding.md).
+  El catálogo central donde los proveedores publican ofertas y los consumidores adquieren acceso, y el portal donde las organizaciones solicitan el alta. Consulta [Marketplace](marketplace.md) y [Alta en el espacio de datos](../getting_started/onboarding.md).
 
 - <strong>Participantes y servicios</strong>   
-  Quién está hoy en el espacio de datos y qué servicios publica cada participante.  
-  Consulta [Participantes y servicios](participants_and_services.md).
+  Quién está hoy en el espacio de datos y qué servicios publica cada participante. Consulta [Participantes y servicios](participants_and_services.md).
 
 - <strong>Infraestructura y operación</strong>   
-  Cómo se despliega el espacio de datos (Terraform sobre k3s), cómo funcionan la red y los certificados, el panel de administración y la resolución de problemas.  
-  Consulta [Despliegue](deployment.md), [Red y certificados](network_and_certificates.md), [FDSC Dashboard](dashboard.md) y [Operación](operations.md).
+  Cómo se despliega el espacio de datos (Terraform sobre k3s), cómo funcionan la red y los certificados, el panel de administración y la resolución de problemas. Consulta [Despliegue](deployment.md), [Red y certificados](network_and_certificates.md), [FDSC Dashboard](dashboard.md) y [Operación](operations.md).
 
 ### ¿Cómo usar esta sección?
 
