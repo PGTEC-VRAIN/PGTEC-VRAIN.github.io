@@ -1,187 +1,479 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
-         <loc>https://pgtec-vrain.github.io/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/DataSpace/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/DataSpace/admin_portal_onboarding/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/access_control/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/access_control/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/access_control/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/DataSpace/arquitecture/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/admin_portal_onboarding/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/admin_portal_onboarding/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/admin_portal_onboarding/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/DataSpace/did/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/arquitecture/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/arquitecture/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/arquitecture/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/DataSpace/identities_and_credentials/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/custodial_wallet/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/custodial_wallet/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/custodial_wallet/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/DataSpace/keycloak/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/dashboard/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/dashboard/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/dashboard/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/DataSpace/marketplace/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/deployment/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/deployment/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/deployment/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/DataSpace/verifiable_credentials/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/did/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/did/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/did/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartDataModels/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/identities_and_credentials/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/identities_and_credentials/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/identities_and_credentials/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartDataModels/StreamFlow/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/keycloak/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/keycloak/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/keycloak/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartDataModels/WeatherForecastSeries/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/marketplace/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/marketplace/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/marketplace/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartDataModels/WeatherObserved/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/network_and_certificates/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/network_and_certificates/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/network_and_certificates/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/operations/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/operations/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/operations/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/AIFS_ECMWF/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/participants_and_services/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/participants_and_services/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/participants_and_services/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/ARPEGE/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/DataSpace/verifiable_credentials/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/verifiable_credentials/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/verifiable_credentials/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/DWD_ICON/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/SmartDataModels/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/SmartDataModels/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/SmartDataModels/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/EFAS/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/SmartDataModels/StreamFlow/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/SmartDataModels/StreamFlow/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/SmartDataModels/StreamFlow/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/EFFIS/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/SmartDataModels/WeatherForecastSeries/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/SmartDataModels/WeatherForecastSeries/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/SmartDataModels/WeatherForecastSeries/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/GEPS_ENS_CNC/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/SmartDataModels/WeatherObserved/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/SmartDataModels/WeatherObserved/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/SmartDataModels/WeatherObserved/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/GFS_NOAA/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/data_sources/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/Harmonie_AEMET/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/aemet_datasource/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/metadata_datasources/aemet_datasource/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/aemet_datasource/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/IFS9km_ECMWF/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/avamet_datasource/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/metadata_datasources/avamet_datasource/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/avamet_datasource/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/SmartFlow/metadata_scripts/Seas5_ECWMF_copernicus/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/openmeteo_datasource/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/metadata_datasources/openmeteo_datasource/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/openmeteo_datasource/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/siah_datasource/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/metadata_datasources/siah_datasource/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/siah_datasource/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/aemet_datasource/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/getting_started/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/aemet_rocio_datasource/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/getting_started/data_and_services/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/data_and_services/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/data_and_services/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/aemet_spain_datasource/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/getting_started/join_data_space/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/join_data_space/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/join_data_space/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/avsre_datasource/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/getting_started/onboarding/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/onboarding/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/onboarding/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/cedex_datasource/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/getting_started/what_is_pgtec/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/what_is_pgtec/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/what_is_pgtec/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/copernicus_datasource/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/pipeline/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/pipeline/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/pipeline/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/mswep_datasource/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/pipeline/predictions_flow/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/pipeline/predictions_flow/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/pipeline/predictions_flow/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/siah_datasource/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/pipeline/real_time_data_flow/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/pipeline/real_time_data_flow/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/pipeline/real_time_data_flow/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/data_sources/metadata_datasources/siar_datasource/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/welcome/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/welcome/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/welcome/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/getting_started/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/getting_started/data_and_services/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/getting_started/join_data_space/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/access_control/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/access_control/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/access_control/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/getting_started/onboarding/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/admin_portal_onboarding/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/admin_portal_onboarding/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/admin_portal_onboarding/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/getting_started/what_is_pgtec/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/arquitecture/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/arquitecture/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/arquitecture/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/pipeline/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/custodial_wallet/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/custodial_wallet/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/custodial_wallet/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/pipeline/example_copernicus/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/dashboard/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/dashboard/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/dashboard/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/pipeline/requirements/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/deployment/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/deployment/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/deployment/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/pipeline/setup/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/did/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/did/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/did/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/pipeline/predictions_flow/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/identities_and_credentials/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/identities_and_credentials/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/identities_and_credentials/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/pipeline/real_time_data_flow/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/keycloak/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/keycloak/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/keycloak/"/>
     </url>
     <url>
-         <loc>https://pgtec-vrain.github.io/welcome/</loc>
-         <lastmod>2026-06-15</lastmod>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/marketplace/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/marketplace/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/marketplace/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/network_and_certificates/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/network_and_certificates/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/network_and_certificates/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/operations/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/operations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/operations/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/participants_and_services/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/participants_and_services/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/participants_and_services/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/DataSpace/verifiable_credentials/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/DataSpace/verifiable_credentials/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/DataSpace/verifiable_credentials/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/SmartDataModels/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/SmartDataModels/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/SmartDataModels/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/SmartDataModels/StreamFlow/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/SmartDataModels/StreamFlow/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/SmartDataModels/StreamFlow/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/SmartDataModels/WeatherForecastSeries/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/SmartDataModels/WeatherForecastSeries/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/SmartDataModels/WeatherForecastSeries/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/SmartDataModels/WeatherObserved/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/SmartDataModels/WeatherObserved/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/SmartDataModels/WeatherObserved/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/data_sources/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/aemet_datasource/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/aemet_datasource/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/metadata_datasources/aemet_datasource/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/avamet_datasource/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/avamet_datasource/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/metadata_datasources/avamet_datasource/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/openmeteo_datasource/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/openmeteo_datasource/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/metadata_datasources/openmeteo_datasource/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/siah_datasource/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/data_sources/metadata_datasources/siah_datasource/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/data_sources/metadata_datasources/siah_datasource/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/getting_started/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/getting_started/data_and_services/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/data_and_services/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/data_and_services/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/getting_started/join_data_space/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/join_data_space/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/join_data_space/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/getting_started/onboarding/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/onboarding/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/onboarding/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/getting_started/what_is_pgtec/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/getting_started/what_is_pgtec/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/getting_started/what_is_pgtec/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/pipeline/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/pipeline/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/pipeline/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/pipeline/predictions_flow/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/pipeline/predictions_flow/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/pipeline/predictions_flow/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/pipeline/real_time_data_flow/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/pipeline/real_time_data_flow/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/pipeline/real_time_data_flow/"/>
+    </url>
+    <url>
+        <loc>https://pgtec-vrain.github.io/es/welcome/</loc>
+        <lastmod>2026-11-30</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://pgtec-vrain.github.io/es/welcome/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://pgtec-vrain.github.io/welcome/"/>
     </url>
 </urlset>

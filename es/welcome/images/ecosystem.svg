@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="De las fuentes de datos a las decisiones en PGTEC" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#44566b"/></marker></defs>
+<rect x="0" y="0" width="1200" height="640" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="150" y="34" font-size="21" fill="#00223b" text-anchor="middle" font-weight="bold">1 · Fuentes de datos</text>
+<text x="600" y="34" font-size="21" fill="#00223b" text-anchor="middle" font-weight="bold">2 · Espacio de datos PGTEC</text>
+<text x="1050" y="34" font-size="21" fill="#00223b" text-anchor="middle" font-weight="bold">3 · Servicios</text>
+<rect x="20" y="70" width="260" height="150" rx="12" fill="#e3f0fa" stroke="#125c92" stroke-width="1.5"/>
+<text x="150.0" y="112.0" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Observaciones</text>
+<text x="150.0" y="134.0" font-size="15.5" fill="#333333" text-anchor="middle">AEMET</text>
+<text x="150.0" y="153.0" font-size="15.5" fill="#333333" text-anchor="middle">AVAMET</text>
+<text x="150.0" y="172.0" font-size="15.5" fill="#333333" text-anchor="middle">CHJ (SAIH Júcar)</text>
+<text x="150.0" y="191.0" font-size="15.5" fill="#333333" text-anchor="middle">estaciones, aforos, embalses</text>
+<rect x="20" y="260" width="260" height="150" rx="12" fill="#e3f0fa" stroke="#125c92" stroke-width="1.5"/>
+<text x="150.0" y="302.0" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Predicciones</text>
+<text x="150.0" y="324.0" font-size="15.5" fill="#333333" text-anchor="middle">Servidor Open-Meteo</text>
+<text x="150.0" y="343.0" font-size="15.5" fill="#333333" text-anchor="middle">AROME · ICON-EU · IFS</text>
+<text x="150.0" y="362.0" font-size="15.5" fill="#333333" text-anchor="middle">GFS · GEM · UK Met Office</text>
+<text x="150.0" y="381.0" font-size="15.5" fill="#333333" text-anchor="middle">AEMET HARMONIE-AROME</text>
+<rect x="360" y="60" width="480" height="370" rx="16" fill="#f5f8fb" stroke="#00223b" stroke-width="2"/>
+<rect x="385" y="85" width="430" height="80" rx="12" fill="#ffffff" stroke="#8aa0bb" stroke-width="1.5"/>
+<text x="600.0" y="120.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Conectores</text>
+<text x="600.0" y="142.5" font-size="15.5" fill="#333333" text-anchor="middle">Un FIWARE Data Space Connector por participante</text>
+<rect x="385" y="185" width="205" height="105" rx="12" fill="#ffffff" stroke="#8aa0bb" stroke-width="1.5"/>
+<text x="487.5" y="223.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Modelos comunes</text>
+<text x="487.5" y="245.5" font-size="15.5" fill="#333333" text-anchor="middle">Smart Data Models</text>
+<text x="487.5" y="264.5" font-size="15.5" fill="#333333" text-anchor="middle">NGSI-LD</text>
+<rect x="610" y="185" width="205" height="105" rx="12" fill="#ffffff" stroke="#8aa0bb" stroke-width="1.5"/>
+<text x="712.5" y="223.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Control de acceso</text>
+<text x="712.5" y="245.5" font-size="15.5" fill="#333333" text-anchor="middle">Credenciales verificables</text>
+<text x="712.5" y="264.5" font-size="15.5" fill="#333333" text-anchor="middle">Políticas ODRL</text>
+<rect x="385" y="310" width="205" height="100" rx="12" fill="#ffe6cc" stroke="#c77700" stroke-width="1.5"/>
+<text x="487.5" y="355.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Trust Anchor</text>
+<text x="487.5" y="377.5" font-size="15.5" fill="#333333" text-anchor="middle">Quién es miembro</text>
+<rect x="610" y="310" width="205" height="100" rx="12" fill="#ffe6cc" stroke="#c77700" stroke-width="1.5"/>
+<text x="712.5" y="355.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Marketplace</text>
+<text x="712.5" y="377.5" font-size="15.5" fill="#333333" text-anchor="middle">Ofertas y acceso</text>
+<rect x="920" y="60" width="260" height="66" rx="12" fill="#eef6df" stroke="#7a972f" stroke-width="1.5"/>
+<text x="1050.0" y="88.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">TETIS Dashboard</text>
+<text x="1050.0" y="110.5" font-size="15.5" fill="#333333" text-anchor="middle">Predicción de inundaciones · IIAMA</text>
+<rect x="920" y="136" width="260" height="66" rx="12" fill="#eef6df" stroke="#7a972f" stroke-width="1.5"/>
+<text x="1050.0" y="164.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Water4Cast</text>
+<text x="1050.0" y="186.5" font-size="15.5" fill="#333333" text-anchor="middle">Recursos hídricos · IIAMA</text>
+<rect x="920" y="212" width="260" height="66" rx="12" fill="#eef6df" stroke="#7a972f" stroke-width="1.5"/>
+<text x="1050.0" y="240.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Hidris</text>
+<text x="1050.0" y="262.5" font-size="15.5" fill="#333333" text-anchor="middle">Inundaciones en 2D · VRAIN</text>
+<rect x="920" y="288" width="260" height="66" rx="12" fill="#eef6df" stroke="#7a972f" stroke-width="1.5"/>
+<text x="1050.0" y="316.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">Nowcast</text>
+<text x="1050.0" y="338.5" font-size="15.5" fill="#333333" text-anchor="middle">Lluvia a muy corto plazo · VRAIN</text>
+<rect x="920" y="364" width="260" height="66" rx="12" fill="#eef6df" stroke="#7a972f" stroke-width="1.5"/>
+<text x="1050.0" y="392.5" font-size="19" fill="#1c1e21" text-anchor="middle" font-weight="bold">SmartFlow API</text>
+<text x="1050.0" y="414.5" font-size="15.5" fill="#333333" text-anchor="middle">Predicciones para apps · VRAIN</text>
+<path d="M280 145 L356 145" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M280 335 L356 335" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<path d="M840 245 L916 245" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="318" y="134" font-size="15" fill="#555555" text-anchor="middle">ingesta</text>
+<text x="318" y="324" font-size="15" fill="#555555" text-anchor="middle">ingesta</text>
+<text x="878" y="234" font-size="15" fill="#555555" text-anchor="middle">sirve</text>
+<path d="M1050 430 L1050 500" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="20" y="505" width="1160" height="115" rx="14" fill="#00223b" stroke="#00223b" stroke-width="1.5"/>
+<text x="600" y="535" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="bold">4 · Decisiones: quién lo usa</text>
+<rect x="45" y="555" width="266" height="45" rx="10" fill="#ffffff" stroke="#e8953b" stroke-width="2"/>
+<text x="178" y="583" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">Emergencias</text>
+<rect x="326" y="555" width="266" height="45" rx="10" fill="#ffffff" stroke="#e8953b" stroke-width="2"/>
+<text x="459" y="583" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">Administración pública</text>
+<rect x="607" y="555" width="266" height="45" rx="10" fill="#ffffff" stroke="#e8953b" stroke-width="2"/>
+<text x="740" y="583" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">Investigación y empresas</text>
+<rect x="888" y="555" width="266" height="45" rx="10" fill="#ffffff" stroke="#e8953b" stroke-width="2"/>
+<text x="1021" y="583" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">Ciudadanía</text>
+</svg>

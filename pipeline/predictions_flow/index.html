@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Documentación técnica del proyecto PGTEC-VRAIN.">
+        <meta name="description" content="Technical documentation of the PGTEC-VRAIN project.">
       
       
       
@@ -20,10 +20,14 @@
       
       
         
+          <link rel="alternate" href="./" hreflang="en">
+        
+          <link rel="alternate" href="../../es/pipeline/predictions_flow/" hreflang="es">
+        
       
       
       <link rel="icon" href="../../assets/images/logo_PGTEC.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
   
@@ -31,7 +35,7 @@
   
 
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
         <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
@@ -143,6 +147,32 @@
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Select language">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../es/pipeline/predictions_flow/" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
     
     
       
@@ -483,6 +513,14 @@
           
         
       
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -519,6 +557,11 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
@@ -532,6 +575,118 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sources/metadata_datasources/aemet_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AEMET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sources/metadata_datasources/avamet_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AVAMET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sources/metadata_datasources/siah_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CHJ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sources/metadata_datasources/openmeteo_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open-Meteo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -715,33 +870,49 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Overview">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#components-of-the-data-flow" class="md-nav__link">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#components" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Components of the data flow
+        Components
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#stages-of-data-flow" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#stages-of-the-flow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Stages of data flow
+        Stages of the flow
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#smartflow-api-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SmartFlow API operations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Access
+      
+    </span>
+  </a>
   
 </li>
       
@@ -948,6 +1119,8 @@
       
         
       
+        
+      
     
     
     
@@ -1038,8 +1211,40 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../../DataSpace/participants_and_services/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Participants & Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
     
     
+      
+        
+      
+        
       
         
       
@@ -1055,10 +1260,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" >
         
           
-          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
             
   
   
@@ -1076,8 +1281,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1143,9 +1348,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../DataSpace/access_control/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Access Control
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1157,68 +1382,15 @@
   
   
   
-    
-    
-      
-        
-      
-    
-    
-    
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Administration
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Administration
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
     <li class="md-nav__item">
-      <a href="../../DataSpace/admin_portal_onboarding/" class="md-nav__link">
+      <a href="../../DataSpace/custodial_wallet/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Participant Onboarding
+    Custodial Wallet
   
 
     
@@ -1389,6 +1561,215 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Administration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../DataSpace/admin_portal_onboarding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Participant Onboarding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../DataSpace/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FDSC Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../DataSpace/deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../DataSpace/network_and_certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network & Certificates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../DataSpace/operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1429,33 +1810,49 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Overview">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#components-of-the-data-flow" class="md-nav__link">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#components" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Components of the data flow
+        Components
       
     </span>
   </a>
   
 </li>
-        
-          <li class="md-nav__item">
-  <a href="#stages-of-data-flow" class="md-nav__link">
+      
+        <li class="md-nav__item">
+  <a href="#stages-of-the-flow" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Stages of data flow
+        Stages of the flow
       
     </span>
   </a>
   
 </li>
-        
-      </ul>
-    </nav>
+      
+        <li class="md-nav__item">
+  <a href="#smartflow-api-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SmartFlow API operations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#access" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Access
+      
+    </span>
+  </a>
   
 </li>
       
@@ -1487,91 +1884,117 @@
   <h1>Predictions</h1>
 
 <h2 id="overview">Overview</h2>
-<p>Different climate agencies around the world are used to provide weather forecast data from their climate models. In this case, the Open-Meteo wrapper is used, as it provides direct access to the forecasts of several climate models via an API, eliminating the need to navigate to the official websites of each climate agency individually. It also offers the data in a standardised format, facilitating conversion to the JSON-LD format used by Smart Data Models. The climate agencies that hold relevant PGTEC project predictions data, given their national scope, are:</p>
+<p>Weather forecasts come from the numerical models of several meteorological centres. The data space runs <strong>its own <a href="https://open-meteo.com/">Open-Meteo</a> server</strong>, which keeps a local copy of the latest run of each model, so users and services do not depend on the websites or request limits of each centre. The AEMET <strong>HARMONIE-AROME</strong> model is the exception: it is downloaded directly from AEMET.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Models</th>
+<th>How it arrives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Météo-France</td>
+<td>AROME France HD (hourly and 15 minutes)</td>
+<td>Open-Meteo server</td>
+</tr>
+<tr>
+<td>DWD (Deutscher Wetterdienst)</td>
+<td>ICON-EU</td>
+<td>Open-Meteo server</td>
+</tr>
+<tr>
+<td>ECMWF (European Centre for Medium-Range Weather Forecasts)</td>
+<td>IFS</td>
+<td>Open-Meteo server</td>
+</tr>
+<tr>
+<td>NOAA (National Oceanic and Atmospheric Administration)</td>
+<td>GFS</td>
+<td>Open-Meteo server</td>
+</tr>
+<tr>
+<td>CMC (Environment and Climate Change Canada)</td>
+<td>GEM</td>
+<td>Open-Meteo server</td>
+</tr>
+<tr>
+<td>Met Office</td>
+<td>UK Met Office Global</td>
+<td>Open-Meteo server</td>
+</tr>
+<tr>
+<td>AEMET (Agencia Estatal de Meteorología)</td>
+<td>HARMONIE-AROME</td>
+<td>Directly from AEMET</td>
+</tr>
+</tbody>
+</table>
+<p>This flow differs from the <a href="../real_time_data_flow/">real-time data flow</a>. Forecasts cover from hours to several days over large grids, and each new run replaces the previous one, so they are not stored as entities in a context broker. They stay in the Open-Meteo server and are converted to the <a href="../../SmartDataModels/WeatherForecastSeries/">WeatherForecastSeries</a> format <strong>only when they are requested</strong>.</p>
+<p><img alt="Weather prediction data flow" src="../images/predictions_flow.svg" width="1200" /></p>
+<h2 id="components">Components</h2>
 <ul>
 <li>
-<p>CNC (Canadian National Committee):  </p>
+<p><strong>Open-Meteo server:</strong> Downloads the new runs of the seven models and serves them from local storage. It keeps four variables: air temperature, precipitation, relative humidity and wind speed (<a href="../../data_sources/metadata_datasources/openmeteo_datasource/">details</a>). It also publishes the time of the last synchronised run of each model.</p>
+</li>
+<li>
+<p><strong>SmartFlow API:</strong> REST API that offers the forecasts of all the models in a single format. It queries the Open-Meteo server on demand, and downloads and decodes HARMONIE-AROME from AEMET.</p>
+</li>
+<li>
+<p><strong><a href="https://apisix.apache.org/">APISIX</a>:</strong> API gateway of the VRAIN connector. It is the entry point for external requests: it checks the verifiable credential and the ODRL policy before forwarding a request to the SmartFlow API (<a href="../../DataSpace/access_control/">Access control</a>).</p>
+</li>
+</ul>
+<h2 id="stages-of-the-flow">Stages of the flow</h2>
+<ol>
+<li>
+<p><strong>Synchronisation:</strong> The Open-Meteo server checks every 5 minutes whether a centre has published a new run, and downloads only the new data.</p>
+</li>
+<li>
+<p><strong>HARMONIE-AROME download:</strong> A background process of the SmartFlow API downloads the latest AEMET run every hour. AEMET publishes the precipitation as coloured images, which are decoded into millimetres per hour. The last valid run is also saved to disk.</p>
+</li>
+<li>
+<p><strong>On-demand query:</strong> When a user or service asks for a forecast, the SmartFlow API reads the requested point or area from the Open-Meteo server, or from the HARMONIE-AROME data. Answers are cached for a few minutes.</p>
+</li>
+<li>
+<p><strong>Standardisation:</strong> The result is returned as <code>WeatherForecastSeries</code> entities, with the time of the model run. The Open-Meteo models provide precipitation and temperature; HARMONIE-AROME provides precipitation.</p>
+</li>
+<li>
+<p><strong>Delivery:</strong> The data are ready for simulations, dashboards and decision-support tools.</p>
+</li>
+</ol>
+<h2 id="smartflow-api-operations">SmartFlow API operations</h2>
+<table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Returns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET /weather/models</code></td>
+<td>Available models</td>
+</tr>
+<tr>
+<td><code>GET /weather/forecast/coordinates</code></td>
+<td>Latest forecast of a model at the grid point closest to a coordinate</td>
+</tr>
+<tr>
+<td><code>GET /weather/forecast/grid</code></td>
+<td>Latest forecast of a model at all the grid points of an area</td>
+</tr>
+<tr>
+<td><code>GET /weather/harmonie/status</code></td>
+<td>State of the last HARMONIE-AROME download</td>
+</tr>
+</tbody>
+</table>
+<h2 id="access">Access</h2>
 <ul>
-<li>Model GEPS (Global Ensemble Prediction System). </li>
+<li><strong>External applications and users</strong> call <code>https://apisix-vrain.pgtec-vrain-dataspace.eu/smartflow/</code> with a <code>MachineCredential</code> or a <code>ServiceCredential</code> with the role <code>smartflow_user</code>. The interactive documentation is at <a href="https://smartflow-vrain.pgtec-vrain-dataspace.eu/auth">smartflow-vrain.pgtec-vrain-dataspace.eu</a>.</li>
+<li><strong>Services of the data space</strong> use the forecasts inside the cluster: TETIS calls the SmartFlow API, and Nowcast reads the Open-Meteo server.</li>
 </ul>
-</li>
-<li>
-<p>NOAA (National Oceanic and Atmospheric Administration):  </p>
-<ul>
-<li>Model GFS (Global Forecasting System). </li>
-</ul>
-</li>
-<li>
-<p>DWD (Deutscher Wetterdienst):  </p>
-<ul>
-<li>Model ICON (Icosahedral Con-hidrostático). </li>
-</ul>
-</li>
-<li>
-<p>Meteofrance:</p>
-<ul>
-<li>Model Arpege-Arome. </li>
-</ul>
-</li>
-<li>
-<p>ECMWF (Europe Centre for Medium Weather Forecasts): </p>
-<ul>
-<li>
-<p>Model IFS (Integrated Forecasting System). </p>
-</li>
-<li>
-<p>Model AIFS (Artificial Intelligence Forecasting System). </p>
-</li>
-<li>
-<p>Model Seas5 (Seasonal Forecasting System 5). </p>
-</li>
-</ul>
-</li>
-<li>
-<p>AEMET (Agencia Estatal de Meteorología):  </p>
-<ul>
-<li>Model Harmonie-Arome. </li>
-</ul>
-</li>
-</ul>
-<p>The data flow for weather forecasts differs considerably from the <a href="../real_time_data_flow/">real-time data flow</a>. Since weather forecasts provided by climate models cover time spans ranging from several days to weeks, storing all of these forecasts in Orion-LD and persisting them in TimeScaleDB would incur very high computational costs. Therefore, we have chosen to store the forecast files directly in Amazon S3 buckets and only process files that are requested by users or participants in the data space. To facilitate this, we have created a REST API to handle the process. Once it receives a user's request for predictions, the API processes the raw files and converts them to the <a href="../../SmartDataModels/WeatherForecastSeries/">Smart Data Model Weather Forecast Series</a> format, thus providing standardised predictions for ease of use.</p>
-<h3 id="components-of-the-data-flow">Components of the data flow</h3>
-<p>The components of the data flow used to collect predictions are as follows:</p>
-<ul>
-<li>
-<p><strong><a href="https://airflow.apache.org/">Airflow</a>:</strong> Como se explica en el <a href="../real_time_data_flow/">flujo de datos de tiempo real</a> Airflow is responsible for orchestrating and scheduling the periodic acquisition of prediction data. It is the only component shared between both data flows.</p>
-</li>
-<li>
-<p><strong><a href="https://apuntes.de/aws-certificacion-csaa/buckets/#gsc.tab=0">Bucket S3</a>:</strong> Used to store raw prediction files obtained from Open-Meteo. These files contain forecasts for different models, variables and time horizons and are kept unprocessed until requested.</p>
-</li>
-<li>
-<p><strong>SmartFlow API:</strong> REST API designed to manage access to prediction data. It retrieves raw files from the S3 bucket, processes them on demand and transforms the data into Smart Data Models, ensuring consistency and interoperability across the data space.</p>
-</li>
-<li>
-<p><strong><a href="https://apisix.apache.org/">APISIX</a>:</strong> An API Gateway that acts as the single entry point to the data space services. It is responsible for handling authentication, authorization and request routing, ensuring that only authorized users or services can access internal components. This component is already in the Fiware Data Space Connector.</p>
-</li>
-</ul>
-<h3 id="stages-of-data-flow">Stages of data flow</h3>
-<p>As explained above, the prediction data flow follows a demand-driven lifecycle that optimises storage and processing resources:</p>
-<ul>
-<li>
-<p><strong>Data acquisition:</strong> Prediction data from multiple climate models is periodically retrieved through Open-Meteo or using Airflow and stored as raw files in the S3 bucket.</p>
-</li>
-<li>
-<p><strong>On-demand processing:</strong> When a user or service requests prediction data, the SmartFlow API identifies and loads the relevant raw files from S3.</p>
-</li>
-<li>
-<p><strong>Standardisation:</strong> The requested data is transformed into the Weather Forecast Series Smart Data Model, converting variables, units and structures into a common representation.</p>
-</li>
-<li>
-<p><strong>Delivery:</strong> The standardised prediction data is returned to the requester through the API, ready for direct use in simulations, dashboards or decision-support tools.</p>
-</li>
-</ul>
-<p>To visually understand the data flow, a flow chart has been created that captures the passage of data between the different components of the flow and the interactions between them.</p>
-<p><img alt="Predictions data flow image" src="../images/predictions_flow.png" width="1200" /></p>
-<p>As shown in the diagram, access to prediction data is always mediated by the SmartFlow API, which acts as the entry point to the raw prediction files stored in Amazon S3 and ensures that all outputs conform to the Smart Data Models used within the PGTEC data space. </p>
-<p>All user and service requests are first routed through APISIX, which acts as the API Gateway and security entry point of the FIWARE connector. APISIX is responsible for authentication and authorization, ensuring that only authenticated dashboards or services can access the available endpoints. Once the credentials are validated, APISIX routes each request to the appropriate internal service, in this case, the SmartFlow API.</p>
-<p>This architecture enforces a single, secure entry point to the prediction services while maintaining a clear separation between access control, routing and data processing within the PGTEC data space.</p>
 
 
 
@@ -1594,7 +2017,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 15, 2025 18:24:22">December 15, 2025</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 30, 2026 11:54:45">November 30, 2026</span>
   </span>
 
     
@@ -1709,7 +2132,7 @@
       <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.footer", "content.code.copy", "content.action.edit", "navigation.indexes", "navigation.sections"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
         <script src="../../assets/js/data_catalog.js"></script>
       

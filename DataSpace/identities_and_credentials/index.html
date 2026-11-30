@@ -6,24 +6,28 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Documentación técnica del proyecto PGTEC-VRAIN.">
+        <meta name="description" content="Technical documentation of the PGTEC-VRAIN project.">
       
       
       
         <link rel="canonical" href="https://pgtec-vrain.github.io/DataSpace/identities_and_credentials/">
       
       
-        <link rel="prev" href="../arquitecture/">
+        <link rel="prev" href="../participants_and_services/">
       
       
         <link rel="next" href="../did/">
       
       
         
+          <link rel="alternate" href="./" hreflang="en">
+        
+          <link rel="alternate" href="../../es/DataSpace/identities_and_credentials/" hreflang="es">
+        
       
       
       <link rel="icon" href="../../assets/images/logo_PGTEC.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
   
@@ -31,7 +35,7 @@
   
 
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
       
         
         <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
@@ -86,7 +90,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#overview" class="md-skip">
+        <a href="#identities-and-verifiable-credentials" class="md-skip">
           Skip to content
         </a>
       
@@ -143,6 +147,32 @@
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Select language">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../es/DataSpace/identities_and_credentials/" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
     
     
       
@@ -483,6 +513,14 @@
           
         
       
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -519,6 +557,11 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
@@ -532,6 +575,118 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sources/metadata_datasources/aemet_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AEMET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sources/metadata_datasources/avamet_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AVAMET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sources/metadata_datasources/siah_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CHJ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../data_sources/metadata_datasources/openmeteo_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open-Meteo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -866,6 +1021,8 @@
       
         
       
+        
+      
     
     
     
@@ -954,12 +1111,44 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../participants_and_services/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Participants & Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
   
     
     
+      
+        
+      
+        
       
         
       
@@ -975,10 +1164,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_3" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" checked>
         
           
-          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
             
   
   
@@ -996,8 +1185,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_6_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1070,18 +1259,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#overview" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Overview
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Overview">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
   <a href="#identities-and-verifiable-credentials" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1090,7 +1267,8 @@
     </span>
   </a>
   
-</li>
+    <nav class="md-nav" aria-label="Identities and verifiable credentials">
+      <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#roles-in-the-data-space" class="md-nav__link">
@@ -1132,10 +1310,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#example-credential-types-in-pgtec" class="md-nav__link">
+  <a href="#credential-types-in-pgtec" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Example credential types in PGTEC
+        Credential types in PGTEC
       
     </span>
   </a>
@@ -1217,9 +1395,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../access_control/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Access Control
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1231,68 +1429,15 @@
   
   
   
-    
-    
-      
-        
-      
-    
-    
-    
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Administration
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Administration
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
     <li class="md-nav__item">
-      <a href="../admin_portal_onboarding/" class="md-nav__link">
+      <a href="../custodial_wallet/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Participant Onboarding
+    Custodial Wallet
   
 
     
@@ -1463,6 +1608,215 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Administration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../admin_portal_onboarding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Participant Onboarding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FDSC Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../network_and_certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network & Certificates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1495,18 +1849,6 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#overview" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Overview
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Overview">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
   <a href="#identities-and-verifiable-credentials" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1515,7 +1857,8 @@
     </span>
   </a>
   
-</li>
+    <nav class="md-nav" aria-label="Identities and verifiable credentials">
+      <ul class="md-nav__list">
         
           <li class="md-nav__item">
   <a href="#roles-in-the-data-space" class="md-nav__link">
@@ -1557,10 +1900,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#example-credential-types-in-pgtec" class="md-nav__link">
+  <a href="#credential-types-in-pgtec" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Example credential types in PGTEC
+        Credential types in PGTEC
       
     </span>
   </a>
@@ -1632,8 +1975,7 @@
 
   <h1>Overview</h1>
 
-<h2 id="overview">Overview</h2>
-<h3 id="identities-and-verifiable-credentials">Identities and verifiable credentials</h3>
+<h2 id="identities-and-verifiable-credentials">Identities and verifiable credentials</h2>
 <p>The PGTEC Data Space needs a reliable way to identify organisations, services and technical components that participate in it. This identity layer is the foundation for governance, access control and auditability.</p>
 <p>This page describes, at a high level, how identities and verifiable credentials are used in the data space. For concrete details on the DID formats and how to generate them with Docker, see <a href="../did/">Decentralized identifiers</a>.</p>
 <h3 id="roles-in-the-data-space">Roles in the Data Space</h3>
@@ -1668,10 +2010,10 @@
 <li>Resolves to a DID document containing public keys and service endpoints</li>
 <li>Is not tied to a single central registry or certificate authority</li>
 </ul>
-<p>In PGTEC experiments, two DID methods are used:</p>
+<p>Organisations can join with <strong>any DID method</strong>, although <strong>did:web is recommended</strong>. These are the two methods used in PGTEC:</p>
 <ul>
-<li><strong>did:web</strong>, which binds identities to existing web domains and HTTPS infrastructure</li>
-<li><strong>did:key</strong>, which derives identifiers directly from public keys and is convenient for tests and internal services</li>
+<li><strong>did:web</strong>, which binds identities to existing web domains and HTTPS infrastructure. It is the recommended method for organisations: the participants deployed by the data space use <code>did:web:&lt;participant&gt;.pgtec-vrain-dataspace.eu</code>, and their DID document is served at <code>https://&lt;participant&gt;.pgtec-vrain-dataspace.eu/.well-known/did.json</code>.</li>
+<li><strong>did:key</strong>, which derives identifiers directly from public keys. It is used for individuals and for tests, for example the identity that the <a href="../custodial_wallet/">custodial wallet</a> creates for each person.</li>
 </ul>
 <p>The practical details of did:web and did:key, including Docker-based helpers, are described in <a href="../did/">Decentralized identifiers</a>.</p>
 <h2 id="verifiable-credentials">Verifiable Credentials</h2>
@@ -1689,41 +2031,50 @@
 <li>Selective, so that holders can disclose only what is necessary</li>
 <li>Verifiable without contacting the issuer each time, using public keys published in DID documents</li>
 </ul>
-<h3 id="example-credential-types-in-pgtec">Example credential types in PGTEC</h3>
-<p>In the context of the PGTEC data space, typical credential types include:</p>
-<ul>
-<li>
-<p><strong>Membership and Role Credentials</strong>   <br />
-  State that a given organisation is a recognised data provider, data consumer or service provider in PGTEC.</p>
-</li>
-<li>
-<p><strong>Data Access Credentials</strong>   <br />
-  Grant the holder the right to access specific categories of data, spatial domains, temporal ranges or service endpoints.</p>
-</li>
-<li>
-<p><strong>Connector Atestation Credentials</strong>   <br />
-  Describe a deployed connector or technical component, including its operator, capabilities and compliance with PGTEC policies.</p>
-</li>
-<li>
-<p><strong>Delegation Credentials</strong> <br />
-  Allow an organisation to delegate certain rights or actions to another organisation or to a specific technical component.</p>
-</li>
-</ul>
-<p>The precise schemas for these credentials can evolve as the data space matures, but they all follow the same basic pattern of issuer, subject, claims and proof.</p>
+<h3 id="credential-types-in-pgtec">Credential types in PGTEC</h3>
+<p>The data space currently uses three credential types, issued by each participant's Keycloak (<a href="../keycloak/">Getting credentials</a>):</p>
+<table>
+<thead>
+<tr>
+<th>Credential</th>
+<th>Subject</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>LegalPersonCredential</code></td>
+<td>An organisation representative</td>
+<td>Identifies the organisation; used, for example, to log in to the Marketplace as a provider or consumer</td>
+</tr>
+<tr>
+<td><code>ServiceCredential</code></td>
+<td>A person or application</td>
+<td>Grants access to services of a provider. Carries <strong>roles</strong> (<code>tetis_user</code>, <code>hidris_user</code>, <code>smartflow_user</code>, <code>citizen</code>...) that the provider's policies check</td>
+</tr>
+<tr>
+<td><code>MachineCredential</code></td>
+<td>A machine or process</td>
+<td>Machine-to-machine access to APIs</td>
+</tr>
+</tbody>
+</table>
+<p>Other types described in the design of the data space (membership, delegation, connector attestation) are not issued yet. All credentials follow the same pattern of issuer, subject, claims and proof.</p>
+<p>Roles are an <strong>entitlement</strong>: they are not given to every user by default, but are linked to what an organisation is allowed to do, in many cases because it bought an offer. See <a href="../access_control/">Access control</a>.</p>
 <h3 id="credential-lifecycle">Credential Lifecycle</h3>
 <p>The identity and credential model follows a simple lifecycle:</p>
 <ol>
 <li>
 <p><strong>Registration</strong>   <br />
-   An organisation or component is identified and onboarded into the data space. The operator verifies its identity and assigns an initial DID.</p>
+   An organisation requests membership in the <a href="../../getting_started/onboarding/">onboarding portal</a> with its DID (<code>did:web</code> recommended) and signs the membership agreement. After approval by an administrator, its DID is registered in the Trust Anchor.</p>
 </li>
 <li>
 <p><strong>Issuance</strong>   <br />
-   The operator or another trusted issuer creates and signs verifiable credentials that describe the roles and rights of that subject.</p>
+   The participant's own Keycloak (OID4VC) signs credentials for its users with the participant's DID key. There is no single central issuer: every registered participant issues for its own users. People without a connector receive their credential from the <a href="https://onboarding.pgtec-vrain-dataspace.eu/ciudadania">citizen issuer</a> (<code>keycloak-ciudadania</code>).</p>
 </li>
 <li>
 <p><strong>Storage</strong>   <br />
-   The holder stores the credentials in a secure wallet or internal system, under its control.</p>
+   The holder stores the credentials in a wallet on their device, or, for people who log in with a digital certificate, in the <a href="../custodial_wallet/">custodial wallet</a>.</p>
 </li>
 <li>
 <p><strong>Presentation</strong>   <br />
@@ -1731,7 +2082,7 @@
 </li>
 <li>
 <p><strong>Verification</strong>   <br />
-   The receiving service (verifier) checks the proofs on the credentials, validates the issuer’s DID document and applies its local access policies.</p>
+   The provider's verifier checks the proofs, resolves the issuer's DID document, checks the issuer in the Trust Anchor and in its own local trusted list, and then APISIX and OPA apply the ODRL policies (<a href="../access_control/">Access control</a>).</p>
 </li>
 <li>
 <p><strong>Revocation and update</strong>   <br />
@@ -1753,13 +2104,14 @@
 <li>Better traceability of who accessed what, under which authorisation</li>
 </ul>
 <h2 id="current-status">Current status</h2>
-<p>The identity and credential layer in PGTEC is being developed progressively:</p>
+<p>The identity layer is <strong>in operation</strong> in the PGTEC data space:</p>
 <ul>
-<li>DIDs and DID documents are used in experimental setups to model participants and services.</li>
-<li>Docker-based tools are provided to generate DIDs from existing keys and certificates.</li>
-<li>The verifiable credential schemas and onboarding workflows are being refined based on project requirements.</li>
+<li>Every participant has a DID registered in the Trust Anchor.</li>
+<li>Each participant's Keycloak issues <code>LegalPersonCredential</code>, <code>ServiceCredential</code> and <code>MachineCredential</code> with OID4VC. Wallets compatible with OID4VCI/OID4VP are supported, such as the EUDI reference wallet and the Lissi wallet.</li>
+<li>Users without a wallet can log in with a digital certificate (FNMT/ACCV) through the custodial wallet.</li>
+<li>Access to services is decided by credentials, the providers' local trusted lists and ODRL policies.</li>
 </ul>
-<p>As the data space moves towards a more operational state, the processes described in <a href="../../getting_started/join_data_space/">Join data space</a> will rely increasingly on this identity and credential model to onboard, manage and audit participants in a scalable way.</p>
+<p>Still evolving: revocation and update processes of credentials, schemas of additional credential types, and how issuers are discovered when participants run in different clusters. The process to join the data space is described in <a href="../../getting_started/join_data_space/">Join data space</a>.</p>
 
 
 
@@ -1782,7 +2134,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 12, 2025 11:18:26">December 12, 2025</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 30, 2026 11:54:45">November 30, 2026</span>
   </span>
 
     
@@ -1802,11 +2154,12 @@
   <span class="md-source-file__fact">
     <span class="md-icon" title="Contributors">
       
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z"/></svg>
       
     </span>
     <nav>
       
+        <a href="mailto:alexchaumegarcia@gmail.com">Chaume</a>, 
         <a href="mailto:bgralop@epsg.upv.es">begralop</a>
     </nav>
   </span>
@@ -1833,14 +2186,14 @@
   
   <nav class="md-footer__inner md-grid md-footer-nav pg-prevnext" aria-label="Page navigation">
     
-      <a href="../arquitecture/"
+      <a href="../participants_and_services/"
          class="md-footer__link md-footer__link--prev"
          rel="prev">
         <div class="md-footer__button md-icon">
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
         </div>
         <div class="md-footer__title">
-          <div class="md-ellipsis">Architecture</div>
+          <div class="md-ellipsis">Participants & Services</div>
         </div>
       </a>
     
@@ -1897,7 +2250,7 @@
       <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.footer", "content.code.copy", "content.action.edit", "navigation.indexes", "navigation.sections"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
       
         <script src="../../assets/js/data_catalog.js"></script>
       

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Documentación técnica del proyecto PGTEC-VRAIN.">
+        <meta name="description" content="Technical documentation of the PGTEC-VRAIN project.">
       
       
       
@@ -16,18 +16,22 @@
       
       
         
+          <link rel="alternate" href="/" hreflang="en">
+        
+          <link rel="alternate" href="/es/" hreflang="es">
+        
       
       
       <link rel="icon" href="assets/images/logo_PGTEC.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
     
     
   
-    <title>PGTEC - VRAIN</title>
+    <title>Home - PGTEC - VRAIN</title>
   
 
     
-      <link rel="stylesheet" href="assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
       
         
         <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
@@ -80,6 +84,11 @@
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
+      
+        
+        <a href="#why-pgtec" class="md-skip">
+          Skip to content
+        </a>
       
     </div>
     <div data-md-component="announce">
@@ -134,6 +143,32 @@
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Select language">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="/es/" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
     
     
       
@@ -195,227 +230,266 @@
     
     <div class="md-container" data-md-component="container">
       
-       
+      
+
         
           
         
       
+
 <style>
-  .pg-hero {
-    background: var(--md-primary-fg-color);
-    color: #e9eef3;
-    padding: 6rem 0 2rem;
-  }
-  .md-main__inner > .md-content > article:first-of-type {
-    margin-top: 0 !important;
-  }
-  .pg-hero__container {
-    max-width: 880px;
-    margin: 0 auto;
-    padding: 0 1rem;
-    text-align: center;
-  }
-  .pg-hero__title {
-    margin: 0.35rem 0 0;
-    font-size: clamp(2.7rem, 7vw, 3.8rem);
-    line-height: 1.05;
-    font-weight: 800;
-    font-family: "FK Grotesk", sans-serif;
-    letter-spacing: -0.02em;
-  }
-  .pg-hero__subtitle {
-    margin: 1rem auto 1.6rem;
-    max-width: 720px;
-    font-size: clamp(1.05rem, 2.4vw, 1.15rem);
-    color: rgba(255, 255, 255, 0.9);
-  }
-  .pg-cta {
-    display: flex;
-    gap: 1rem;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-  .md-button {
-    padding: 0.9rem 1.8rem;
-    font-size: 1rem;
-    border-radius: 8px;
-  }
-  .md-button--primary {
-    background: var(--pg-accent-color);
-    border-color: var(--pg-accent-color);
+  /* ---- Hero ---- */
+  .home-hero {
+    position: relative;
+    overflow: hidden;
     color: #fff;
+    background:
+      radial-gradient(circle at 82% 18%, rgba(232, 149, 59, 0.28), transparent 38%),
+      linear-gradient(135deg, #00223b 0%, #0a3d63 55%, #125c92 100%);
   }
-  .md-button--primary:hover {
-    filter: brightness(0.95);
-  }
-  .md-button--outline {
-    background: transparent;
-    border: 2px solid var(--pg-accent-color);
-    color: #fff;
-  }
-  .md-button--outline:hover {
-    border-color: var(--pg-accent-color);
-    background: rgba(255, 255, 255, 0.08);
-  }
-  .pg-cta__icon {
-    width: 18px;
-    height: 18px;
-    vertical-align: -3px;
-    margin-right: 0.5rem;
-  }
-  article > h1 {
-    display: none;
-  }
-  .pg-feature {
-    background: #fff;
-    color: #222;
-    padding: 3.5rem 0 1.5rem;
-  }
-  [data-md-color-scheme="slate"] .pg-feature {
-    background: var(--md-default-bg-color);
-    color: var(--md-default-fg-color);
-  }
-  .pg-feature__inner {
-    max-width: 980px;
-    margin: 0 auto;
-    padding: 0 1rem;
-    text-align: center;
-  }
-  .pg-feature__img {
-    width: 160px;
-    height: auto;
+  .home-hero__waves {
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 90px;
     display: block;
-    margin: 0 auto 1.2rem;
   }
-  .pg-feature__caption {
-    font-size: 1.5rem;
-    opacity: 0.95;
-    font-weight: 700;
-    margin-bottom: 0.6rem;
-  }
-  .pg-feature__lead {
-    max-width: 920px;
-    margin: 0.5rem auto 2rem;
-    font-size: 0.98rem;
-    line-height: 1.6;
-    opacity: 0.92;
-  }
-  .pg-feature__lead strong {
-    font-weight: 700;
-  }
-  .pg-cards {
-    background: #fff;
-    color: #222;
-    padding: 0.5rem 0 4rem;
-  }
-  [data-md-color-scheme="slate"] .pg-cards {
-    background: var(--md-default-bg-color);
-    color: var(--md-default-fg-color);
-  }
-  .pg-cards__inner {
-    max-width: 1100px;
+  .home-hero__inner {
+    position: relative;
+    max-width: 62rem;
     margin: 0 auto;
-    padding: 0 1rem;
-  }
-  .pg-cardgrid {
+    padding: 3.2rem 1rem 5.2rem;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.2rem;
+    grid-template-columns: 1fr auto;
+    gap: 2.5rem;
+    align-items: center;
   }
-  @media (max-width: 980px) {
-    .pg-cardgrid {
-      grid-template-columns: 1fr;
-    }
+  .home-hero__eyebrow {
+    display: inline-block;
+    padding: 0.2rem 0.7rem;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 2rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
   }
-  .pg-card {
-    border: 1px solid rgba(0, 0, 0, 0.08);
-    border-radius: 12px;
-    padding: 1.2rem;
-    background: #fff;
-    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.02);
+  .home-hero h1.home-hero__title {
+    margin: 0.8rem 0 0.2rem;
+    color: #fff;
+    font-family: "FK Grotesk", sans-serif;
+    font-size: clamp(2.6rem, 6vw, 3.6rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1;
   }
-  .pg-card:hover {
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-    transform: translateY(-1px);
-    transition: box-shadow 0.2s ease, transform 0.2s ease;
-  }
-  [data-md-color-scheme="slate"] .pg-card {
-    background: #0f1419;
-    border-color: rgba(255, 255, 255, 0.06);
-  }
-  .pg-card h3 {
-    margin: 0.2rem 0 0.35rem;
+  .home-hero__name {
+    margin: 0 0 0.9rem;
+    max-width: 32rem;
     font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+  .home-hero__lead {
+    margin: 0 0 1.5rem;
+    max-width: 32rem;
+    font-size: 0.8rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.82);
+  }
+  .home-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+  }
+  .home-hero__button {
+    padding: 0.6rem 1.2rem;
+    border: 2px solid #e8953b;
+    border-radius: 0.4rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #fff !important;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+  }
+  .home-hero__button:hover {
+    transform: translateY(-1px);
+    background: rgba(255, 255, 255, 0.1);
+  }
+  .home-hero__button--primary,
+  .home-hero__button--primary:hover {
+    background: #e8953b;
+  }
+  .home-hero__button--primary:hover {
+    background: #c86c09;
+    border-color: #c86c09;
+  }
+  .home-hero__logo {
+    width: 14rem;
+    height: 14rem;
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 0 0.9rem rgba(255, 255, 255, 0.08), 0 1.2rem 2.5rem rgba(0, 0, 0, 0.3);
   }
-  .pg-card p {
-    margin: 0 0 0.9rem;
-    opacity: 0.85;
-    font-size: 0.95rem;
+  .home-hero__logo img {
+    width: 68%;
+    height: auto;
   }
-  .pg-card .md-button {
-    margin-top: 0.2rem;
+  @media (max-width: 760px) {
+    .home-hero__inner { grid-template-columns: 1fr; text-align: center; }
+    .home-hero__name, .home-hero__lead { margin-left: auto; margin-right: auto; }
+    .home-hero__actions { justify-content: center; }
+    .home-hero__logo { display: none; }
   }
-  .pg-i {
-    width: 18px;
-    height: 18px;
-    opacity: 0.9;
+
+  /* ---- Page content ---- */
+  .md-main__inner { margin-top: 0; }
+  .md-content__inner {
+    max-width: 62rem;
+    margin: 0 auto !important;
   }
-  .md-header__source {
-    display: flex !important;
-    opacity: 1 !important;
+  .md-content__inner::before { display: none; }
+  .md-content__inner > h1 { display: none; }
+  .md-content__button { display: none; }
+
+  .md-typeset .home-section {
+    margin: 2.4rem 0 0.3rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+    text-align: center;
   }
-  .md-header__source a {
+  .md-typeset .home-intro {
+    margin: 0 auto 1.4rem;
+    max-width: 36rem;
+    text-align: center;
+    opacity: 0.75;
+  }
+
+  .home-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.8rem;
+    margin-top: 0.5rem;
+  }
+  .home-step {
+    padding: 0.9rem 0.8rem;
+    border-top: 0.2rem solid #e8953b;
+    border-radius: 0.4rem;
+    background: #f3f7fa;
+  }
+  .md-typeset .home-step p {
+    margin: 0;
+    text-align: center;
+    font-size: 0.68rem;
+    line-height: 1.5;
+  }
+  .md-typeset .home-step strong {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-size: 0.85rem;
+    color: #00223b;
+  }
+  .md-typeset .home-step .twemoji {
+    display: block;
+    width: 1.8rem;
+    height: 1.8rem;
+    margin: 0 auto 0.3rem;
+    color: #125c92;
+  }
+
+  .md-typeset .grid.cards.home-cards > ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 0.8rem;
+  }
+  .md-typeset .grid.cards.home-cards > ul > li {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 1.1rem;
+    border: 1px solid #dde5ec;
+    border-radius: 0.6rem;
+    transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
+  }
+  .md-typeset .grid.cards.home-cards > ul > li:hover {
+    transform: translateY(-3px);
+    border-color: #e8953b;
+    box-shadow: 0 0.6rem 1.4rem rgba(0, 34, 59, 0.12);
+  }
+  .md-typeset .home-cards li > p { margin: 0 0 0.5rem; }
+  .md-typeset .home-cards li > p:last-child { margin: auto 0 0; }
+  .md-typeset .home-cards li > p:first-child .twemoji {
+    width: 1.6rem;
+    height: 1.6rem;
+    margin-right: 0.4rem;
+    vertical-align: middle;
+    color: #125c92;
+  }
+
+  .md-typeset .home-services p {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+  }
+  .md-typeset .home-services a {
+    padding: 0.45rem 1rem;
+    border-radius: 2rem;
+    background: #00223b;
     color: #fff !important;
+    font-size: 0.72rem;
+    font-weight: 600;
+  }
+  .md-typeset .home-services a:hover { background: #125c92; }
+
+  .home-origin {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: center;
+    margin: 2.8rem 0 2rem;
+    padding: 1.2rem;
+    border-radius: 0.8rem;
+    background: #f3f7fa;
+  }
+  .md-typeset .home-origin img { display: block; width: 100%; height: 14rem; object-fit: cover; border-radius: 0.5rem; }
+  .md-typeset .home-origin h2 { margin: 0 0 0.5rem; }
+  @media (max-width: 760px) {
+    .home-steps { grid-template-columns: repeat(2, 1fr); }
+    .home-origin { grid-template-columns: 1fr; }
   }
 </style>
 
-<section class="pg-hero">
-  <div class="pg-hero__container">
-    <h1 class="pg-hero__title">
-      <span class="pg-hero__brand">PGTEC</span>
-      <span class="pg-hero__headline">
-        Plataforma para la Gestión de prevención Temprana de Emergencias
-        Climáticas
-      </span>
-    </h1>
-
-    <p class="pg-hero__subtitle">
-      Support & Documentation for
-      <span class="pg-hero__em">Climate Emergency</span> management.
-    </p>
-
-    <div class="pg-cta">
-      <a class="md-button md-button--primary" href="./welcome"
-        >Welcome</a
-      >
-      <a
-        class="md-button md-button--outline"
-        href="https://github.com/pgtec-vrain/pgtec-vrain.github.io"
-        target="_blank"
-        rel="noopener"
-      >
-        <svg
-          class="pg-cta__icon"
-          viewBox="0 0 16 16"
-          fill="currentColor"
-          aria-hidden="true"
-        >
-          <path
-            d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38
-            0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52
-            0-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95
-            0-.87.31-1.59.82-2.15-.08-.2-.36-1.01.08-2.11 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27
-            c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.91.08 2.11.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48
-            0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"
-          />
-        </svg>
-        Go to GitHub
-      </a>
+<section class="home-hero">
+  <div class="home-hero__inner">
+    <div>
+      <span class="home-hero__eyebrow">Climate &amp; weather data space</span>
+      <h1 class="home-hero__title">PGTEC</h1>
+      <p class="home-hero__name" lang="es">
+        Plataforma para la Gestión de prevención Temprana de Emergencias Climáticas
+      </p>
+      <p class="home-hero__lead">
+        
+        Trusted data and services for the early prevention and management of
+        climate emergencies. Documentation and support for providers and users.
+        
+      </p>
+      <div class="home-hero__actions">
+        <a class="home-hero__button home-hero__button--primary" href="welcome/">Welcome</a>
+        <a class="home-hero__button" href="getting_started/join_data_space/">Join the data space</a>
+        <a class="home-hero__button" href="https://github.com/pgtec-vrain/pgtec-vrain.github.io" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="home-hero__logo">
+      <img src="assets/images/logo_PGTEC.svg" alt="PGTEC logo">
     </div>
   </div>
+  <svg class="home-hero__waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 45C240 90 480 0 720 30S1200 90 1440 35V90H0Z" fill="#ffffff" opacity="0.25"/>
+    <path d="M0 65C260 25 520 90 780 62S1220 30 1440 62V90H0Z" fill="#ffffff"/>
+  </svg>
 </section>
 
       <main class="md-main" data-md-component="main">
@@ -694,6 +768,14 @@
           
         
       
+        
+      
+        
+      
+        
+      
+        
+      
     
     
     
@@ -730,6 +812,11 @@
 
             </a>
             
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
           </div>
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
@@ -743,6 +830,118 @@
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
             
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="data_sources/metadata_datasources/aemet_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AEMET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="data_sources/metadata_datasources/avamet_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AVAMET
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="data_sources/metadata_datasources/siah_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CHJ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="data_sources/metadata_datasources/openmeteo_datasource/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open-Meteo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
               
             
           </ul>
@@ -1075,6 +1274,8 @@
       
         
       
+        
+      
     
     
     
@@ -1165,8 +1366,40 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="DataSpace/participants_and_services/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Participants & Services
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
     
     
+      
+        
+      
+        
       
         
       
@@ -1182,10 +1415,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" >
         
           
-          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
             
   
   
@@ -1203,8 +1436,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1270,9 +1503,29 @@
 
               
             
-          </ul>
-        </nav>
-      
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="DataSpace/access_control/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Access Control
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1284,68 +1537,15 @@
   
   
   
-    
-    
-      
-        
-      
-    
-    
-    
-      
-    
-    
-    <li class="md-nav__item md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_4" >
-        
-          
-          <label class="md-nav__link" for="__nav_6_4" id="__nav_6_4_label" tabindex="0">
-            
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Administration
-  
-
-    
-  </span>
-  
-  
-
-            <span class="md-nav__icon md-icon"></span>
-          </label>
-        
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_4">
-            <span class="md-nav__icon md-icon"></span>
-            
-  
-    Administration
-  
-
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
-              
-                
-  
-  
-  
-  
     <li class="md-nav__item">
-      <a href="DataSpace/admin_portal_onboarding/" class="md-nav__link">
+      <a href="DataSpace/custodial_wallet/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Participant Onboarding
+    Custodial Wallet
   
 
     
@@ -1516,6 +1716,215 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_6" id="__nav_6_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Administration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="DataSpace/admin_portal_onboarding/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Participant Onboarding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="DataSpace/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FDSC Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="DataSpace/deployment/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Deployment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="DataSpace/network_and_certificates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network & Certificates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="DataSpace/operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1543,6 +1952,25 @@
   
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#why-pgtec" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why PGTEC
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -1553,7 +1981,7 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
-                 
+                
                   
   
 
@@ -1568,79 +1996,85 @@
   
 
 
-<style>
-article > h1 {
-    display: none
-}
+  <h1>Home</h1>
 
-body > header > nav > div.md-header__title.md-header__title--active > div > div:nth-child(2){
-    font-weight: 700;   
-}
-.package-icon{
-    width: 5rem;
-}
-body > div.md-container > main > div > div > article > a{
-    display: none
-}
+<h2 class="home-section">From data to decisions</h2>
 
-.md-main__inner > .md-content > article {
-    margin-top: 0 !important;
-    padding-top: 0 !important;
-}
-
-article h1 {
-    margin-bottom: 0.8rem;
-}
-article p {
-    margin-top: 0.5rem;
-    margin-bottom: 1rem;
-}
-
-
-</style>
-
-<div style="text-align: center;">
-
-<img class="package-icon skip-glightbox" src="assets/images/logo_PGTEC.svg">
-  <h1>Information of PGTEC</h1>
-    <p style="text-align: center;">A climate and weather <strong>data space</strong> that connects <strong>providers</strong> and <strong>users</strong> through shared standards, governance and interoperability, enabling trusted reuse of information for <strong>early warning</strong> and <strong>risk management</strong>.</p>
+<div class="home-steps">
+<div class="home-step">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4.93 4.93A9.97 9.97 0 0 0 2 12c0 2.76 1.12 5.26 2.93 7.07l1.41-1.41A7.94 7.94 0 0 1 4 12c0-2.21.89-4.22 2.34-5.66zm14.14 0-1.41 1.41A7.96 7.96 0 0 1 20 12c0 2.22-.89 4.22-2.34 5.66l1.41 1.41A9.97 9.97 0 0 0 22 12c0-2.76-1.12-5.26-2.93-7.07M7.76 7.76A5.98 5.98 0 0 0 6 12c0 1.65.67 3.15 1.76 4.24l1.41-1.41A4 4 0 0 1 8 12c0-1.11.45-2.11 1.17-2.83zm8.48 0-1.41 1.41A4 4 0 0 1 16 12c0 1.11-.45 2.11-1.17 2.83l1.41 1.41A5.98 5.98 0 0 0 18 12c0-1.65-.67-3.15-1.76-4.24M12 10a2 2 0 0 0-2 2 2 2 0 0 0 2 2 2 2 0 0 0 2-2 2 2 0 0 0-2-2"/></svg></span> <strong>Observe</strong>
+Real-time observations from AEMET, AVAMET and CHJ.</p>
 </div>
+<div class="home-step">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 12c.53.14.85.69.71 1.22l-1.3 4.83c-.14.54-.69.85-1.22.71a.967.967 0 0 1-.69-1.22l1.28-4.83c.14-.54.69-.85 1.22-.71m4 0c.53.14.85.69.71 1.22l-2.07 7.73c-.14.55-.69.85-1.23.71-.53-.16-.85-.69-.71-1.23l2.08-7.72c.14-.54.69-.85 1.22-.71m4 0c.53.14.85.69.71 1.22l-1.3 4.83c-.14.54-.69.85-1.22.71a.967.967 0 0 1-.69-1.22l1.28-4.83c.14-.54.69-.85 1.22-.71m0-2V9a5 5 0 0 0-5-5C9.5 4 7.45 5.82 7.06 8.19 6.73 8.07 6.37 8 6 8a3 3 0 0 0-3 3c0 1.11.6 2.08 1.5 2.6v-.01c.5.28.64.91.37 1.37-.28.47-.87.64-1.37.36v.01A4.98 4.98 0 0 1 1 11a5 5 0 0 1 5-5c1-2.35 3.3-4 6-4 3.43 0 6.24 2.66 6.5 6.03L19 8a4 4 0 0 1 4 4c0 1.5-.8 2.77-2 3.46-.5.27-1.09.11-1.37-.37-.27-.48-.13-1.09.37-1.37v.01c.6-.34 1-.99 1-1.73a2 2 0 0 0-2-2z"/></svg></span> <strong>Forecast</strong>
+Several weather prediction models through Open-Meteo and AEMET.</p>
+</div>
+<div class="home-step">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33m0-6h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2V6h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0C17.22 5.53 18.61 6 20 6m0 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33"/></svg></span> <strong>Simulate</strong>
+Hydrological and flood models that run on the shared data.</p>
+</div>
+<div class="home-step">
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a2 2 0 0 0-2 2 2 2 0 0 0 0 .29C7.12 5.14 5 7.82 5 11v6l-2 2v1h18v-1l-2-2v-6c0-3.18-2.12-5.86-5-6.71A2 2 0 0 0 14 4a2 2 0 0 0-2-2m0 4a5 5 0 0 1 5 5v7H7v-7a5 5 0 0 1 5-5m9 1v6h2V7zm0 8v2h2v-2zm-11 6a2 2 0 0 0 2 2 2 2 0 0 0 2-2z"/></svg></span> <strong>Act</strong>
+Dashboards and alerts for emergency management.</p>
+</div>
+</div>
+<h2 class="home-section">Explore the documentation</h2>
 
-<div class="grid cards cols-3">
+<p class="home-intro">Start with the basics or go straight to the part you need.</p>
+
+<div class="grid cards home-cards">
 <ul>
 <li>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2S7 4 7 12c0 3.1.76 5.75 1.67 7.83A2 2 0 0 0 10.5 21h3a2 2 0 0 0 1.83-1.17C16.25 17.75 17 15.1 17 12c0-8-5-10-5-10m1.5 17h-3c-1-2.24-1.5-4.59-1.5-7 0-4.64 1.9-6.8 3-7.67 1.1.87 3 3.03 3 7.67 0 2.41-.5 4.76-1.5 7m6.5 3-3.86-1.55c.7-1.53 1.2-3.11 1.51-4.72m-9.79 4.72L4 22l2.35-6.27c.31 1.61.81 3.19 1.51 4.72M12 12c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2"/></svg></span> <strong>Getting started</strong></p>
-<p>Start by learning the basics of PGTEC.</p>
-<p><a href="getting_started/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Learn more</a></p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m13.13 22.19-1.63-3.83c1.57-.58 3.04-1.36 4.4-2.27zM5.64 12.5l-3.83-1.63 6.1-2.77C7 9.46 6.22 10.93 5.64 12.5M19.22 4c.28 0 .53 0 .74.05.17 1.39-.02 4.25-3.3 7.53-1.7 1.71-3.73 3.02-6.01 3.89l-2.15-2.1c.92-2.31 2.23-4.34 3.92-6.03C15.18 4.58 17.64 4 19.22 4m0-2c-1.98 0-4.98.69-8.22 3.93-2.19 2.19-3.5 4.6-4.35 6.71-.28.75-.09 1.57.46 2.13l2.13 2.12c.38.38.89.61 1.42.61.23 0 .47-.06.7-.15A19.1 19.1 0 0 0 18.07 13c5.66-5.66 3.54-10.61 3.54-10.61S20.7 2 19.22 2m-4.68 7.46c-.78-.78-.78-2.05 0-2.83s2.05-.78 2.83 0c.77.78.78 2.05 0 2.83s-2.05.78-2.83 0m-5.66 7.07-1.41-1.41zM6.24 22l3.64-3.64c-.34-.09-.67-.24-.97-.45L4.83 22zM2 22h1.41l4.77-4.76-1.42-1.41L2 20.59zm0-2.83 4.09-4.08c-.21-.3-.36-.62-.45-.97L2 17.76z"/></svg></span> <strong>Getting started</strong></p>
+<p>What PGTEC is, what it offers and how to join.</p>
+<p><a href="getting_started/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Start here</a></p>
 </li>
 <li>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"/></svg></span> <strong>Data Sources</strong></p>
-<p>Information of data sources for climate emergency management.   </p>
-<p><a href="data_sources/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Learn more</a></p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 6.5c-1.7 0-3 1.3-3 3v.2l-2 .7c-.6-1.2-1.8-2.1-3.2-2.3V5.9C14 5.6 15 4.4 15 3c0-1.7-1.3-3-3-3S9 1.3 9 3c0 1.4 1 2.6 2.2 2.9v2.2c-1.3.2-2.5 1.1-3.2 2.3l-2-.7v-.2c0-1.7-1.3-3-3-3s-3 1.3-3 3 1.3 3 3 3c1.1 0 2-.6 2.5-1.4l2 .7c-.2 1.3.2 2.7 1.1 3.7l-1.4 1.8Q6.6 17 6 17c-1.7 0-3 1.3-3 3s1.3 3 3 3 3-1.3 3-3q0-1.05-.6-1.8l1.4-1.8c1.4.8 3 .8 4.4 0l1.4 1.8q-.6.75-.6 1.8c0 1.7 1.3 3 3 3s3-1.3 3-3-1.3-3-3-3c-.4 0-.9.1-1.2.3l-1.4-1.8c.9-1 1.3-2.4 1.1-3.7l2-.7c.5.8 1.5 1.4 2.5 1.4 1.7 0 3-1.3 3-3s-1.3-3-3-3m-18 4c-.5 0-1-.4-1-1s.5-1 1-1 1 .4 1 1-.5 1-1 1M6 21c-.6 0-1-.5-1-1s.4-1 1-1 1 .5 1 1-.4 1-1 1m5-18c0-.5.4-1 1-1s1 .5 1 1-.4 1-1 1-1-.5-1-1m1 12c-1.4 0-2.5-1.1-2.5-2.5S10.6 10 12 10s2.5 1.1 2.5 2.5S13.4 15 12 15m6 4c.5 0 1 .5 1 1s-.5 1-1 1-1-.5-1-1 .5-1 1-1m3-8.5c-.5 0-1-.4-1-1s.5-1 1-1 1 .4 1 1-.5 1-1 1"/></svg></span> <strong>Data Space</strong></p>
+<p>Architecture, participants, identities, access control and guides.</p>
+<p><a href="DataSpace/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Explore</a></p>
 </li>
 <li>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16v-3c0-1.11-.89-2-2-2h-6V8h2V2H9v6h2v3H5c-1.11 0-2 .89-2 2v3H1v6h6v-6H5v-3h6v3H9v6h6v-6h-2v-3h6v3h-2v6h6v-6zM11 4h2v2h-2zM5 20H3v-2h2zm8 0h-2v-2h2zm8 0h-2v-2h2z"/></svg></span> <strong>Data Flow</strong></p>
-<p>The guide of a complete environment for the project.</p>
-<p><a href="pipeline/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Learn more</a></p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7v10c0 2.21 3.59 4 8 4s8-1.79 8-4V7c0-2.21-3.58-4-8-4m6 14c0 .5-2.13 2-6 2s-6-1.5-6-2v-2.23c1.61.78 3.72 1.23 6 1.23s4.39-.45 6-1.23zm0-4.55c-1.3.95-3.58 1.55-6 1.55s-4.7-.6-6-1.55V9.64c1.47.83 3.61 1.36 6 1.36s4.53-.53 6-1.36zM12 9C8.13 9 6 7.5 6 7s2.13-2 6-2 6 1.5 6 2-2.13 2-6 2"/></svg></span> <strong>Data Sources</strong></p>
+<p>Information of the data sources for climate emergency management.</p>
+<p><a href="data_sources/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> See the sources</a></p>
 </li>
 <li>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 13.5c0 1.76-1.3 3.22-3 3.46V20a2 2 0 0 1-2 2h-3.8v-.3a2.7 2.7 0 0 0-2.7-2.7c-1.5 0-2.7 1.21-2.7 2.7v.3H4a2 2 0 0 1-2-2v-3.8h.3C3.79 16.2 5 15 5 13.5s-1.21-2.7-2.7-2.7H2V7a2 2 0 0 1 2-2h3.04c.24-1.7 1.7-3 3.46-3s3.22 1.3 3.46 3H17a2 2 0 0 1 2 2v3.04c1.7.24 3 1.7 3 3.46M17 15h1.5a1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5H17V7h-5V5.5A1.5 1.5 0 0 0 10.5 4 1.5 1.5 0 0 0 9 5.5V7H4v2.12c1.76.68 3 2.38 3 4.38s-1.25 3.7-3 4.38V20h2.12a4.7 4.7 0 0 1 4.38-3c2 0 3.7 1.25 4.38 3H17z"/></svg></span> <strong>Smart Data Models</strong>  </p>
-<p>Description of the data models used.</p>
-<p><a href="SmartDataModels/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Learn more</a></p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 11h-3.18C14.4 9.84 13.3 9 12 9s-2.4.84-2.82 2H6c-.33 0-2-.1-2-2V8c0-1.83 1.54-2 2-2h10.18C16.6 7.16 17.7 8 19 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3c-1.3 0-2.4.84-2.82 2H6C4.39 4 2 5.06 2 8v1c0 2.94 2.39 4 4 4h3.18c.42 1.16 1.52 2 2.82 2s2.4-.84 2.82-2H18c.33 0 2 .1 2 2v1c0 1.83-1.54 2-2 2H7.82C7.4 16.84 6.3 16 5 16a3 3 0 0 0-3 3 3 3 0 0 0 3 3c1.3 0 2.4-.84 2.82-2H18c1.61 0 4-1.07 4-4v-1c0-2.93-2.39-4-4-4m1-7a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1M5 20a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1"/></svg></span> <strong>Data Flow</strong></p>
+<p>How real-time data and forecasts travel through the platform.</p>
+<p><a href="pipeline/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Follow the flow</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 13.5c0 1.76-1.3 3.22-3 3.46V20a2 2 0 0 1-2 2h-3.8v-.3a2.7 2.7 0 0 0-2.7-2.7c-1.5 0-2.7 1.21-2.7 2.7v.3H4a2 2 0 0 1-2-2v-3.8h.3C3.79 16.2 5 15 5 13.5s-1.21-2.7-2.7-2.7H2V7a2 2 0 0 1 2-2h3.04c.24-1.7 1.7-3 3.46-3s3.22 1.3 3.46 3H17a2 2 0 0 1 2 2v3.04c1.7.24 3 1.7 3 3.46M17 15h1.5a1.5 1.5 0 0 0 1.5-1.5 1.5 1.5 0 0 0-1.5-1.5H17V7h-5V5.5A1.5 1.5 0 0 0 10.5 4 1.5 1.5 0 0 0 9 5.5V7H4v2.12c1.76.68 3 2.38 3 4.38s-1.25 3.7-3 4.38V20h2.12a4.7 4.7 0 0 1 4.38-3c2 0 3.7 1.25 4.38 3H17z"/></svg></span> <strong>Smart Data Models</strong></p>
+<p>The common data models that make the information interoperable.</p>
+<p><a href="SmartDataModels/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> See the models</a></p>
+</li>
+<li>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M15 4a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 1.9a2.1 2.1 0 1 1 0 4.2A2.1 2.1 0 0 1 12.9 8 2.1 2.1 0 0 1 15 5.9M4 7v3H1v2h3v3h2v-3h3v-2H6V7zm11 6c-2.67 0-8 1.33-8 4v3h16v-3c0-2.67-5.33-4-8-4m0 1.9c2.97 0 6.1 1.46 6.1 2.1v1.1H8.9V17c0-.64 3.1-2.1 6.1-2.1"/></svg></span> <strong>Join the data space</strong></p>
+<p>Request membership, get your credentials and use the services.</p>
+<p><a href="getting_started/join_data_space/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> How to join</a></p>
 </li>
 </ul>
-<!-- - :material-sync: **Smart Flow**
+</div>
+<h2 class="home-section">Services in the data space</h2>
 
-    Python-based scripts designed with Airflow and FastAPI to manage and automate data processing pipelines.
+<p class="home-intro">Access requires a verifiable credential. See <a href="DataSpace/participants_and_services/">participants and services</a>.</p>
 
-    [:octicons-arrow-right-24: Learn more](SmartFlow/index.md) -->
-<ul>
-<li>
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M8.4 18.2q.6.75.6 1.8c0 1.7-1.3 3-3 3s-3-1.3-3-3 1.3-3 3-3q.6 0 1.2.3l1.4-1.8c-.9-1-1.3-2.4-1.1-3.7l-2-.7c-.5.8-1.4 1.4-2.5 1.4-1.7 0-3-1.3-3-3s1.3-3 3-3 3 1.3 3 3v.2l2 .7c.6-1.2 1.8-2.1 3.2-2.3V5.9C10 5.6 9 4.4 9 3c0-1.7 1.3-3 3-3s3 1.3 3 3c0 1.4-1 2.6-2.2 2.9v2.2c1.4.2 2.6 1.1 3.2 2.3l2-.7v-.2c0-1.7 1.3-3 3-3s3 1.3 3 3-1.3 3-3 3c-1.1 0-2-.6-2.5-1.4l-2 .7c.2 1.3-.2 2.7-1.1 3.7l1.4 1.8q.6-.3 1.2-.3c1.7 0 3 1.3 3 3s-1.3 3-3 3-3-1.3-3-3q0-1.05.6-1.8l-1.4-1.8c-1.4.8-3 .8-4.4 0z"/></svg></span> <strong>Data Space</strong></p>
-<p>Overview of the PGTEC data space architecture, governance model, identities and access control.</p>
-<p><a href="DataSpace/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> Learn more</a></p>
-</li>
-</ul>
+<div class="home-services">
+<p><a href="https://tetis-dashboard-iiama.pgtec-vrain-dataspace.eu/">TETIS Dashboard</a>
+<a href="https://water4cast-dashboard-iiama.pgtec-vrain-dataspace.eu/">Water4Cast</a>
+<a href="https://hidris-vrain.pgtec-vrain-dataspace.eu/">Hidris</a>
+<a href="https://nowcast-vrain.pgtec-vrain-dataspace.eu/">Nowcast</a>
+<a href="https://smartflow-vrain.pgtec-vrain-dataspace.eu/auth">SmartFlow API</a>
+<a href="https://marketplace.pgtec-vrain-dataspace.eu/">Marketplace</a></p>
+</div>
+<div class="home-origin">
+<p><img alt="L'Horta Sud (Valencia) flooded after the DANA of 29 October 2024" src="welcome/images/dana.png" /></p>
+<div>
+<h2 id="why-pgtec">Why PGTEC</h2>
+<p>PGTEC was born after the DANA floods of October 2024 in the province of Valencia, to give public administrations, emergency agencies and companies access to reliable climate information when decisions have to be made.</p>
+<p><a href="welcome/"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.22 19.03a.75.75 0 0 1 0-1.06L18.19 13H3.75a.75.75 0 0 1 0-1.5h14.44l-4.97-4.97a.749.749 0 0 1 .326-1.275.75.75 0 0 1 .734.215l6.25 6.25a.75.75 0 0 1 0 1.06l-6.25 6.25a.75.75 0 0 1-1.06 0"/></svg></span> About the project</a></p>
+</div>
 </div>
 
 
@@ -1664,7 +2098,7 @@ article p {
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 16, 2025 13:46:55">December 16, 2025</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 30, 2026 11:54:45">November 30, 2026</span>
   </span>
 
     
@@ -1704,7 +2138,7 @@ article p {
 
 
 
-                 
+                
               </article>
             </div>
           
@@ -1755,7 +2189,7 @@ article p {
       <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.footer", "content.code.copy", "content.action.edit", "navigation.indexes", "navigation.sections"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
       
         <script src="assets/js/data_catalog.js"></script>
       

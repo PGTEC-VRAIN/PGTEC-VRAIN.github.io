@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-label="Flujo de datos de predicción meteorológica" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#44566b"/></marker></defs>
+<rect x="0" y="0" width="1200" height="580" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="140" y="36" font-size="20" fill="#00223b" text-anchor="middle" font-weight="bold">Fuentes de predicción</text>
+<text x="600" y="36" font-size="20" fill="#00223b" text-anchor="middle" font-weight="bold">Espacio de datos PGTEC</text>
+<text x="1060" y="36" font-size="20" fill="#00223b" text-anchor="middle" font-weight="bold">Consumidores</text>
+<rect x="355" y="60" width="515" height="500" rx="16" fill="#f5f8fb" stroke="#00223b" stroke-width="2"/>
+<rect x="20" y="80" width="240" height="170" rx="12" fill="#e3f0fa" stroke="#125c92" stroke-width="1.6"/>
+<text x="140.0" y="141.0" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">Centros meteorológicos</text>
+<text x="140.0" y="165.0" font-size="15" fill="#333333" text-anchor="middle">Météo-France · DWD</text>
+<text x="140.0" y="185.0" font-size="15" fill="#333333" text-anchor="middle">ECMWF · NOAA</text>
+<text x="140.0" y="205.0" font-size="15" fill="#333333" text-anchor="middle">CMC · Met Office</text>
+<rect x="20" y="390" width="240" height="120" rx="12" fill="#e3f0fa" stroke="#125c92" stroke-width="1.6"/>
+<text x="140.0" y="446.0" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">AEMET</text>
+<text x="140.0" y="470.0" font-size="15" fill="#333333" text-anchor="middle">HARMONIE-AROME</text>
+<rect x="400" y="80" width="310" height="170" rx="12" fill="#fff2cc" stroke="#b89000" stroke-width="1.6"/>
+<text x="555.0" y="141.0" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">Servidor Open-Meteo</text>
+<text x="555.0" y="165.0" font-size="15" fill="#333333" text-anchor="middle">Propio del espacio de datos</text>
+<text x="555.0" y="185.0" font-size="15" fill="#333333" text-anchor="middle">7 modelos en local</text>
+<text x="555.0" y="205.0" font-size="15" fill="#333333" text-anchor="middle">Busca pasadas cada 5 min</text>
+<rect x="400" y="390" width="310" height="140" rx="12" fill="#eef6df" stroke="#7a972f" stroke-width="1.6"/>
+<text x="555.0" y="436.0" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">SmartFlow API</text>
+<text x="555.0" y="460.0" font-size="15" fill="#333333" text-anchor="middle">Consulta bajo demanda</text>
+<text x="555.0" y="480.0" font-size="15" fill="#333333" text-anchor="middle">Formato WeatherForecastSeries</text>
+<text x="555.0" y="500.0" font-size="15" fill="#333333" text-anchor="middle">Decodifica HARMONIE-AROME</text>
+<rect x="750" y="390" width="100" height="140" rx="12" fill="#d9ead3" stroke="#548235" stroke-width="1.6"/>
+<text x="800.0" y="446.0" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">APISIX</text>
+<text x="800.0" y="470.0" font-size="15" fill="#333333" text-anchor="middle">Credencial</text>
+<text x="800.0" y="490.0" font-size="15" fill="#333333" text-anchor="middle">y política</text>
+<rect x="940" y="80" width="240" height="80" rx="12" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+<text x="1060.0" y="116.0" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">Nowcast</text>
+<text x="1060.0" y="140.0" font-size="15" fill="#333333" text-anchor="middle">Lluvia a muy corto plazo</text>
+<rect x="940" y="200" width="240" height="80" rx="12" fill="#f8cecc" stroke="#b85450" stroke-width="1.6"/>
+<text x="1060.0" y="236.0" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">TETIS</text>
+<text x="1060.0" y="260.0" font-size="15" fill="#333333" text-anchor="middle">Predicción de inundaciones</text>
+<rect x="940" y="390" width="240" height="140" rx="12" fill="#f5f5f5" stroke="#777777" stroke-width="1.6"/>
+<text x="1060.0" y="446.0" font-size="18" fill="#1c1e21" text-anchor="middle" font-weight="bold">Aplicaciones y usuarios</text>
+<text x="1060.0" y="470.0" font-size="15" fill="#333333" text-anchor="middle">Acceso máquina o</text>
+<text x="1060.0" y="490.0" font-size="15" fill="#333333" text-anchor="middle">documentación web</text>
+<path d="M260 165 L396 165" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="307" y="152" font-size="14" fill="#555555" text-anchor="middle">pasadas</text>
+<path d="M260 450 L396 450" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="307" y="437" font-size="14" fill="#555555" text-anchor="middle">cada hora</text>
+<path d="M520 390 L520 254" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="600" y="325" font-size="14" fill="#555555" text-anchor="middle">bajo demanda</text>
+<path d="M940 120 L714 120" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="807" y="108" font-size="14" fill="#555555" text-anchor="middle">interno</text>
+<path d="M940 240 L730 240 L730 365 L670 365 L670 386" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="805" y="228" font-size="14" fill="#555555" text-anchor="middle">interno</text>
+<path d="M940 460 L854 460" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="900" y="447" font-size="14" fill="#555555" text-anchor="middle">petición</text>
+<path d="M750 460 L714 460" fill="none" stroke="#44566b" stroke-width="2.2" marker-end="url(#a)"/>
+</svg>
