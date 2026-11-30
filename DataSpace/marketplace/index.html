@@ -71,7 +71,16 @@
 
     
     
-  </head>
+   <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../../assets/javascripts/glightbox.min.js"></script></head>
   
   
     
@@ -148,31 +157,23 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
-      <div class="md-header__option">
-  <div class="md-select">
-    
-    <button class="md-header__button md-icon" aria-label="Select language">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
-    </button>
-    <div class="md-select__inner">
-      <ul class="md-select__list">
-        
-          <li class="md-select__item">
-            <a href="./" hreflang="en" class="md-select__link">
-              English
-            </a>
-          </li>
-        
-          <li class="md-select__item">
-            <a href="../../es/DataSpace/marketplace/" hreflang="es" class="md-select__link">
-              Español
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-</div>
+      <nav class="pg-lang" aria-label="Select language">
+  
+    <a href="./" hreflang="en" lang="en" title="English" aria-label="English"
+       class="pg-lang__item pg-lang__item--active">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 20M30 0L0 20"/><path stroke="#c8102e" stroke-width="1.6" d="M0 0l30 20M30 0L0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg>
+      
+    </a>
+  
+    <a href="../../es/DataSpace/marketplace/" hreflang="es" lang="es" title="Español" aria-label="Español"
+       class="pg-lang__item">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#aa151b" d="M0 0h30v20H0z"/><path fill="#f1bf00" d="M0 5h30v10H0z"/></svg>
+      
+    </a>
+  
+</nav>
     
     
       
@@ -243,6 +244,8 @@
         <div class="md-main__inner md-grid">
           
             
+              
+                
               
               <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
                 <div class="md-sidebar__scrollwrap">
@@ -1859,7 +1862,9 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -2016,6 +2021,8 @@
               <article class="md-content__inner md-typeset">
                 
                   
+  
+
 
 
   
@@ -2055,12 +2062,12 @@
 <li><strong>Digital certificate</strong>: choose the certificate option and select your FNMT/DNIe/ACCV certificate. The <a href="../custodial_wallet/">custodial wallet</a> presents the credential on your behalf.</li>
 </ul>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_login.png" alt="Marketplace sign-in: digital certificate or wallet" width="400" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_login.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_login.png" alt="Marketplace sign-in: digital certificate or wallet" width="460" height="auto"></a>
 </div>
 
 <p>Once logged in, open the user menu and select <strong>My Offerings</strong>:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_user_menu.png" alt="User menu of the marketplace with the My Offerings entry" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_user_menu.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_user_menu.png" alt="User menu of the marketplace with the My Offerings entry" width="390" height="auto"></a>
 </div>
 
 <p>The left-hand menu of <em>My offerings</em> gives access to the catalogues, the product offers and the specifications. Each list has one tab per status.</p>
@@ -2068,23 +2075,23 @@
 <p>A Product Specification describes the resource being offered - its metadata, features, and access policies.</p>
 <p>In <em>My offerings</em>, select <strong>Products</strong> (under <em>Specifications</em>) and click <strong>Add new product specification</strong>:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_product_specs.png" alt="List of product specifications" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_product_specs.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_product_specs.png" alt="List of product specifications" width="100%" height="auto"></a>
 </div>
 
 <p>The form has eight steps. Move on with <strong>Save and continue</strong>.</p>
 <p><strong>General info</strong>: the name of the specification and a product image (both required), plus optional attachments.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_spec_general.png" alt="Product specification: general information" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_spec_general.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_spec_general.png" alt="Product specification: general information" width="100%" height="auto"></a>
 </div>
 
 <p><strong>Product details</strong>: the product description and how it works (both required). In the description, explain what you offer and add the link to the service.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_spec_details.png" alt="Product specification: product details" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_spec_details.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_spec_details.png" alt="Product specification: product details" width="100%" height="auto"></a>
 </div>
 
 <p><strong>Dataspace configuration</strong>: here you define the access to the product, with two entries.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_spec_dataspace.png" alt="Product specification: dataspace configuration with the two policies" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_spec_dataspace.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_spec_dataspace.png" alt="Product specification: dataspace configuration with the two policies" width="100%" height="auto"></a>
 </div>
 
 <p>Click <strong>Add dataspace configuration</strong> for each one, give it a name, choose its type, paste the JSON value and save it:</p>
@@ -2093,7 +2100,7 @@
 <li><strong>Authorization policy</strong>: attaches an ODRL policy that restricts who can access the data or service.</li>
 </ul>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_spec_dataspace_dialog.png" alt="Dialog to add a dataspace configuration option" width="450" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_spec_dataspace_dialog.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_spec_dataspace_dialog.png" alt="Dialog to add a dataspace configuration option" width="560" height="auto"></a>
 </div>
 
 <p>The JSON of both entries is shown to consumers in plain language, with the original JSON available behind an information icon. The Guides section contains policy templates (service access by role, by organisation...). See <a href="#writing-policies">Writing policies</a> below.</p>
@@ -2106,17 +2113,17 @@
 <p>A Catalogue groups one or more product offers under a named collection visible in the marketplace.</p>
 <p>In <em>My offerings</em>, select <strong>Catalogues</strong> and click <strong>Add new catalogue</strong>:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_catalogues.png" alt="List of catalogues" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_catalogues.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_catalogues.png" alt="List of catalogues" width="100%" height="auto"></a>
 </div>
 
 <p>Fill in the name and description and click <strong>Next step</strong>:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_catalogue_new.png" alt="Creating a new catalogue" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_catalogue_new.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_catalogue_new.png" alt="Creating a new catalogue" width="100%" height="auto"></a>
 </div>
 
 <p>Review the summary and click <strong>Create catalogue</strong>:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_catalogue_summary.png" alt="Summary of the new catalogue" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_catalogue_summary.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_catalogue_summary.png" alt="Summary of the new catalogue" width="100%" height="auto"></a>
 </div>
 
 <div class="admonition warning">
@@ -2127,32 +2134,32 @@
 <p>The Product Offer is the published entry in the marketplace. It links the Product Specification and Catalogue together and defines the terms under which consumers can request access.</p>
 <p>In <em>My offerings</em>, select <strong>Product offers</strong> and click <strong>New product offer</strong>:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offers.png" alt="List of product offers" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_offers.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_offers.png" alt="List of product offers" width="100%" height="auto"></a>
 </div>
 
 <p><strong>Step 1, General info</strong>: the name of the offer, the Product Specification created before, the catalogue and a short overview.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_general.png" alt="Product offer: general information" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_offer_general.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_offer_general.png" alt="Product offer: general information" width="100%" height="auto"></a>
 </div>
 
 <p><strong>Step 2, Category</strong>: the category of the offer and, optionally, some tags.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_category.png" alt="Product offer: category" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_offer_category.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_offer_category.png" alt="Product offer: category" width="100%" height="auto"></a>
 </div>
 
 <p><strong>Step 3, Terms &amp; Conditions</strong>: the conditions of use that a consumer must accept before requesting the offer. You can write them or upload a document.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_terms.png" alt="Product offer: terms and conditions" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_offer_terms.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_offer_terms.png" alt="Product offer: terms and conditions" width="100%" height="auto"></a>
 </div>
 
 <p><strong>Step 4, Price plans</strong>: choose <strong>Free</strong>, tailored pricing or an online paid price.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_price.png" alt="Product offer: price plans" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_offer_price.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_offer_price.png" alt="Product offer: price plans" width="100%" height="auto"></a>
 </div>
 
 <p><strong>Step 5, Procurement mode</strong>: choose how consumers get the offer and click <strong>Create offer</strong>.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt_offer_procurement.png" alt="Product offer: procurement mode" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt_offer_procurement.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt_offer_procurement.png" alt="Product offer: procurement mode" width="100%" height="auto"></a>
 </div>
 
 <div class="admonition warning">
@@ -2162,7 +2169,7 @@
 <h2 id="example-pgtec-marketplace">Example: PGTEC Marketplace</h2>
 <p>As an example, the following screenshot shows several climate data and service offers published by different participants of the PGTEC Data Space:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/dataspace/mkt.png" alt="PGTEC Marketplace: the offers published by the participants" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/dataspace/mkt.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/dataspace/mkt.png" alt="PGTEC Marketplace: the offers published by the participants" width="100%" height="auto"></a>
 </div>
 
 <h2 id="writing-policies">Writing policies</h2>
@@ -2322,7 +2329,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 30, 2026 11:54:45">November 30, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 30, 2026 14:53:09">November 30, 2026</span>
   </span>
 
     
@@ -2356,6 +2363,8 @@
   </aside>
 
 
+
+  
 
 
 
@@ -2442,5 +2451,7 @@
         <script src="../../assets/js/data_catalog.js"></script>
       
     
-  </body>
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
 </html>

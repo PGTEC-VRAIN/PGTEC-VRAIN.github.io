@@ -71,7 +71,16 @@
 
     
     
-  </head>
+   <link href="../../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../../../../assets/javascripts/glightbox.min.js"></script></head>
   
   
     
@@ -148,31 +157,23 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
-      <div class="md-header__option">
-  <div class="md-select">
-    
-    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
-    </button>
-    <div class="md-select__inner">
-      <ul class="md-select__list">
-        
-          <li class="md-select__item">
-            <a href="../../../../data_sources/metadata_datasources/siah_datasource/" hreflang="en" class="md-select__link">
-              English
-            </a>
-          </li>
-        
-          <li class="md-select__item">
-            <a href="./" hreflang="es" class="md-select__link">
-              Español
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-</div>
+      <nav class="pg-lang" aria-label="Seleccionar idioma">
+  
+    <a href="../../../../data_sources/metadata_datasources/siah_datasource/" hreflang="en" lang="en" title="English" aria-label="English"
+       class="pg-lang__item">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 20M30 0L0 20"/><path stroke="#c8102e" stroke-width="1.6" d="M0 0l30 20M30 0L0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg>
+      
+    </a>
+  
+    <a href="./" hreflang="es" lang="es" title="Español" aria-label="Español"
+       class="pg-lang__item pg-lang__item--active">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#aa151b" d="M0 0h30v20H0z"/><path fill="#f1bf00" d="M0 5h30v10H0z"/></svg>
+      
+    </a>
+  
+</nav>
     
     
       
@@ -1842,7 +1843,7 @@
 <p><a class="pg-back-button" href="../../"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg></span> Volver a Fuentes de datos</a></p>
 <h2 id="confederacion-hidrografica-del-jucar-chj-saih">Confederación Hidrográfica del Júcar (CHJ) – SAIH</h2>
 <p>La <strong>Confederación Hidrográfica del Júcar (CHJ)</strong> es el organismo público responsable de la gestión del agua en la Demarcación Hidrográfica del Júcar, que abarca gran parte de la Comunitat Valenciana y zonas de Castilla-La Mancha, Aragón y Cataluña.</p>
-<p><img alt="Imagen del SAIH" src="../../../../data_sources/images/siah_img.png" width="560" /></p>
+<p><a class="glightbox" href="../../../../data_sources/images/siah_img.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img alt="Imagen del SAIH" src="../../../../data_sources/images/siah_img.png" width="560" /></a></p>
 <p>Su Sistema Automático de Información Hidrológica (<strong>SAIH</strong>) recoge datos hidrológicos y meteorológicos en tiempo real de toda la cuenca. PGTEC los lee de la API pública del SAIH Júcar.</p>
 <h2 id="datos-utilizados">Datos utilizados</h2>
 <table>
@@ -1875,9 +1876,10 @@
 <h2 id="acceso-en-el-espacio-de-datos">Acceso en el espacio de datos</h2>
 <p>Tareas programadas recogen los datos cada <strong>10 minutos</strong> y los publican como entidades NGSI-LD a través del conector del proveedor:</p>
 <ul>
-<li><code>/ngsi-ld/v1/entities</code>: estado actual.</li>
-<li><code>/temporal/entities</code>: series históricas.</li>
+<li>Estado actual (Orion-LD): <code>https://apisix-chj.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities</code></li>
+<li>Series históricas (TimescaleDB, a través de Mintaka): <code>https://apisix-chj.pgtec-vrain-dataspace.eu/temporal/entities</code></li>
 </ul>
+<p>Para consultarlos hay que conocer la API NGSI-LD: consulta los <a href="../../../DataSpace/participants_and_services/#querying-the-data">ejemplos de consulta</a>.</p>
 <p>Consulta <a href="../../../pipeline/real_time_data_flow/">Datos en tiempo real</a> para ver el flujo y <a href="../../../DataSpace/verifiable_credentials/">Transacción de datos</a> para un ejemplo de acceso.</p>
 
 
@@ -1901,7 +1903,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="30 de noviembre de 2026 11:54:45">30 de noviembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="30 de noviembre de 2026 14:53:09">30 de noviembre de 2026</span>
   </span>
 
     
@@ -2021,5 +2023,7 @@
         <script src="../../../../assets/js/data_catalog.js"></script>
       
     
-  </body>
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
 </html>

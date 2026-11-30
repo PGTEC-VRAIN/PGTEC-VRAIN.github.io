@@ -71,7 +71,16 @@
 
     
     
-  </head>
+   <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../../../assets/javascripts/glightbox.min.js"></script></head>
   
   
     
@@ -148,31 +157,23 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
-      <div class="md-header__option">
-  <div class="md-select">
-    
-    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
-    </button>
-    <div class="md-select__inner">
-      <ul class="md-select__list">
-        
-          <li class="md-select__item">
-            <a href="../../../DataSpace/keycloak/" hreflang="en" class="md-select__link">
-              English
-            </a>
-          </li>
-        
-          <li class="md-select__item">
-            <a href="./" hreflang="es" class="md-select__link">
-              Español
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-</div>
+      <nav class="pg-lang" aria-label="Seleccionar idioma">
+  
+    <a href="../../../DataSpace/keycloak/" hreflang="en" lang="en" title="English" aria-label="English"
+       class="pg-lang__item">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 20M30 0L0 20"/><path stroke="#c8102e" stroke-width="1.6" d="M0 0l30 20M30 0L0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg>
+      
+    </a>
+  
+    <a href="./" hreflang="es" lang="es" title="Español" aria-label="Español"
+       class="pg-lang__item pg-lang__item--active">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#aa151b" d="M0 0h30v20H0z"/><path fill="#f1bf00" d="M0 5h30v10H0z"/></svg>
+      
+    </a>
+  
+</nav>
     
     
       
@@ -1965,42 +1966,42 @@
 <h3 id="1o-acceder-a-keycloak-y-seleccionar-el-realm">1º: Acceder a Keycloak y seleccionar el realm</h3>
 <p>El primer paso es acceder a la instancia de Keycloak del participante. En el caso de VRAIN está disponible en <a href="https://keycloak-vrain.pgtec-vrain-dataspace.eu/">https://keycloak-vrain.pgtec-vrain-dataspace.eu/</a>. Entra con la cuenta de administrador, abre <strong>Manage realms</strong> en el menú lateral y selecciona el realm <strong>provider</strong>:</p>
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/keycloak_realm.png" alt="Página Manage realms de Keycloak con el realm provider" width="700" height="auto">
+<a class="glightbox" href="../../../assets/images/dataspace/keycloak_realm.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../../assets/images/dataspace/keycloak_realm.png" alt="Página Manage realms de Keycloak con el realm provider" width="700" height="auto"></a>
 </div>
 
 <h3 id="2o-acceder-al-usuario-y-suplantarlo">2º: Acceder al usuario y suplantarlo</h3>
 <p>El responsable del Keycloak de la organización crea cada usuario con un nombre de usuario y una contraseña, y se los entrega.</p>
 <p>Dentro del realm provider, ve a la sección <strong>Users</strong> del menú lateral y selecciona el usuario para el que hay que emitir la credencial:</p>
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/keycloak_users.png" alt="Lista de usuarios de Keycloak" width="700" height="auto">
+<a class="glightbox" href="../../../assets/images/dataspace/keycloak_users.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../../assets/images/dataspace/keycloak_users.png" alt="Lista de usuarios de Keycloak" width="700" height="auto"></a>
 </div>
 
 <p>Para actuar en nombre de ese usuario, abre el menú <strong>Action</strong> en la esquina superior derecha de sus detalles, pulsa <strong>Impersonate</strong> y confirma. La consola de cuenta del usuario se abre en una pestaña nueva:</p>
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/keycloak_impersonate.png" alt="Confirmación de suplantación de usuario en Keycloak" width="700" height="auto">
+<a class="glightbox" href="../../../assets/images/dataspace/keycloak_impersonate.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../../assets/images/dataspace/keycloak_impersonate.png" alt="Confirmación de suplantación de usuario en Keycloak" width="700" height="auto"></a>
 </div>
 
 <h3 id="3o-emitir-la-credencial-y-escanearla-con-la-cartera">3º: Emitir la credencial y escanearla con la cartera</h3>
 <p>En la consola de cuenta, ve a la sección <strong>Verifiable Credentials</strong>, que lista las credenciales disponibles para el usuario. Pulsa <strong>Issue to Wallet</strong> junto a la que necesites:</p>
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/keycloak_credential_list.png" alt="Lista de credenciales en la consola de cuenta de Keycloak" width="700" height="auto">
+<a class="glightbox" href="../../../assets/images/dataspace/keycloak_credential_list.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../../assets/images/dataspace/keycloak_credential_list.png" alt="Lista de credenciales en la consola de cuenta de Keycloak" width="700" height="auto"></a>
 </div>
 
 <p>Keycloak te pide volver a autenticarte con la contraseña del usuario, la que entregó el responsable del Keycloak de la organización. Después muestra un código QR que hay que escanear con la cartera. Si la cartera está en el mismo dispositivo, abre el enlace <strong>Offer URL</strong> (el código QR de la imagen está difuminado a propósito):</p>
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/keycloak_credential.png" alt="Oferta de credencial de Keycloak con su código QR" width="450" height="auto">
+<a class="glightbox" href="../../../assets/images/dataspace/keycloak_credential.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../../assets/images/dataspace/keycloak_credential.png" alt="Oferta de credencial de Keycloak con su código QR" width="450" height="auto"></a>
 </div>
 
 <p>Para añadir la credencial, abre Lissi Wallet y pulsa el botón del <strong>código QR</strong> en la esquina inferior derecha:</p>
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/wallet_lissi_home.jpeg" alt="Pantalla principal de Lissi con el botón del código QR" width="300" height="auto">
+<a class="glightbox" href="../../../assets/images/dataspace/wallet_lissi_home.jpeg" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../../assets/images/dataspace/wallet_lissi_home.jpeg" alt="Pantalla principal de Lissi con el botón del código QR" width="300" height="auto"></a>
 </div>
 
 <p>Escanea el código QR que muestra Keycloak y confirma la oferta de credencial. La credencial verificable queda guardada en la cartera. De vuelta en Keycloak, pulsa <strong>Continue</strong>.</p>
 <p>Toca la credencial en la cartera para ver sus detalles: tipo, emisor, fechas de validez, datos del usuario y roles. El ejemplo siguiente es una <code>LegalPersonCredential</code> emitida por el Keycloak de <strong>AVAMET</strong>:</p>
 <div style="text-align: center;">
-<img src="../../../assets/images/dataspace/wallet_lissi_credential.jpeg" alt="Detalle de la credencial en Lissi: tipo, emisor y validez" width="300" height="auto">
-<img src="../../../assets/images/dataspace/wallet_lissi_roles.jpeg" alt="Detalle de la credencial en Lissi: datos del usuario y roles" width="300" height="auto">
+<a class="glightbox" href="../../../assets/images/dataspace/wallet_lissi_credential.jpeg" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../../assets/images/dataspace/wallet_lissi_credential.jpeg" alt="Detalle de la credencial en Lissi: tipo, emisor y validez" width="300" height="auto"></a>
+<a class="glightbox" href="../../../assets/images/dataspace/wallet_lissi_roles.jpeg" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../../assets/images/dataspace/wallet_lissi_roles.jpeg" alt="Detalle de la credencial en Lissi: datos del usuario y roles" width="300" height="auto"></a>
 </div>
 
 <div class="admonition note">
@@ -2177,5 +2178,7 @@
         <script src="../../../assets/js/data_catalog.js"></script>
       
     
-  </body>
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
 </html>

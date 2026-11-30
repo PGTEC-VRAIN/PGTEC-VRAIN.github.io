@@ -71,7 +71,16 @@
 
     
     
-  </head>
+   <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../../../assets/javascripts/glightbox.min.js"></script></head>
   
   
     
@@ -148,31 +157,23 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
-      <div class="md-header__option">
-  <div class="md-select">
-    
-    <button class="md-header__button md-icon" aria-label="Seleccionar idioma">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
-    </button>
-    <div class="md-select__inner">
-      <ul class="md-select__list">
-        
-          <li class="md-select__item">
-            <a href="../../../DataSpace/participants_and_services/" hreflang="en" class="md-select__link">
-              English
-            </a>
-          </li>
-        
-          <li class="md-select__item">
-            <a href="./" hreflang="es" class="md-select__link">
-              Español
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-</div>
+      <nav class="pg-lang" aria-label="Seleccionar idioma">
+  
+    <a href="../../../DataSpace/participants_and_services/" hreflang="en" lang="en" title="English" aria-label="English"
+       class="pg-lang__item">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 20M30 0L0 20"/><path stroke="#c8102e" stroke-width="1.6" d="M0 0l30 20M30 0L0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg>
+      
+    </a>
+  
+    <a href="./" hreflang="es" lang="es" title="Español" aria-label="Español"
+       class="pg-lang__item pg-lang__item--active">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#aa151b" d="M0 0h30v20H0z"/><path fill="#f1bf00" d="M0 5h30v10H0z"/></svg>
+      
+    </a>
+  
+</nav>
     
     
       
@@ -1200,6 +1201,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Proveedores de datos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#endpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Endpoints
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#querying-the-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consultar los datos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1882,6 +1911,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Proveedores de datos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#endpoints" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Endpoints
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#querying-the-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consultar los datos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -1987,6 +2044,7 @@
 <p>Esta página recoge las organizaciones que participan hoy en el espacio de datos de PGTEC y los servicios que publica cada una. Todos los servicios están protegidos por el conector de su proveedor: para usarlos necesitas una credencial verificable con el rol que concede la oferta (consulta <a href="../access_control/">Control de acceso</a>), y las ofertas se descubren y adquieren en el <a href="https://marketplace.pgtec-vrain-dataspace.eu">Marketplace</a>.</p>
 <p>Los nombres de host siguen la convención <code>&lt;componente&gt;-&lt;participante&gt;.pgtec-vrain-dataspace.eu</code> descrita en <a href="../network_and_certificates/">Red y certificados</a>.</p>
 <h2 id="participantes">Participantes</h2>
+<div class="nowrap-first">
 <table>
 <thead>
 <tr>
@@ -2053,23 +2111,20 @@
 </tr>
 </tbody>
 </table>
+</div>
 <div class="admonition note">
 <p class="admonition-title">Namespace de VRAIN</p>
 <p>El namespace de VRAIN es <code>vrain-pgtec</code> porque <code>vrain</code> ya lo usa otro espacio de datos en el mismo clúster.</p>
 </div>
 <h2 id="proveedores-de-datos">Proveedores de datos</h2>
-<p>AEMET, AVAMET y CHJ ejecutan cada uno un conector y una <strong>capa de tiempo real</strong> (Airflow, Orion-LD, Mintaka, TimescaleDB). Los DAG de Airflow ingieren la fuente cada <strong>10 minutos</strong> y publican los datos como entidades NGSI-LD (<a href="../../pipeline/">Flujo de datos</a>, <a href="../../SmartDataModels/">Smart Data Models</a>). Cada oferta expone dos endpoints detrás de la pasarela APISIX del proveedor:</p>
-<ul>
-<li><code>/ngsi-ld/v1/entities</code>: estado actual (Orion-LD).</li>
-<li><code>/temporal/entities</code>: series históricas (Mintaka).</li>
-</ul>
+<p>AEMET, AVAMET y CHJ ejecutan cada uno un conector y una <strong>capa de tiempo real</strong> (Airflow, Orion-LD, Mintaka, TimescaleDB). Los DAG de Airflow ingieren la fuente cada <strong>10 minutos</strong> y publican los datos como entidades NGSI-LD (<a href="../../pipeline/">Flujo de datos</a>, <a href="../../SmartDataModels/">Smart Data Models</a>).</p>
+<p>Cada oferta expone dos endpoints detrás de la pasarela APISIX del proveedor.</p>
 <table>
 <thead>
 <tr>
 <th>Proveedor</th>
 <th>Oferta</th>
 <th>Fuente</th>
-<th>Pasarela</th>
 </tr>
 </thead>
 <tbody>
@@ -2077,23 +2132,58 @@
 <td>AEMET</td>
 <td>Observaciones de las estaciones de AEMET en la Comunitat Valenciana, en tiempo real e histórico</td>
 <td>AEMET OpenData</td>
-<td><code>apisix-aemet.pgtec-vrain-dataspace.eu</code></td>
 </tr>
 <tr>
 <td>AVAMET</td>
 <td>Observaciones de la red de estaciones de AVAMET, la más densa de la región</td>
 <td>AVAMET</td>
-<td><code>apisix-avamet.pgtec-vrain-dataspace.eu</code></td>
 </tr>
 <tr>
 <td>CHJ</td>
 <td>SAIH Júcar: aforos, embalses y pluviómetros, en tiempo real e histórico</td>
 <td>SAIH de la Confederación Hidrográfica del Júcar</td>
-<td><code>apisix-chj.pgtec-vrain-dataspace.eu</code></td>
 </tr>
 </tbody>
 </table>
 <p>En estos proveedores una única política cubre ambos endpoints y filtra por <strong>tipo de entidad</strong> (por ejemplo <code>WeatherStation</code>) en lugar de por ruta.</p>
+<h3 id="endpoints">Endpoints</h3>
+<p><strong>Datos actuales</strong>, del context broker Orion-LD:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>https://apisix-aemet.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>https://apisix-avamet.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>https://apisix-chj.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities
+</span></code></pre></div>
+<p><strong>Datos históricos</strong>, almacenados en TimescaleDB y consultados a través de Mintaka:</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>https://apisix-aemet.pgtec-vrain-dataspace.eu/temporal/entities
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>https://apisix-avamet.pgtec-vrain-dataspace.eu/temporal/entities
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>https://apisix-chj.pgtec-vrain-dataspace.eu/temporal/entities
+</span></code></pre></div>
+<h3 id="querying-the-data">Consultar los datos</h3>
+<div class="admonition tip">
+<p class="admonition-title">Es necesario conocer NGSI-LD</p>
+<p>Estos endpoints siguen el estándar <strong>NGSI-LD</strong>. Para construir las peticiones hay que conocer su API y su modelo de datos (entidades, propiedades, <code>@context</code>, parámetros de consulta y de consulta temporal): consulta la <a href="https://www.etsi.org/deliver/etsi_gs/CIM/001_099/009/01.06.01_60/gs_CIM009v010601p.pdf">especificación de la API NGSI-LD de ETSI</a>.</p>
+<p>Además, cada petición necesita un token de acceso en la cabecera <code>Authorization</code>. <a href="../verifiable_credentials/">Transacción de datos</a> explica cómo obtenerlo.</p>
+</div>
+<p>Precipitación actual y posición de las estaciones de AEMET:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>curl<span class="w"> </span>-G<span class="w"> </span><span class="s1">'https://apisix-aemet.pgtec-vrain-dataspace.eu/ngsi-ld/v1/entities'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$ACCESS_TOKEN</span><span class="s2">"</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span>-H<span class="w"> </span><span class="s1">'Accept: application/ld+json'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span>-H<span class="w"> </span><span class="s1">'Link: &lt;https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context-v1.8.jsonld&gt;; rel="http://www.w3.org/ns/json-ld#context"; type="application/ld+json"'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'type=WeatherStation'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'idPattern=^urn:ngsi-ld:WeatherObserved:AEMET:.*'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'attrs=precipitation,latitude,longitude'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>jq
+</span></code></pre></div>
+<p>Observaciones de las estaciones de AEMET entre dos instantes:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>curl<span class="w"> </span>-G<span class="w"> </span><span class="s1">'https://apisix-aemet.pgtec-vrain-dataspace.eu/temporal/entities'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="w">  </span>-H<span class="w"> </span><span class="s2">"Authorization: Bearer </span><span class="nv">$ACCESS_TOKEN</span><span class="s2">"</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="w">  </span>-H<span class="w"> </span><span class="s1">'Accept: application/ld+json'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="w">  </span>-H<span class="w"> </span><span class="s1">'Link: &lt;https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context.jsonld&gt;; rel="http://www.w3.org/ns/json-ld#context"; type="application/ld+json"'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'type=WeatherStation'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'idPattern=^urn:ngsi-ld:WeatherObserved:AEMET:.*'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'timerel=between'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'timeAt=2026-10-23T00:00:00Z'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'endTimeAt=2026-10-23T00:10:00Z'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>jq
+</span></code></pre></div>
+<p>Para otro proveedor, cambia el host de la pasarela y los identificadores de las entidades (por ejemplo <code>urn:ngsi-ld:WeatherObserved:AVAMET:.*</code>).</p>
 <h2 id="proveedores-de-servicios">Proveedores de servicios</h2>
 <h3 id="iiama">IIAMA</h3>
 <table>
@@ -2150,10 +2240,6 @@
 </tr>
 </tbody>
 </table>
-<div class="admonition info">
-<p class="admonition-title">Reorganización de octubre de 2026</p>
-<p>Hidris, nowcast, el servicio de terreno y la SmartFlow API son servicios de <strong>VRAIN</strong>. Las antiguas direcciones <code>*-iiama</code> de Hidris y nowcast redirigen a las nuevas <code>*-vrain</code>. El acceso lo controla el conector de VRAIN, con VRAIN como asignador de las políticas.</p>
-</div>
 <h3 id="ciudadanos">Ciudadanos</h3>
 <p>Las personas que no pertenecen a una organización con conector, incluidas las de organizaciones consumidoras que deciden no desplegarlo, obtienen su credencial del participante <code>ciudadania</code>, cuyo Keycloak (<code>keycloak-ciudadania</code>) actúa como emisor de credenciales verificables para ellas. Sus credenciales llevan el rol <code>citizen</code> (y, mientras lo exija la política de TETIS, <code>tetis_user</code>). Cada proveedor decide en su lista de confianza y sus políticas qué permite una credencial ciudadana: por ejemplo, en Hidris un ciudadano solo ve las simulaciones <strong>publicadas</strong>, y TETIS, Water4Cast y Nowcast tienen políticas ciudadanas específicas.</p>
 <p>Para unirte, sigue <a href="https://onboarding.pgtec-vrain-dataspace.eu/ciudadania">cómo unirse como ciudadano</a>: solo necesitas tu nombre y un correo electrónico.</p>
@@ -2165,17 +2251,17 @@
 <li>Nowcast usa el radar y las estaciones de AEMET, las estaciones de AVAMET y modelos numéricos de predicción.</li>
 <li>La SmartFlow API es la fuente común de datos de predicción. Se apoya en un servidor Open-Meteo propio del espacio de datos (modelos AROME, ICON-EU, IFS, GFS, GEM y de la Met Office) y en AEMET HARMONIE-AROME.</li>
 </ul>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a> AEMET   AVAMET   CHJ            NWP models (Open-Meteo, HARMONIE-AROME)
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>   │       │       │                 │
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>   └───────┴───┬───┴─────────────────┤
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>               ▼                     ▼
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>        NGSI-LD (Orion/Mintaka)   SmartFlow API
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>               │                     │
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>     ┌─────────┼─────────┬───────────┘
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>     ▼         ▼         ▼
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>  TETIS     Nowcast   Water4Cast
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>     │
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>     └──► Hidris (2D simulation, HPC)
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a> AEMET   AVAMET   CHJ            NWP models (Open-Meteo, HARMONIE-AROME)
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>   │       │       │                 │
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>   └───────┴───┬───┴─────────────────┤
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>               ▼                     ▼
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>        NGSI-LD (Orion/Mintaka)   SmartFlow API
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>               │                     │
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>     ┌─────────┼─────────┬───────────┘
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>     ▼         ▼         ▼
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>  TETIS     Nowcast   Water4Cast
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>     │
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>     └──► Hidris (2D simulation, HPC)
 </span></code></pre></div>
 <h2 id="cuadros-de-mando-y-portales">Cuadros de mando y portales</h2>
 <table>
@@ -2227,7 +2313,7 @@
     <span class="md-icon" title="Última actualización">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="30 de noviembre de 2026 11:54:45">30 de noviembre de 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="30 de noviembre de 2026 14:53:09">30 de noviembre de 2026</span>
   </span>
 
     
@@ -2347,5 +2433,7 @@
         <script src="../../../assets/js/data_catalog.js"></script>
       
     
-  </body>
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
 </html>

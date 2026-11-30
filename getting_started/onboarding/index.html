@@ -71,7 +71,16 @@
 
     
     
-  </head>
+   <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../../assets/javascripts/glightbox.min.js"></script></head>
   
   
     
@@ -148,31 +157,23 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
-      <div class="md-header__option">
-  <div class="md-select">
-    
-    <button class="md-header__button md-icon" aria-label="Select language">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
-    </button>
-    <div class="md-select__inner">
-      <ul class="md-select__list">
-        
-          <li class="md-select__item">
-            <a href="./" hreflang="en" class="md-select__link">
-              English
-            </a>
-          </li>
-        
-          <li class="md-select__item">
-            <a href="../../es/getting_started/onboarding/" hreflang="es" class="md-select__link">
-              Español
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-</div>
+      <nav class="pg-lang" aria-label="Select language">
+  
+    <a href="./" hreflang="en" lang="en" title="English" aria-label="English"
+       class="pg-lang__item pg-lang__item--active">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 20M30 0L0 20"/><path stroke="#c8102e" stroke-width="1.6" d="M0 0l30 20M30 0L0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg>
+      
+    </a>
+  
+    <a href="../../es/getting_started/onboarding/" hreflang="es" lang="es" title="Español" aria-label="Español"
+       class="pg-lang__item">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#aa151b" d="M0 0h30v20H0z"/><path fill="#f1bf00" d="M0 5h30v10H0z"/></svg>
+      
+    </a>
+  
+</nav>
     
     
       
@@ -1946,7 +1947,7 @@
 <p class="admonition-title">Organisation or citizen?</p>
 <p>The steps on this page are for <strong>organisations</strong> that join with their own connector. If you are joining as a person, or your organisation only wants to consume services without deploying a connector, choose <em>Citizen</em> in the application form: you only need your name and an e-mail address, with no connector and no DID. See <a href="https://onboarding.pgtec-vrain-dataspace.eu/ciudadania">how to join as a citizen</a>.</p>
 <p><div style="text-align: center;">
-<img src="../../assets/images/getting_started/onboarding_citizen.png" alt="Citizen access form" width="600" height="auto">
+<a class="glightbox" href="../../assets/images/getting_started/onboarding_citizen.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/getting_started/onboarding_citizen.png" alt="Citizen access form" width="600" height="auto"></a>
 </div></p>
 </div>
 <h2 id="steps">Steps</h2>
@@ -1954,7 +1955,7 @@
 <h3 id="1-access-the-onboarding-portal">1. Access the Onboarding Portal</h3>
 <p>The first step is to access the <a href="https://onboarding.pgtec-vrain-dataspace.eu">Onboarding website</a>.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/getting_started/onboarding_portal.png" alt="Onboarding Landing Page" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/getting_started/onboarding_portal.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/getting_started/onboarding_portal.png" alt="Onboarding Landing Page" width="700" height="auto"></a>
 </div>
 
 <h3 id="2-fill-in-your-organisation-details">2. Fill in your organisation details</h3>
@@ -1969,7 +1970,7 @@
 </ul>
 <p>The following screenshot shows these fields (with example data):</p>
 <div style="text-align: center;">
-<img src="../../assets/images/getting_started/onboarding_start.png" alt="Onboarding Start" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/getting_started/onboarding_start.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/getting_started/onboarding_start.png" alt="Onboarding Start" width="700" height="auto"></a>
 </div>
 
 <h3 id="3-contact-and-digital-identity">3. Contact and digital identity</h3>
@@ -1979,25 +1980,25 @@
 <li><a href="../../DataSpace/did/">Decentralized Identifier</a> (DID) of your organisation: <strong>any DID method</strong> is accepted (format <code>did:method:id</code>), although <strong>did:web is recommended</strong></li>
 </ul>
 <div style="text-align: center;">
-<img src="../../assets/images/getting_started/onboarding_did_web.png" alt="Onboarding Did" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/getting_started/onboarding_did_web.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/getting_started/onboarding_did_web.png" alt="Onboarding Did" width="700" height="auto"></a>
 </div>
 
 <h3 id="4-sign-the-accession-agreement">4. Sign the accession agreement</h3>
 <p>Click <em>Continue</em> to reach the data space accession agreement, which includes the Governance Framework. Read it carefully (<em>View agreement</em>). If you agree, download it (<em>Download PDF</em>) and have it signed electronically by the legal representative of the entity. Then upload the signed PDF (maximum 5 MB), accept the two declarations below the upload area and send the application.</p>
 <div style="text-align: center;">
-<img src="../../assets/images/getting_started/onboarding_document.png" alt="Onboarding Document" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/getting_started/onboarding_document.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/getting_started/onboarding_document.png" alt="Onboarding Document" width="700" height="auto"></a>
 </div>
 
 <p>The following image shows the first page of the agreement:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/getting_started/onboarding_doc_detailed.png" alt="Onboarding doc detailed" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/getting_started/onboarding_doc_detailed.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/getting_started/onboarding_doc_detailed.png" alt="Onboarding doc detailed" width="700" height="auto"></a>
 </div>
 
 <h3 id="5-track-your-application-status">5. Track your application status</h3>
 <p>Once you have submitted your membership request, you must wait for the data space administrators to review your submission and decide whether to accept or deny it.</p>
 <p>At the end of the onboarding process, each participant receives an ID that identifies the request created. With it, you can check the status of your request with the <em>Check status</em> button of the portal, or directly in <a href="https://onboarding.pgtec-vrain-dataspace.eu/submit#search">this page</a>. The following screenshot shows it:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/getting_started/onboarding_track.png" alt="Onboarding Track" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/getting_started/onboarding_track.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/getting_started/onboarding_track.png" alt="Onboarding Track" width="700" height="auto"></a>
 </div>
 
 <div class="admonition tip">
@@ -2147,5 +2148,7 @@
         <script src="../../assets/js/data_catalog.js"></script>
       
     
-  </body>
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
 </html>

@@ -71,7 +71,16 @@
 
     
     
-  </head>
+   <link href="../../assets/stylesheets/glightbox.min.css" rel="stylesheet"/><style>
+    html.glightbox-open { overflow: initial; height: 100%; }
+    .gslide-title { margin-top: 0px; user-select: text; }
+    .gslide-desc { color: #666; user-select: text; }
+    .gslide-image img { background: white; }
+    .gscrollbar-fixer { padding-right: 15px; }
+    .gdesc-inner { font-size: 0.75rem; }
+    body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color);}
+    body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color);}
+    body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color);}</style> <script src="../../assets/javascripts/glightbox.min.js"></script></head>
   
   
     
@@ -148,31 +157,23 @@
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
     
     
-      <div class="md-header__option">
-  <div class="md-select">
-    
-    <button class="md-header__button md-icon" aria-label="Select language">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
-    </button>
-    <div class="md-select__inner">
-      <ul class="md-select__list">
-        
-          <li class="md-select__item">
-            <a href="./" hreflang="en" class="md-select__link">
-              English
-            </a>
-          </li>
-        
-          <li class="md-select__item">
-            <a href="../../es/DataSpace/admin_portal_onboarding/" hreflang="es" class="md-select__link">
-              Español
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-  </div>
-</div>
+      <nav class="pg-lang" aria-label="Select language">
+  
+    <a href="./" hreflang="en" lang="en" title="English" aria-label="English"
+       class="pg-lang__item pg-lang__item--active">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="M0 0l30 20M30 0L0 20"/><path stroke="#c8102e" stroke-width="1.6" d="M0 0l30 20M30 0L0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg>
+      
+    </a>
+  
+    <a href="../../es/DataSpace/admin_portal_onboarding/" hreflang="es" lang="es" title="Español" aria-label="Español"
+       class="pg-lang__item">
+      
+        <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#aa151b" d="M0 0h30v20H0z"/><path fill="#f1bf00" d="M0 5h30v10H0z"/></svg>
+      
+    </a>
+  
+</nav>
     
     
       
@@ -1905,37 +1906,37 @@
 <p>To access Keycloak, administrator credentials must be presented. In the case of the PGTEC data space, the credentials are saved in a Kubernetes secret (<em>issuance-secret</em>) in the namespace where the Keycloak of the portal runs. Read the secret with <code>kubectl</code> from the administration machine; never share it or copy it into documents or chat. With them, you can proceed to log in.</p>
 <p>Once inside Keycloak, the first step is to select the realm used by the administrators of the portal (the <em>admin</em> realm). The realm is a namespace used to group users, roles, and clients in an isolated manner. The image shows this action:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/admin/realm.png" alt="Admin Keycloak" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/admin/realm.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/admin/realm.png" alt="Admin Keycloak" width="700" height="auto"></a>
 </div>
 
 <h3 id="3-user-creation-in-keycloak">3. User creation in Keycloak</h3>
 <p>In the realm of the portal's users (<em>onboarding</em>), the next step is to go to the left side menu and select <em>Users</em>. In this section, you can create the users with which an administrator will be able to access the Onboarding administration portal to approve or deny requests to access the data space. </p>
 <p>To do this, click on the <em>Add User</em> button located at the top right. The following screenshot shows the side menu that includes the <em>Users</em> button and the <em>Add User</em> button:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/admin/add_user.png" alt="Keycloak Users" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/admin/add_user.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/admin/add_user.png" alt="Keycloak Users" width="700" height="auto"></a>
 </div>
 
 <p>After clicking on <em>Add User</em>, you must fill in the necessary fields to create the user. Among them are the username and email, as shown in the following image:</p>
 <div style="text-align: center;">
-<img src="../../assets/images/admin/creating_user.png" alt="Creating User" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/admin/creating_user.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/admin/creating_user.png" alt="Creating User" width="700" height="auto"></a>
 </div>
 
 <p>Once the user is created, a password must be created for it. To do this, access the <em>Credentials</em> section located in the top menu: </p>
 <div style="text-align: center;">
-<img src="../../assets/images/admin/credentials_user.png" alt="Credentials User" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/admin/credentials_user.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/admin/credentials_user.png" alt="Credentials User" width="700" height="auto"></a>
 </div>
 
 <p>For the password to last indefinitely, the <em>Temporary</em> option can be disabled. After that, the credentials are obtained to access the Onboarding portal as an administrator and analyze the requests to access the ecosystem.</p>
 <h3 id="4-access-to-the-administration-portal-as-a-user">4. Access to the administration portal as a user</h3>
 <p>To access the administration portal as a user, you must first access the Onboarding Portal. From this portal, you can access the administration portal with the <em>Administration</em> link at the bottom of the page, as shown in the following image:  </p>
 <div style="text-align: center;">
-<img src="../../assets/images/admin/portal_admin_onboarding.png" alt="Administration link at the bottom of the onboarding portal" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/admin/portal_admin_onboarding.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/admin/portal_admin_onboarding.png" alt="Administration link at the bottom of the onboarding portal" width="700" height="auto"></a>
 </div>
 
 <p>It is important to emphasize that this link accesses the administration portal as a user since it accesses the <em>onboarding</em> realm directly and not the <em>admin</em> administration realm. Therefore, from this link on the onboarding portal, you cannot log in as an administrator. To do this, you must access the administration portal directly.</p>
 <p>Finally, once logged in with the newly created user and password, you can see the registration requests, filter them by status and review them (the e-mail addresses in the image are fictitious):</p>
 <div style="text-align: center;">
-<img src="../../assets/images/admin/solicitudes.png" alt="List of registration requests" width="700" height="auto">
+<a class="glightbox" href="../../assets/images/admin/solicitudes.png" data-type="image" data-width="auto" data-height="auto" data-desc-position="bottom"><img src="../../assets/images/admin/solicitudes.png" alt="List of registration requests" width="700" height="auto"></a>
 </div>
 
 <div class="admonition tip">
@@ -2089,5 +2090,7 @@
         <script src="../../assets/js/data_catalog.js"></script>
       
     
-  </body>
+  <script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(() => { lightbox.reload() });
+</script></body>
 </html>
