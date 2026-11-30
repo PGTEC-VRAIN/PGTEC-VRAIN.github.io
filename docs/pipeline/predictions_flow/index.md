@@ -1,67 +1,55 @@
 ---
-title: Predictions 
+title: Predictions
 ---
 
 ## Overview
 
-Different climate agencies around the world are used to provide weather forecast data from their climate models. In this case, the Open-Meteo wrapper is used, as it provides direct access to the forecasts of several climate models via an API, eliminating the need to navigate to the official websites of each climate agency individually. It also offers the data in a standardised format, facilitating conversion to the JSON-LD format used by Smart Data Models. The climate agencies that hold relevant PGTEC project predictions data, given their national scope, are:
+Weather forecasts come from the numerical models of several meteorological centres. The data space runs **its own [Open-Meteo](https://open-meteo.com/) server**, which keeps a local copy of the latest run of each model, so users and services do not depend on the websites or request limits of each centre. The AEMET **HARMONIE-AROME** model is the exception: it is downloaded directly from AEMET.
 
-- CNC (Canadian National Committee):  
-    - Model GEPS (Global Ensemble Prediction System). 
+| Source | Models | How it arrives |
+|---|---|---|
+| Météo-France | AROME France HD (hourly and 15 minutes) | Open-Meteo server |
+| DWD (Deutscher Wetterdienst) | ICON-EU | Open-Meteo server |
+| ECMWF (European Centre for Medium-Range Weather Forecasts) | IFS | Open-Meteo server |
+| NOAA (National Oceanic and Atmospheric Administration) | GFS | Open-Meteo server |
+| CMC (Environment and Climate Change Canada) | GEM | Open-Meteo server |
+| Met Office | UK Met Office Global | Open-Meteo server |
+| AEMET (Agencia Estatal de Meteorología) | HARMONIE-AROME | Directly from AEMET |
 
-- NOAA (National Oceanic and Atmospheric Administration):  
-    - Model GFS (Global Forecasting System). 
+This flow differs from the [real-time data flow](../real_time_data_flow/index.md). Forecasts cover from hours to several days over large grids, and each new run replaces the previous one, so they are not stored as entities in a context broker. They stay in the Open-Meteo server and are converted to the [WeatherForecastSeries](../../SmartDataModels/WeatherForecastSeries.md) format **only when they are requested**.
 
-- DWD (Deutscher Wetterdienst):  
-    - Model ICON (Icosahedral Con-hidrostático). 
+![Weather prediction data flow](../images/predictions_flow.svg){ width="1200" }
 
-- Meteofrance:
-    - Model Arpege-Arome. 
+## Components
 
-- ECMWF (Europe Centre for Medium Weather Forecasts): 
+- **Open-Meteo server:** Downloads the new runs of the seven models and serves them from local storage. It keeps four variables: air temperature, precipitation, relative humidity and wind speed ([details](../../data_sources/metadata_datasources/openmeteo_datasource.md)). It also publishes the time of the last synchronised run of each model.
 
-    - Model IFS (Integrated Forecasting System). 
+- **SmartFlow API:** REST API that offers the forecasts of all the models in a single format. It queries the Open-Meteo server on demand, and downloads and decodes HARMONIE-AROME from AEMET.
 
-    - Model AIFS (Artificial Intelligence Forecasting System). 
+- **[APISIX](https://apisix.apache.org/):** API gateway of the VRAIN connector. It is the entry point for external requests: it checks the verifiable credential and the ODRL policy before forwarding a request to the SmartFlow API ([Access control](../../DataSpace/access_control.md)).
 
-    - Model Seas5 (Seasonal Forecasting System 5). 
+## Stages of the flow
 
-- AEMET (Agencia Estatal de Meteorología):  
-    - Model Harmonie-Arome. 
+1. **Synchronisation:** The Open-Meteo server checks every 5 minutes whether a centre has published a new run, and downloads only the new data.
 
-The data flow for weather forecasts differs considerably from the [real-time data flow](../real_time_data_flow/index.md). Since weather forecasts provided by climate models cover time spans ranging from several days to weeks, storing all of these forecasts in Orion-LD and persisting them in TimeScaleDB would incur very high computational costs. Therefore, we have chosen to store the forecast files directly in Amazon S3 buckets and only process files that are requested by users or participants in the data space. To facilitate this, we have created a REST API to handle the process. Once it receives a user's request for predictions, the API processes the raw files and converts them to the [Smart Data Model Weather Forecast Series](../../SmartDataModels/WeatherForecastSeries.md) format, thus providing standardised predictions for ease of use.
+2. **HARMONIE-AROME download:** A background process of the SmartFlow API downloads the latest AEMET run every hour. AEMET publishes the precipitation as coloured images, which are decoded into millimetres per hour. The last valid run is also saved to disk.
 
-### Components of the data flow
+3. **On-demand query:** When a user or service asks for a forecast, the SmartFlow API reads the requested point or area from the Open-Meteo server, or from the HARMONIE-AROME data. Answers are cached for a few minutes.
 
-The components of the data flow used to collect predictions are as follows:
+4. **Standardisation:** The result is returned as `WeatherForecastSeries` entities, with the time of the model run. The Open-Meteo models provide precipitation and temperature; HARMONIE-AROME provides precipitation.
 
-- **[Airflow](https://airflow.apache.org/):** Como se explica en el [flujo de datos de tiempo real](../real_time_data_flow/index.md) Airflow is responsible for orchestrating and scheduling the periodic acquisition of prediction data. It is the only component shared between both data flows.
+5. **Delivery:** The data are ready for simulations, dashboards and decision-support tools.
 
-- **[Bucket S3](https://apuntes.de/aws-certificacion-csaa/buckets/#gsc.tab=0):** Used to store raw prediction files obtained from Open-Meteo. These files contain forecasts for different models, variables and time horizons and are kept unprocessed until requested.
+## SmartFlow API operations
 
-- **SmartFlow API:** REST API designed to manage access to prediction data. It retrieves raw files from the S3 bucket, processes them on demand and transforms the data into Smart Data Models, ensuring consistency and interoperability across the data space.
+| Operation | Returns |
+|---|---|
+| `GET /weather/models` | Available models |
+| `GET /weather/forecast/coordinates` | Latest forecast of a model at the grid point closest to a coordinate |
+| `GET /weather/forecast/grid` | Latest forecast of a model at all the grid points of an area |
+| `GET /weather/harmonie/status` | State of the last HARMONIE-AROME download |
 
-- **[APISIX](https://apisix.apache.org/):** An API Gateway that acts as the single entry point to the data space services. It is responsible for handling authentication, authorization and request routing, ensuring that only authorized users or services can access internal components. This component is already in the Fiware Data Space Connector.
+## Access
 
-### Stages of data flow
-
-As explained above, the prediction data flow follows a demand-driven lifecycle that optimises storage and processing resources:
-
-- **Data acquisition:** Prediction data from multiple climate models is periodically retrieved through Open-Meteo or using Airflow and stored as raw files in the S3 bucket.
-
-- **On-demand processing:** When a user or service requests prediction data, the SmartFlow API identifies and loads the relevant raw files from S3.
-
-- **Standardisation:** The requested data is transformed into the Weather Forecast Series Smart Data Model, converting variables, units and structures into a common representation.
-
-- **Delivery:** The standardised prediction data is returned to the requester through the API, ready for direct use in simulations, dashboards or decision-support tools.
-
-To visually understand the data flow, a flow chart has been created that captures the passage of data between the different components of the flow and the interactions between them.
-
-![Predictions data flow image](../images/predictions_flow.png){ width="1200" }
-
-As shown in the diagram, access to prediction data is always mediated by the SmartFlow API, which acts as the entry point to the raw prediction files stored in Amazon S3 and ensures that all outputs conform to the Smart Data Models used within the PGTEC data space. 
-
-All user and service requests are first routed through APISIX, which acts as the API Gateway and security entry point of the FIWARE connector. APISIX is responsible for authentication and authorization, ensuring that only authenticated dashboards or services can access the available endpoints. Once the credentials are validated, APISIX routes each request to the appropriate internal service, in this case, the SmartFlow API.
-
-This architecture enforces a single, secure entry point to the prediction services while maintaining a clear separation between access control, routing and data processing within the PGTEC data space.
-
+- **External applications and users** call `https://apisix-vrain.pgtec-vrain-dataspace.eu/smartflow/` with a `MachineCredential` or a `ServiceCredential` with the role `smartflow_user`. The interactive documentation is at [smartflow-vrain.pgtec-vrain-dataspace.eu](https://smartflow-vrain.pgtec-vrain-dataspace.eu/auth).
+- **Services of the data space** use the forecasts inside the cluster: TETIS calls the SmartFlow API, and Nowcast reads the Open-Meteo server.

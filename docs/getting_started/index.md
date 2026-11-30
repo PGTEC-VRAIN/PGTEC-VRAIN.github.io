@@ -25,7 +25,7 @@ If you are in at least one of these groups, the following pages will guide you s
 
 ### Organization of the guide
 
-The guide follows this points:
+The guide covers these points:
 
 1. [What is PGTEC?](what_is_pgtec.md)  
    An overview of PGTEC as a climate and weather data space, its objectives and main components.
@@ -34,15 +34,17 @@ The guide follows this points:
    A guided tour of the data sources and services that PGTEC exposes, and how they are prepared using the PGTEC data pipeline and Smart Data Models.
 
 3. [Join the Data Space](join_data_space.md)  
-   A high-level description of how organisations will be able to connect to PGTEC, request access and deploy a data space connector.
+   How organisations connect to PGTEC: request membership, obtain credentials, acquire offers and, for providers, deploy a connector.
+
+4. [Onboarding](onboarding.md)  
+   Step-by-step request of membership through the Onboarding portal.
 
 The following sections have more detailed information:
 
 - [Data Sources](../data_sources/index.md) explains the different climate and hydrological sources used in the project and how they are integrated.
 - [Data Flow](../pipeline/index.md) describes the end-to-end pipeline from raw data to context information stored in a FIWARE Context Broker.
 - [Smart Data Models](../SmartDataModels/index.md) introduces the harmonised data models used to represent climate, hydrological and risk entities.
-- [SmartFlow](../SmartFlow/index.md) explains how the Airflow and FastAPI components orchestrate data retrieval, transformation and exposure as services.
-- [Data Space](../DataSpace/index.md) describes the PGTEC data space architecture, its main components, and how identity, access and governance are handled.
+- [Data Space](../DataSpace/index.md) describes the PGTEC data space architecture, its main components, participants and services, and how identity, access and governance are handled and operated.
 !!! Tip "More details"
 
     If you just want a high-level understanding, reading this Getting Started section is enough.  

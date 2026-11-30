@@ -1,84 +1,106 @@
 ---
 template: home.html
+title: Home
 hide:
   - toc
   - navigation
 ---
 
-<style>
-article > h1 {
-    display: none
-}
+<h2 class="home-section">From data to decisions</h2>
 
-body > header > nav > div.md-header__title.md-header__title--active > div > div:nth-child(2){
-    font-weight: 700;   
-}
-.package-icon{
-    width: 5rem;
-}
-body > div.md-container > main > div > div > article > a{
-    display: none
-}
+<div class="home-steps" markdown>
 
-.md-main__inner > .md-content > article {
-    margin-top: 0 !important;
-    padding-top: 0 !important;
-}
-
-article h1 {
-    margin-bottom: 0.8rem;
-}
-article p {
-    margin-top: 0.5rem;
-    margin-bottom: 1rem;
-}
-
-
-</style>
-
-<div style="text-align: center;">
-
-<img class="package-icon skip-glightbox" src="assets/images/logo_PGTEC.svg">
-  <h1>Information of PGTEC</h1>
-    <p style="text-align: center;">A climate and weather <strong>data space</strong> that connects <strong>providers</strong> and <strong>users</strong> through shared standards, governance and interoperability, enabling trusted reuse of information for <strong>early warning</strong> and <strong>risk management</strong>.</p>
+<div class="home-step" markdown>
+:material-access-point: **Observe**
+Real-time observations from AEMET, AVAMET and CHJ.
 </div>
 
-<div class="grid cards cols-3" markdown>
+<div class="home-step" markdown>
+:material-weather-pouring: **Forecast**
+Several weather prediction models through Open-Meteo and AEMET.
+</div>
 
-- :material-rocket-outline: **Getting started**
+<div class="home-step" markdown>
+:material-waves: **Simulate**
+Hydrological and flood models that run on the shared data.
+</div>
 
-    Start by learning the basics of PGTEC.
+<div class="home-step" markdown>
+:material-bell-alert-outline: **Act**
+Dashboards and alerts for emergency management.
+</div>
 
-    [:octicons-arrow-right-24: Learn more](getting_started/index.md)
+</div>
 
-- :material-database: **Data Sources**
+<h2 class="home-section">Explore the documentation</h2>
 
-    Information of data sources for climate emergency management.   
+<p class="home-intro">Start with the basics or go straight to the part you need.</p>
 
-    [:octicons-arrow-right-24: Learn more](data_sources/index.md)
+<div class="grid cards home-cards" markdown>
 
-- :material-sitemap-outline: **Data Flow**
+- :material-rocket-launch-outline: **Getting started**
 
-    The guide of a complete environment for the project.
+    What PGTEC is, what it offers and how to join.
 
-    [:octicons-arrow-right-24: Learn more](pipeline/index.md)
+    [:octicons-arrow-right-24: Start here](getting_started/index.md)
 
-- :material-puzzle-outline: **Smart Data Models**  
+- :material-hub-outline: **Data Space**
 
-    Description of the data models used.
+    Architecture, participants, identities, access control and guides.
 
-    [:octicons-arrow-right-24: Learn more](SmartDataModels/index.md)
+    [:octicons-arrow-right-24: Explore](DataSpace/index.md)
 
-<!-- - :material-sync: **Smart Flow**
+- :material-database-outline: **Data Sources**
 
-    Python-based scripts designed with Airflow and FastAPI to manage and automate data processing pipelines.
+    Information of the data sources for climate emergency management.
 
-    [:octicons-arrow-right-24: Learn more](SmartFlow/index.md) -->
+    [:octicons-arrow-right-24: See the sources](data_sources/index.md)
 
-- :material-hub: **Data Space**
+- :material-transit-connection-variant: **Data Flow**
 
-    Overview of the PGTEC data space architecture, governance model, identities and access control.
+    How real-time data and forecasts travel through the platform.
 
-    [:octicons-arrow-right-24: Learn more](DataSpace/index.md)
+    [:octicons-arrow-right-24: Follow the flow](pipeline/index.md)
+
+- :material-puzzle-outline: **Smart Data Models**
+
+    The common data models that make the information interoperable.
+
+    [:octicons-arrow-right-24: See the models](SmartDataModels/index.md)
+
+- :material-account-plus-outline: **Join the data space**
+
+    Request membership, get your credentials and use the services.
+
+    [:octicons-arrow-right-24: How to join](getting_started/join_data_space.md)
+
+</div>
+
+<h2 class="home-section">Services in the data space</h2>
+
+<p class="home-intro">Access requires a verifiable credential. See <a href="DataSpace/participants_and_services/">participants and services</a>.</p>
+
+<div class="home-services" markdown>
+[TETIS Dashboard](https://tetis-dashboard-iiama.pgtec-vrain-dataspace.eu/)
+[Water4Cast](https://water4cast-dashboard-iiama.pgtec-vrain-dataspace.eu/)
+[Hidris](https://hidris-vrain.pgtec-vrain-dataspace.eu/)
+[Nowcast](https://nowcast-vrain.pgtec-vrain-dataspace.eu/)
+[SmartFlow API](https://smartflow-vrain.pgtec-vrain-dataspace.eu/auth)
+[Marketplace](https://marketplace.pgtec-vrain-dataspace.eu/)
+</div>
+
+<div class="home-origin" markdown>
+
+![L'Horta Sud (Valencia) flooded after the DANA of 29 October 2024](welcome/images/dana.png)
+
+<div markdown>
+
+## Why PGTEC
+
+PGTEC was born after the DANA floods of October 2024 in the province of Valencia, to give public administrations, emergency agencies and companies access to reliable climate information when decisions have to be made.
+
+[:octicons-arrow-right-24: About the project](welcome/index.md)
+
+</div>
 
 </div>

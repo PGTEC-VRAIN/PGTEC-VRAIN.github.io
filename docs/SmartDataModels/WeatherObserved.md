@@ -6,8 +6,7 @@ This model serves as the standard framework for integrating **real-time data** c
 
 - [**AEMET**](https://www.aemet.es/es/portada) — Agencia Estatal de Meteorología
 - [**CHJ**](https://www.chj.es/es-es/Paginas/Home.aspx) — Confederación Hidrográfica del Júcar 
-- [**AVAMET**](https://www.avamet.org/) — Agencia Valenciana de Meteorología
-- [**SiAR**](https://servicio.mapa.gob.es/websiar/) — Sistema de información agroclimática para el regadío
+- [**AVAMET**](https://www.avamet.org/) — Associació Valenciana de Meteorologia
 
 By adopting the *WeatherObserved* schema, all incoming data are harmonized under a **common structure**, ensuring consistency in variable names, measurement units, and metadata representation across the entire data ecosystem.
 

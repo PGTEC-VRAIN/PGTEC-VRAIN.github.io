@@ -2,25 +2,32 @@
 
 ## Agencia Estatal de Meteorología (AEMET)
 
-**The State Meteorological Agency (AEMET)** is the official Spanish government body responsible for observing, predicting and studying meteorological phenomena. As the main authority, AEMET provides reliable, consistent and standardised data, following the guidelines of the World Meteorological Organisation (WMO). 
+The **State Meteorological Agency (AEMET)** is the official Spanish government body responsible for observing, forecasting and studying meteorological phenomena. PGTEC uses its [AEMET OpenData](https://opendata.aemet.es/centrodedescargas/inicio) service.
 
-Its [AEMET OpenData](https://opendata.aemet.es/centrodedescargas/inicio) service is the designated platform for disseminating this information, offering access to a wide range of **meteorological** and **climatological** products. The quality of its data is backed by rigorous validation processes and by the National Plan for the Prediction and Monitoring of Adverse Meteorological Phenomena (Meteoalerta), which establishes the risk thresholds for alerts. 
+## Data used
 
-In the **Valencian Community**, there are approximately **40 meteorological stations** that transmit data on a regular basis and are therefore used for live weather monitoring. 
+Observations of the AEMET weather stations in the **Comunitat Valenciana**:
 
-It should be noted that, although **real-time data** is subject to automatic checks, it may contain occasional errors. Even so, the data collected by AEMET is considered to be of **high quality** due to its official nature. Consolidated climate data undergoes more exhaustive validation processes before its final publication. 
+| Variable | Attribute |
+|---|---|
+| Air temperature | `temperature` |
+| Relative humidity | `relativeHumidity` |
+| Precipitation | `precipitation` |
+| Atmospheric pressure | `pressure` |
+| Wind speed | `windSpeed` |
+| Wind direction | `windDirection` |
 
+AEMET is also the source of the **HARMONIE-AROME** forecast, which the SmartFlow API takes directly from AEMET, and of the radar data used by Nowcast.
 
-### API
-The AEMET API is based on **REST architecture** and returns data mainly in **JSON** format, using international standards such as **CAP** (Common Alerting Protocol) for warnings and **GeoJSON** to represent affected areas.
+!!! note "Data quality"
 
-Data is available on:
+    Real-time data are subject to automatic checks only, so they may contain occasional errors.
 
-- Meteorological observations
-- Weather forecasts
-- Radar and lightning
-- Alerts
+## Access in the data space
 
-With regard to **historical data**, there is no fixed start year for the data in the ‘climatological values’ section of the API. For daily, monthly and annual climatology and extreme values, the start date of the records depends on each individual weather station. For normal climatology, it returns average values calculated over the period from **1991** to **2020**. 
+Scheduled jobs collect the data every **10 minutes** and publish them as NGSI-LD entities through the connector of the provider:
 
-The API is **public**, but registration is required. An API Key must be requested on the official [AEMET OpenData](https://opendata.aemet.es/). It is valid for **three months** and is linked to an **email address**. 
+- `/ngsi-ld/v1/entities`: current state.
+- `/temporal/entities`: historical series.
+
+See [Real Time Data](../../pipeline/real_time_data_flow/index.md) for the flow and [Data transaction](../../DataSpace/verifiable_credentials.md) for an example of access.

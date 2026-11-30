@@ -1,7 +1,7 @@
 # --- Configuración del Proyecto ---
 site_name: "PGTEC"
 site_url: https://pgtec-vrain.github.io/
-site_description: Documentación técnica del proyecto PGTEC-VRAIN.
+site_description: Technical documentation of the PGTEC-VRAIN project.
 copyright: "© 2025 - 2026 PGTEC · VRAIN"
 site_dir: public
 
@@ -34,6 +34,20 @@ extra_css:
 extra_javascript:
   - assets/js/data_catalog.js
 
+# --- Páginas ocultas (no se publican) ---
+exclude_docs: |
+  /SmartFlow/
+  /data_sources/metadata_datasources/siar_datasource.md
+  /data_sources/metadata_datasources/aemet_rocio_datasource.md
+  /data_sources/metadata_datasources/aemet_spain_datasource.md
+  /data_sources/metadata_datasources/copernicus_datasource.md
+  /data_sources/metadata_datasources/mswep_datasource.md
+  /data_sources/metadata_datasources/cedex_datasource.md
+  /data_sources/metadata_datasources/avsre_datasource.md
+  /pipeline/example_copernicus*.md
+  /pipeline/setup.md
+  /pipeline/requirements.md
+
 # --- Navegación ---
 nav:
   - welcome/index.md
@@ -44,16 +58,11 @@ nav:
       - getting_started/join_data_space.md
       - getting_started/onboarding.md
   - Data Sources:
-      - data_sources/index.md 
-      # - data_sources/metadata_datasources/siah_datasource.md
-      # - data_sources/metadata_datasources/siar_datasource.md
-      # - data_sources/metadata_datasources/aemet_datasource.md
-      # - data_sources/metadata_datasources/aemet_rocio_datasource.md
-      # - data_sources/metadata_datasources/aemet_spain_datasource.md
-      # - data_sources/metadata_datasources/copernicus_datasource.md
-      # - data_sources/metadata_datasources/mswep_datasource.md
-      # - data_sources/metadata_datasources/cedex_datasource.md
-      # - data_sources/metadata_datasources/avsre_datasource.md
+      - data_sources/index.md
+      - AEMET: data_sources/metadata_datasources/aemet_datasource.md
+      - AVAMET: data_sources/metadata_datasources/avamet_datasource.md
+      - CHJ: data_sources/metadata_datasources/siah_datasource.md
+      - Open-Meteo: data_sources/metadata_datasources/openmeteo_datasource.md
   - Data Flow:
       - pipeline/index.md
       - pipeline/real_time_data_flow/index.md
@@ -84,17 +93,22 @@ nav:
   - Data Space:
       - DataSpace/index.md
       - Architecture: DataSpace/arquitecture.md
+      - Participants & Services: DataSpace/participants_and_services.md
       - Identities & Credentials:
           - Overview: DataSpace/identities_and_credentials.md
           - DIDs: DataSpace/did.md
-      - Administration:
-          - Participant Onboarding: DataSpace/admin_portal_onboarding.md
+          - Access Control: DataSpace/access_control.md
+          - Custodial Wallet: DataSpace/custodial_wallet.md
       - Participant Guides:
           - Getting Credentials: DataSpace/keycloak.md
           - Publishing Offers: DataSpace/marketplace.md
           - Data Transaction: DataSpace/verifiable_credentials.md
-
-      
+      - Administration:
+          - Participant Onboarding: DataSpace/admin_portal_onboarding.md
+          - FDSC Dashboard: DataSpace/dashboard.md
+          - Deployment: DataSpace/deployment.md
+          - Network & Certificates: DataSpace/network_and_certificates.md
+          - Operations: DataSpace/operations.md
 
 # --- Extensiones de Markdown ---
 markdown_extensions:
@@ -118,6 +132,40 @@ markdown_extensions:
 
 plugins:
   - search
+  # Inglés (por defecto) y español: cada página.md tiene su traducción en página.es.md
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: en
+          default: true
+          name: English
+          build: true
+        - locale: es
+          name: Español
+          build: true
+          site_description: Documentación técnica del proyecto PGTEC-VRAIN.
+          nav_translations:
+            Getting Started: Primeros pasos
+            Data Sources: Fuentes de datos
+            Data Flow: Flujo de datos
+            Smart Data Models: Smart Data Models
+            Data Space: Espacio de datos
+            Architecture: Arquitectura
+            Participants & Services: Participantes y servicios
+            Identities & Credentials: Identidades y credenciales
+            Overview: Visión general
+            DIDs: DID
+            Access Control: Control de acceso
+            Custodial Wallet: Cartera custodiada
+            Participant Guides: Guías para participantes
+            Getting Credentials: Obtener credenciales
+            Publishing Offers: Publicar ofertas
+            Data Transaction: Transacción de datos
+            Administration: Administración
+            Participant Onboarding: Alta de participantes
+            Deployment: Despliegue
+            Network & Certificates: Red y certificados
+            Operations: Operación
   - git-revision-date-localized:
       enable_creation_date: true
   - git-authors

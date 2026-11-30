@@ -5,6 +5,14 @@ title: Welcome
 
 This site serves as a comprehensive **documentation** hub for the **PGTEC** project.  
 
+## How PGTEC works
+
+Observations and weather forecasts enter the data space, where every participant shares them under common data models and access rules. Services turn them into information for decision-making.
+
+![From data sources to decisions in PGTEC](images/ecosystem.svg){ width="1200" }
+
+The technical view is in the [data space architecture](../DataSpace/arquitecture.md).
+
 ## About PGTEC
 
 Following the terrible consequences of the 2024 DANA floods in the province of Valencia, PGTEC aims to develop a platform for climate emergency prevention and management, providing advanced tools for the collection, analysis and modelling of environmental and climate data. This solution is integrated into interoperable data spaces, allowing public administrations, emergency management agencies and companies in the climate sector to access real-time information for decision-making.
@@ -24,35 +32,41 @@ The platform will contribute to the **digitalization** of the climate resilience
 
 To ensure interoperability, trust, and security across the data space, the project integrates several core technologies. The main ones are:
 
-- **APIs:** Various types of public and private APIs are used to collect data from different climate agencies, as well as proprietary REST APIs designed specifically for the project.
+- **APIs:** Public and private APIs are used to collect data from climate agencies, together with REST APIs designed specifically for the project.
 
-- **Digital Twins:** Different participants in the data space contribute hydrological, hydraulic and fire models to be fed with data and provide vital predictions for the prevention of climate emergencies. Other participants contribute dashboards or interactive maps to simulate real and future weather scenarios, such as IIAMA's [Water4Cast application](https://water4cast.webs.upv.es/).
+- **Digital Twins:** Participants contribute hydrological and hydraulic models that are fed with data to provide predictions for the prevention of climate emergencies, such as the [TETIS Dashboard](https://tetis-dashboard-iiama.pgtec-vrain-dataspace.eu/) and [Hidris](https://hidris-vrain.pgtec-vrain-dataspace.eu/). Others contribute dashboards and interactive maps to explore real and future scenarios, such as IIAMA's [Water4Cast](https://water4cast-dashboard-iiama.pgtec-vrain-dataspace.eu/).
 
-- **Smart Data Models:** Data schemas used to create a common ontology to standardise all data in the data space following the JSON-LD format. For more information go to the  [Smart Data Models section](https://pgtec-vrain.github.io/SmartDataModels/).
+- **Smart Data Models:** Data schemas used to create a common ontology to standardise all data in the data space following the JSON-LD format. For more information go to the  [Smart Data Models section](../SmartDataModels/index.md).
 
-- **Data Spaces:** Following the developments of Fiware for data spaces, the aim of the project is to implement a trusted, interoperable and federated data space that adds value to citizens and the government when making data-based decisions in the event of a climate emergency. Notable developments include the Trust Anchor component, which acts as a police force within the data space to ensure the trust and security of participants.
+- **Data Spaces:** Following the developments of Fiware for data spaces, the aim of the project is to implement a trusted, interoperable and federated data space that adds value to citizens and the government when making data-based decisions in the event of a climate emergency. Notable developments include the Trust Anchor, which registers the organisations admitted to the data space and is the root of trust for every credential, and a central Marketplace where providers publish governed offers.
 
-- **Verifiable Credentials:** Verifiable credentials that comply with European standards and the [EUDI European wallet](https://ec.europa.eu/digital-building-blocks/sites/spaces/EUDIGITALIDENTITYWALLET/pages/694487738/EU+Digital+Identity+Wallet+Home) are used for storage to ensure total security in the data space. Each participant will have credentials with which to interact with the other participants. This ensures a reliable data space. 
+- **Verifiable Credentials:** Access is based on verifiable credentials that follow European standards (OID4VC). Each participant issues credentials for its own users, which can be kept in a mobile wallet such as [Lissi Wallet](https://www.lissi.id/) or, for people with a digital certificate, in a custodial wallet. Services accept a credential only if its issuer is registered in the Trust Anchor and the provider's policies allow it. 
 
-- **Cloud Services:** To ensure that the platform can scale efficiently, the data space has been designed to operate in the cloud, leveraging Amazon Web Services (AWS). The project has the collaboration of the companies [Kanzo-Tech](https://kanzo.site/) and [Think-IT](https://think-it.io/) to carry out the migration to the cloud.
+- **Cloud-native infrastructure:** Every component runs as a container on Kubernetes and is described as code with Terraform. The data space was designed for the cloud (AWS) and is currently operated on a k3s cluster at UPV, with public domains and Let's Encrypt certificates, which keeps it portable between environments. The project has the collaboration of the companies [Kanzo-Tech](https://kanzo.site/) and [Think-IT](https://think-it.io/) for the cloud migration. See [Deployment](../DataSpace/deployment.md).
 
 ### Data Sources
 
-The project is designed to prevent national climate emergencies, so the climate agencies of interest will be those that have national information. In addition, following the consequences of the DANA explained above, considerable emphasis has been placed on climate agencies in the Valencian Community. Therefore, the national climate agencies that provide data for the project are:
+PGTEC combines real-time observations, with particular emphasis on the Comunitat Valenciana after the DANA, and forecasts from several weather prediction models.
 
-- [Agencia Estatal de Meteorología (AEMET)](https://www.aemet.es/es/portada)
-- [Sistema de Información Agroclimática para el Regadío (SiAR)](https://servicio.mapa.gob.es/websiar/)
-- [Confederación Hidrográfica del Júcar (CHJ)](https://www.chj.es/es-es/Paginas/Home.aspx)
-- [Agencia Valenciana de Meteorologia (AVAMET)](https://www.avamet.org/mxo-meteoxarxaonline.html)
+**Observations.** Each provider takes part in the data space with its own connector.
 
-On the other hand, the international climate agencies that have been used for the development of the project are as follows:
+| Provider | Data |
+|---|---|
+| [Agencia Estatal de Meteorología (AEMET)](https://www.aemet.es/es/portada) | Weather station observations and radar |
+| [Associació Valenciana de Meteorologia (AVAMET)](https://www.avamet.org/mxo-meteoxarxaonline.html) | Observations of its station network, the densest in the region |
+| [Confederación Hidrográfica del Júcar (CHJ)](https://www.chj.es/es-es/Paginas/Home.aspx) | SAIH Júcar: gauging stations, reservoirs and rain gauges |
 
-- [Copernicus Climate Change & Emergency](https://www.copernicus.eu/en/copernicus-services/climate-change)
-- [Canadian Meteorological Centre (MSC)](https://es.wikipedia.org/wiki/Servicio_meteorol%C3%B3gico_de_Canad%C3%A1)
-- [German Meteorological Centre (Deutscher Wetterdienst - DWD)](https://www.dwd.de/DE/Home/home_node.html)
-- [MeteoFrance](https://meteofrance.com/)
-- [Europe Centre for Medium-Range Weather Forecasts (ECMWF)](https://www.ecmwf.int/en/about)
-- [National Oceanic and Atmospheric Administration (NOAA)](https://www.noaa.gov/)
+**Forecasts.** They come from an [Open-Meteo](https://open-meteo.com/) server run inside the data space and from AEMET.
+
+| Model | Produced by |
+|---|---|
+| AROME | [Météo-France](https://meteofrance.com/) |
+| ICON-EU | [Deutscher Wetterdienst (DWD)](https://www.dwd.de/DE/Home/home_node.html) |
+| IFS | [European Centre for Medium-Range Weather Forecasts (ECMWF)](https://www.ecmwf.int/) |
+| GFS | [National Oceanic and Atmospheric Administration (NOAA)](https://www.noaa.gov/) |
+| GEM | [Environment and Climate Change Canada](https://www.canada.ca/en/environment-climate-change.html) |
+| UK Met Office models | [Met Office](https://www.metoffice.gov.uk/) |
+| HARMONIE-AROME | [AEMET](https://www.aemet.es/es/portada) |
 
 ### Services offered
 
@@ -60,11 +74,17 @@ Currently, PGTEC offers the following data related services in the data space:
 
 - **Hydrological Model [(TETIS)](https://iiama.webs.upv.es/en/technology-transfer/software/tetis/):** A spatially distributed hydrological and sediment cycle **simulation model** that divides the basin into regular cells and uses physically based parameters. As a comprehensive model, it can address **flooding** and erosion processes (with minute- or hour-level temporal resolution) as well as water-resources problems (daily resolution). It also includes a robust automatic **calibration algorithm** for both effective parameters and initial state variables, greatly simplifying practical implementation.
 
-- **[Real Time Dashboard:](https://tetis-dashboard-iiama.pgtec-vrain-dataspace.eu)** A dynamic, user-configurable map developed by VRAIN-UPV that visualizes different meteorological variables—such as temperature and precipitation—in real time across various locations throughout the national territory.
+- **[TETIS Dashboard:](https://tetis-dashboard-iiama.pgtec-vrain-dataspace.eu/)** An interactive map to display the flood predictions of the TETIS model with the rainfall forecast by several weather models, alerts by colours, historical and user-defined storm simulations, and the real-time observations of the data space (AEMET, AVAMET, CHJ) on the same map.
 
-- **[Tetis predictions Dashboard:](https://tetis-dashboard-iiama.pgtec-vrain-dataspace.eu)** An interactive map developed by VRAIN-UPV to display model outputs after executing the TETIS hydrological model. It allows users to select multiple input datasets to run TETIS simulations and visualize these simulations simultaneously, enabling comparative analysis of inputs and supporting decision-making processes.
+- **[Water4Cast APP](https://water4cast-dashboard-iiama.pgtec-vrain-dataspace.eu/):** An application developed by IIAMA designed to provide a visualization and decision-support system to predict variables and indicators relevant to the efficient management of water resource systems and river basins. The case study focuses on the Cuenca del Júcar, the main basin in the Valencian Community.
 
-- **[Water4Cast APP](https://water4cast-dashboard-iiama.pgtec-vrain-dataspace.eu):** An application developed by IIAMA designed to provide a visualization and decision-support system to predict variables and indicators relevant to the efficient management of water resource systems and river basins. The case study focuses on the Cuenca del Júcar, the main basin in the Valencian Community.
+- **[Hidris:](https://hidris-vrain.pgtec-vrain-dataspace.eu/)** A platform developed by VRAIN to simulate 2D floods (ANUGA) on a high-performance computing cluster, with a catalogue of terrain models and impact indicators. It can receive hydrographs from TETIS.
+
+- **[Nowcast:](https://nowcast-vrain.pgtec-vrain-dataspace.eu/)** Very short-term rainfall prediction that combines AEMET radar and rain gauges, AVAMET gauges and numerical models.
+
+- **[SmartFlow API:](https://smartflow-vrain.pgtec-vrain-dataspace.eu/auth)** Weather forecasts from several models in a single format, for applications and for machines.
+
+See [Participants and services](../DataSpace/participants_and_services.md) for the full list, who provides each one and how to access them.
 
 In the future, it is expected that the University of León will share the wildfire prediction model they have developed. Any additional participant joining the data space as a service provider will be incorporated accordingly.
 

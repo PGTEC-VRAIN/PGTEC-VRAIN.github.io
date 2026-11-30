@@ -29,16 +29,18 @@ PGTEC applies these ideas to the specific domain of climate emergency management
 At a very high level, PGTEC can be seen as four layers:
 
 1. <strong>Data Sources</strong>  
-   Climate and hydrological data are periodically retrieved from several providers such as AEMET, Confederación Hidrográfica del Júcar, Open-Meteo and Copernicus services.
+   Observations come from AEMET, AVAMET and the Confederación Hidrográfica del Júcar. Weather forecasts come from an Open-Meteo server run inside the data space and from AEMET HARMONIE-AROME.
 
 2. <strong>Data ingestion and processing </strong>  
-   The SmartFlow component orchestrates Python scripts and Airflow workflows that download forecasts, transform them using Smart Data Models and prepare them for storage and service exposure.
+   Scheduled jobs collect the data periodically, transform them using Smart Data Models and prepare them for storage and service exposure.
 
 3. <strong>Context management and storage</strong>  
    Harmonised entities are stored in a FIWARE Context Broker with historical persistence, enabling both real-time queries and time-series analysis for machine learning and hydrological models.
 
 4. <strong>Services and Applications</strong>  
-   FastAPI services expose processed data through RESTful APIs and feed dashboards, such as the one used to configure inputs for the TETIS hydrological model.
+   FastAPI services expose processed data through RESTful APIs and feed dashboards and models, such as TETIS Dashboard, Water4Cast, Hidris and Nowcast.
+
+On top of these layers, a **governance layer** decides who can use what: each participant's connector checks verifiable credentials, trusted lists and ODRL policies before any request reaches a service, and a central Marketplace lets providers publish offers and consumers acquire them ([Data Space architecture](../DataSpace/arquitecture.md)).
 
 ## Technologies
 
@@ -50,11 +52,11 @@ PGTEC relies on several key technologies that appear across the documentation:
 - <strong>Smart Data Models</strong>    
   Provide a common schema for climate variables, hydrological indicators and risk entities so that data from different sources can be compared and combined consistently.
 
-- <strong>SmartFlow</strong>    
-  A collection of Airflow DAGs and FastAPI services, with Docker-based deployment, that automates data retrieval, transformation and publication. 
+- <strong>FIWARE Data Space Connector</strong>    
+  The component each participant runs to authenticate requests with verifiable credentials, enforce ODRL policies and expose its data and services (see [Architecture](../DataSpace/arquitecture.md)).
 
 - <strong>Decentralized Identifiers (DIDs)  </strong>  
-  Used to uniquely identify organisations, services or components in a self-sovereign way, without relying on a single central authority. PGTEC demonstrates the use of did:web and did:key methods together with Docker-based tooling to generate DID documents.
+  Used to uniquely identify organisations, services or components in a self-sovereign way, without relying on a single central authority. Organisations can use any DID method, although did:web is recommended; did:key is used for individuals. Docker-based tooling is available to generate DID documents.
 
 !!! Tip "More details"
 
@@ -62,5 +64,4 @@ PGTEC relies on several key technologies that appear across the documentation:
 
     - See [Data Flow](../pipeline/index.md) for an end-to-end description of the ingestion pipeline.
     - See [Smart Data Models](../SmartDataModels/index.md) for the entity schemas used across the project.
-    - See [SmartFlow](../SmartFlow/index.md) if you are planning to run the pipelines or services locally.
     - See [Data Space](../DataSpace/index.md) for the architecture, governance and trust model of the PGTEC data space.

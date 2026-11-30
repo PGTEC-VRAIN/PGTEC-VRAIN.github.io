@@ -22,64 +22,45 @@ hide:
 
 <div class="catalog-header" markdown>
 <div markdown>
-This section will detail the different data sources available to feed the prediction models and algorithms that will enable us to anticipate extreme weather events, thereby contributing to a more effective response to meteorological emergencies. Their usefulness, quality and availability will be evaluated.
+These are the data sources that feed the PGTEC data space today. Three providers publish real-time observations through their own connector, and weather forecasts come from numerical prediction models.
 </div>
 </div>
 
 <div class="grid cards cols-3" markdown>
 
-- :material-water-outline: **Conferencia Hidrográfica del Júcar – SAIH**
-
-    Public body responsible for water management in the Júcar River Basin District.
-
-    [:octicons-arrow-right-24: Learn more](./metadata_datasources/siah_datasource.md)
-
-- :material-sprout-outline: **Sistema de Información Agroclimática para el Regadío (SiAR)**
-
-    Network of over 520 weather stations that captures, records, and disseminates agroclimatic data necessary to determine the water demand of irrigated farms.
-
-    [:octicons-arrow-right-24: Learn more](./metadata_datasources/siar_datasource.md)
-
 - :material-weather-partly-cloudy: **Agencia Estatal de Meteorología (AEMET)**
 
-    Official Spanish government agency responsible for observing, forecasting and studying meteorological phenomena.  
+    Observations of the official weather stations in the Comunitat Valenciana.
 
     [:octicons-arrow-right-24: Learn more](./metadata_datasources/aemet_datasource.md)
 
-- :material-grid: **AEMET (ROCIO)**
+- :material-access-point: **Associació Valenciana de Meteorologia (AVAMET)**
 
-    AEMET Observational Grid with Optimal Interpolation. 
+    Observations of the densest weather station network in the region.
 
-    [:octicons-arrow-right-24: Learn more](./metadata_datasources/aemet_rocio_datasource.md)
+    [:octicons-arrow-right-24: Learn more](./metadata_datasources/avamet_datasource.md)
 
-- :material-chart-line: **AEMET (Spain02)**
+- :material-water-outline: **Confederación Hidrográfica del Júcar (CHJ)**
 
-    Institutional collaboration between AEMET and the Santander Meteorology Group (SMG) at the University of Cantabria-CSIC.  
+    Gauging stations, reservoirs and rain gauges of the SAIH Júcar.
 
-    [:octicons-arrow-right-24: Learn more](./metadata_datasources/aemet_spain_datasource.md)
+    [:octicons-arrow-right-24: Learn more](./metadata_datasources/siah_datasource.md)
 
-- :material-earth: **Copernicus**
+- :material-weather-pouring: **Open-Meteo**
 
-    Project coordinated and managed by the European Commission.
+    Numerical weather forecasts of several models, served from inside the data space.
 
-    [:octicons-arrow-right-24: Learn more](./metadata_datasources/copernicus_datasource.md)
-
-- :material-water-percent: **MSWEP**
-
-    Multi-Source Weighted-Ensemble Precipitation (MSWEP) is a high-resolution global precipitation dataset.  
-
-    [:octicons-arrow-right-24: Learn more](./metadata_datasources/mswep_datasource.md)
-
-- :material-domain: **CEDEX**
-
-    It is the centre for studies and experimentation in public works.
-
-    [:octicons-arrow-right-24: Learn more](./metadata_datasources/cedex_datasource.md)
-
-- :material-shield-account: **AVSRE**
-
-    The Valencian Agency for Security and Emergency Response (AVSRE) manages civil protection, emergency management, firefighting and public safety in the Valencian Community.
-    
-    [:octicons-arrow-right-24: Learn more](./metadata_datasources/avsre_datasource.md)
+    [:octicons-arrow-right-24: Learn more](./metadata_datasources/openmeteo_datasource.md)
 
 </div>
+
+## Summary
+
+| Source | Type of data | Refresh | Access in the data space |
+|---|---|---|---|
+| AEMET | Observations | Ingested every 10 minutes | NGSI-LD, current and historical |
+| AVAMET | Observations | Ingested every 10 minutes | NGSI-LD, current and historical |
+| CHJ | Hydrological observations | Ingested every 10 minutes | NGSI-LD, current and historical |
+| Open-Meteo | Forecasts | When a new model run is published | SmartFlow API |
+
+Access always requires a verifiable credential with the role granted by the offer ([Participants and services](../DataSpace/participants_and_services.md)).

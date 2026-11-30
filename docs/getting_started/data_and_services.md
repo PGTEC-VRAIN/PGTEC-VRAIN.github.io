@@ -11,13 +11,10 @@ PGTEC brings together climate, hydrological and risk-related information, proces
 The detailed description of each source is available in the [Data Sources](../data_sources/index.md) section. Here we summarise the main categories:
 
 - <strong>Numerical weather prediction models</strong>    
-  Forecasts from several models are retrieved programmatically, including configurations such as HARMONIE/AROME, ARPEGE, ICON, AIFS and GFS.
+  Forecasts of AROME, ICON-EU, IFS, GFS, GEM and the UK Met Office model come from the Open-Meteo server of the data space, and HARMONIE-AROME comes from AEMET.
 
-- <strong>Hydrological and flood-related services</strong>   
-  Products from Copernicus services such as EFAS or EFFIS are integrated when relevant for early flood or fire risk assessment.
-
-- <strong>National and regional agencies</strong>   
-  Data from organisations such as AEMET and the Confederación Hidrográfica del Júcar contributes local accuracy and observations needed to validate or complement modelled information.
+- <strong>National and regional observations</strong>   
+  AEMET, AVAMET and the Confederación Hidrográfica del Júcar contribute local observations needed to validate or complement the modelled information.
 
 Each source is mapped to one or more Smart Data Models so that variables like temperature, precipitation or discharge share the same structure regardless of the original provider.
 
@@ -26,7 +23,7 @@ Each source is mapped to one or more Smart Data Models so that variables like te
 The transformation from raw files or external APIs into PGTEC entities follows these steps:
 
 1. <strong>Retrieval</strong>   
-   Airflow DAGs periodically call the external APIs or download files from each data provider.
+   Scheduled jobs periodically call the external APIs or download files from each data provider.
 
 2. <strong>Transformation</strong>   
    Python scripts convert the raw input into entities that follow Smart Data Models. This includes handling coordinates, time grids, units and metadata.
@@ -36,8 +33,6 @@ The transformation from raw files or external APIs into PGTEC entities follows t
 
 4. <strong>Historical storage</strong>   
    Historical extensions keep track of time series so that models and dashboards can access both the latest situation and past evolution.
-
-All these steps are orchestrated by the [SmartFlow](../SmartFlow/index.md) component, which provides Docker-based deployment, Airflow configuration and FastAPI services.
 
 ## Services 
 
@@ -61,4 +56,3 @@ Once data is harmonised and stored in the Context Broker, PGTEC enables several 
 
     - Start with [Data Sources](../data_sources/index.md) to see each provider and variable in detail.
     - Continue with [Smart Data Models](../SmartDataModels/index.md) to understand how entities are structured.
-    - If you want to run the pipelines or services yourself, go to [SmartFlow](../SmartFlow/index.md), which explains cloning the repository and starting Docker containers.

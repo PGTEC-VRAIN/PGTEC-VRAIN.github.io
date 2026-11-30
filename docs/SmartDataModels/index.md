@@ -32,8 +32,7 @@ As mention above, three different Smart Data Models have been designed, each foc
 
   - AEMET: Agencia Estatal de Meteorología
   - CHJ: Confederación Hidrográfrica del Júcar
-  - SiAR: Sistema de Información Agroclimática para el regadío
-  - AVAMET: Agencia Estatal de Meteorología
+  - AVAMET: Associació Valenciana de Meteorologia
 
 - **[WeatherForecastSeries](WeatherForecastSeries.md):**. An extension of the smart data model [WeatherForecast](https://github.com/smart-data-models/dataModel.Weather/blob/master/WeatherForecast/schema.json) adaptad to time series data. Fore more information visit the [json schema](https://github.com/PGTEC-VRAIN/SmartFlow/blob/main/SmartFlowAPI/SmartDataModels/WeatherForcastSeries/schema.json).
 

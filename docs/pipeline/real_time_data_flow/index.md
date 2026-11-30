@@ -7,9 +7,8 @@ title: Real Time Data
 This data flow brings together climate data from multiple agencies and institutions that provide information in real time or near real time. Specifically, the climate agencies that hold real-time data relevant to the PGTEC project, given their national scope, are:
 
 - [AEMET](../../data_sources/metadata_datasources/aemet_datasource.md) (Agencia Estatal de Meteorología)
-- [SIAR](../../data_sources/metadata_datasources/siar_datasource.md) (Sistema de Información Agroclimática para el regadío) 
 - [CHJ](../../data_sources/metadata_datasources/siah_datasource.md) Confederación Hidrográfica del Júcar
-- AVAMET Agencia Valenciana de Meteorología
+- [AVAMET](../../data_sources/metadata_datasources/avamet_datasource.md) (Associació Valenciana de Meteorologia)
 
 To enable effective data sharing within the data space, it is not enough to simply collect information from different sources. The data must be continuously updated, expressed in a standardised format and made easily accessible to different organisations and applications.
 

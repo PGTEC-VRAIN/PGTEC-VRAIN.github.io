@@ -1,5 +1,4 @@
-## Overview
-### Identities and verifiable credentials
+## Identities and verifiable credentials
 
 The PGTEC Data Space needs a reliable way to identify organisations, services and technical components that participate in it. This identity layer is the foundation for governance, access control and auditability.
 
@@ -34,10 +33,10 @@ To represent identities in a portable and cryptographically verifiable way, PGTE
 - Resolves to a DID document containing public keys and service endpoints
 - Is not tied to a single central registry or certificate authority
 
-In PGTEC experiments, two DID methods are used:
+Organisations can join with **any DID method**, although **did:web is recommended**. These are the two methods used in PGTEC:
 
-- <strong>did:web</strong>, which binds identities to existing web domains and HTTPS infrastructure
-- <strong>did:key</strong>, which derives identifiers directly from public keys and is convenient for tests and internal services
+- <strong>did:web</strong>, which binds identities to existing web domains and HTTPS infrastructure. It is the recommended method for organisations: the participants deployed by the data space use `did:web:<participant>.pgtec-vrain-dataspace.eu`, and their DID document is served at `https://<participant>.pgtec-vrain-dataspace.eu/.well-known/did.json`.
+- <strong>did:key</strong>, which derives identifiers directly from public keys. It is used for individuals and for tests, for example the identity that the [custodial wallet](custodial_wallet.md) creates for each person.
 
 The practical details of did:web and did:key, including Docker-based helpers, are described in [Decentralized identifiers](./did.md).
 
@@ -58,42 +57,38 @@ Verifiable credentials are designed to be:
 - Selective, so that holders can disclose only what is necessary
 - Verifiable without contacting the issuer each time, using public keys published in DID documents
 
-### Example credential types in PGTEC
+### Credential types in PGTEC
 
-In the context of the PGTEC data space, typical credential types include:
+The data space currently uses three credential types, issued by each participant's Keycloak ([Getting credentials](keycloak.md)):
 
-- <strong>Membership and Role Credentials</strong>     
-  State that a given organisation is a recognised data provider, data consumer or service provider in PGTEC.
+| Credential | Subject | Purpose |
+|---|---|---|
+| `LegalPersonCredential` | An organisation representative | Identifies the organisation; used, for example, to log in to the Marketplace as a provider or consumer |
+| `ServiceCredential` | A person or application | Grants access to services of a provider. Carries **roles** (`tetis_user`, `hidris_user`, `smartflow_user`, `citizen`...) that the provider's policies check |
+| `MachineCredential` | A machine or process | Machine-to-machine access to APIs |
 
-- <strong>Data Access Credentials</strong>     
-  Grant the holder the right to access specific categories of data, spatial domains, temporal ranges or service endpoints.
+Other types described in the design of the data space (membership, delegation, connector attestation) are not issued yet. All credentials follow the same pattern of issuer, subject, claims and proof.
 
-- <strong>Connector Atestation Credentials</strong>     
-  Describe a deployed connector or technical component, including its operator, capabilities and compliance with PGTEC policies.
-
-- <strong>Delegation Credentials</strong>   
-  Allow an organisation to delegate certain rights or actions to another organisation or to a specific technical component.
-
-The precise schemas for these credentials can evolve as the data space matures, but they all follow the same basic pattern of issuer, subject, claims and proof.
+Roles are an **entitlement**: they are not given to every user by default, but are linked to what an organisation is allowed to do, in many cases because it bought an offer. See [Access control](access_control.md).
 
 ### Credential Lifecycle 
 
 The identity and credential model follows a simple lifecycle:
 
 1. <strong>Registration</strong>     
-   An organisation or component is identified and onboarded into the data space. The operator verifies its identity and assigns an initial DID.
+   An organisation requests membership in the [onboarding portal](../getting_started/onboarding.md) with its DID (`did:web` recommended) and signs the membership agreement. After approval by an administrator, its DID is registered in the Trust Anchor.
 
 2. <strong>Issuance</strong>     
-   The operator or another trusted issuer creates and signs verifiable credentials that describe the roles and rights of that subject.
+   The participant's own Keycloak (OID4VC) signs credentials for its users with the participant's DID key. There is no single central issuer: every registered participant issues for its own users. People without a connector receive their credential from the [citizen issuer](https://onboarding.pgtec-vrain-dataspace.eu/ciudadania) (`keycloak-ciudadania`).
 
 3. <strong>Storage</strong>     
-   The holder stores the credentials in a secure wallet or internal system, under its control.
+   The holder stores the credentials in a wallet on their device, or, for people who log in with a digital certificate, in the [custodial wallet](custodial_wallet.md).
 
 4. <strong>Presentation</strong>     
    When accessing data or services, the holder presents one or more credentials to prove that it has the required roles or permissions.
 
 5. <strong>Verification</strong>     
-   The receiving service (verifier) checks the proofs on the credentials, validates the issuer’s DID document and applies its local access policies.
+   The provider's verifier checks the proofs, resolves the issuer's DID document, checks the issuer in the Trust Anchor and in its own local trusted list, and then APISIX and OPA apply the ODRL policies ([Access control](access_control.md)).
 
 6. <strong>Revocation and update</strong>     
    Credentials can be revoked or replaced if roles change, access is withdrawn or errors are found.
@@ -113,12 +108,13 @@ This approach allows:
 - Explicit governance rules encoded in credentials and policies
 - Better traceability of who accessed what, under which authorisation
 
-## Current status 
+## Current status
 
-The identity and credential layer in PGTEC is being developed progressively:
+The identity layer is **in operation** in the PGTEC data space:
 
-- DIDs and DID documents are used in experimental setups to model participants and services.
-- Docker-based tools are provided to generate DIDs from existing keys and certificates.
-- The verifiable credential schemas and onboarding workflows are being refined based on project requirements.
+- Every participant has a DID registered in the Trust Anchor.
+- Each participant's Keycloak issues `LegalPersonCredential`, `ServiceCredential` and `MachineCredential` with OID4VC. Wallets compatible with OID4VCI/OID4VP are supported, such as the EUDI reference wallet and the Lissi wallet.
+- Users without a wallet can log in with a digital certificate (FNMT/ACCV) through the custodial wallet.
+- Access to services is decided by credentials, the providers' local trusted lists and ODRL policies.
 
-As the data space moves towards a more operational state, the processes described in [Join data space](../getting_started/join_data_space.md) will rely increasingly on this identity and credential model to onboard, manage and audit participants in a scalable way.
+Still evolving: revocation and update processes of credentials, schemas of additional credential types, and how issuers are discovered when participants run in different clusters. The process to join the data space is described in [Join data space](../getting_started/join_data_space.md).

@@ -27,7 +27,7 @@ By aligning with the **FIWARE Smart Data Models** ontology, this new model ensur
 | **Sediment Flow**	| Rate of sediment transport in the water | kg/s |
 | **Precipitation**	| Amount of water in 1 hour| mm/s |
 
-These variables are critical for hydrological modeling, water resource management, and integration with simulation tools such as **TETIS**. These data will be used for getting the initial conditions of the basins of interest. These initial conditions are part of the TETIS input data. The rest of the data needed to train the TETIS model are the predictions that will come from another data sources such as Open-Meteo. To understand better the predictions environment created to extract different forecasts from a lot of climate models check the [SmartFlow Environment](https://pgtec-vrain.github.io/SmartFlow/).
+These variables are critical for hydrological modeling, water resource management, and integration with simulation tools such as **TETIS**. These data will be used for getting the initial conditions of the basins of interest. These initial conditions are part of the TETIS input data. The rest of the data needed to train the TETIS model are the predictions that will come from another data sources such as Open-Meteo. To understand how the forecasts of the different climate models are obtained, see the [predictions data flow](../pipeline/predictions_flow/index.md).
 
 ### Model Definition
 

@@ -43,18 +43,32 @@ The PGTEC data space is built on several functional blocks, each described in it
   See [Smart Data Models](../SmartDataModels/index.md).
 
 - <strong>Data Flow and processing</strong>   
-  Ingestion, normalisation, historical storage and publication of data, implemented with SmartFlow and FIWARE components.  
-  See [Data Flow](../pipeline/index.md) and [SmartFlow](../SmartFlow/index.md).
+  Ingestion, normalisation, historical storage and publication of data, implemented with scheduled jobs and FIWARE components.  
+  See [Data Flow](../pipeline/index.md).
 
 - <strong>Identity, trust and access</strong>   
-  The identity layer of the data space, where participants, their identifiers and the credentials that control access are managed.  
-  See [Identities and verifiable credentials](identities_and_credentials.md).
+  The identity layer of the data space, where participants, their identifiers and the credentials that control access are managed. Access is decided by credentials, trusted lists and ODRL policies.  
+  See [Identities and verifiable credentials](identities_and_credentials.md), [Access control](access_control.md) and the [Custodial wallet](custodial_wallet.md).
+
+- <strong>Marketplace and onboarding</strong>   
+  The central catalogue where providers publish offers and consumers acquire access, and the portal where organisations request membership.  
+  See [Marketplace](marketplace.md) and [Onboarding](../getting_started/onboarding.md).
+
+- <strong>Participants and services</strong>   
+  Who is in the data space today and which services each participant publishes.  
+  See [Participants and services](participants_and_services.md).
+
+- <strong>Infrastructure and operations</strong>   
+  How the data space is deployed (Terraform on k3s), how networking and certificates work, the administration dashboard and troubleshooting.  
+  See [Deployment](deployment.md), [Network and certificates](network_and_certificates.md), [FDSC Dashboard](dashboard.md) and [Operations](operations.md).
 
 ### How to use this section?
 
-If you are new to PGTEC and want to understand its data space, a reasonable path is:
+The pages are grouped by audience:
 
-1. Read this introduction.  
-2. Review the [data space architecture](arquitecture.md) to see the key components and how they interact.  
-3. Dive into [identities and verifiable credentials](identities_and_credentials.md) if you are interested in access and trust.  
-4. Go to [Join data space](../getting_started/join_data_space.md) to see the planned steps for onboarding as a participant.
+- **I want to understand the data space**: read this introduction, the [architecture](arquitecture.md) and [Participants and services](participants_and_services.md).
+- **I want to use a service**: see [Getting credentials](keycloak.md), then [Data transaction](verifiable_credentials.md) for a command-line walk-through, or log in to a dashboard with a wallet or a digital certificate ([Custodial wallet](custodial_wallet.md)).
+- **I want to publish a service or data**: go to [Publishing offers](marketplace.md) and [Access control](access_control.md).
+- **I want to join as a participant**: follow [Join data space](../getting_started/join_data_space.md) and [Onboarding](../getting_started/onboarding.md).
+- **I am a citizen**: see [how to join as a citizen](https://onboarding.pgtec-vrain-dataspace.eu/ciudadania); no connector is needed.
+- **I administer the data space**: see [Participant onboarding](admin_portal_onboarding.md), [Deployment](deployment.md), [FDSC Dashboard](dashboard.md) and [Operations](operations.md).

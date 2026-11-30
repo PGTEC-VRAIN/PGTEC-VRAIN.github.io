@@ -22,7 +22,7 @@ This model enables the aggregation of **complete forecast time series** (e.g., h
 
 In the **PGTEC project**, it is used to:
 
-- Store **weather predictions** retrieved from different data sources such as AEMET, Open-Meteo, and Copernicus.  
+- Store **weather predictions** retrieved from different data sources such as AEMET and Open-Meteo.  
 - Provide these standardized forecasts as input for the **TETIS hydrological model**, ensuring that all variables share a common format and temporal alignment.  
 - Facilitate **interoperability** between APIs, Airflow workflows, and visualization dashboards.
 

@@ -24,6 +24,7 @@ For example, in:
 
 ```text
 did:web:example.com
+```
 
 ## did:web method
 The did:web method leverages existing web infrastructure, specifically HTTPS and Domain Name System (DNS), to create and resolve DIDs.
