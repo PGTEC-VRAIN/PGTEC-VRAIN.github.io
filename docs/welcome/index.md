@@ -78,7 +78,7 @@ Currently, PGTEC offers the following data related services in the data space:
 
 - **[Water4Cast](https://water4cast-dashboard-iiama.pgtec-vrain-dataspace.eu/):** An application developed by IIAMA designed to provide a visualization and decision-support system to predict variables and indicators relevant to the efficient management of water resource systems and river basins. The case study focuses on the Cuenca del Júcar, the main basin in the Valencian Community.
 
-- **[Hidris:](https://hidris-vrain.pgtec-vrain-dataspace.eu/)** A platform developed by VRAIN to simulate 2D floods (ANUGA) on a high-performance computing cluster, with a catalogue of terrain models and impact indicators. It can receive hydrographs from TETIS.
+- **[Hidris:](https://hidris-vrain.pgtec-vrain-dataspace.eu/)** A platform developed by VRAIN to simulate 2D floods (ANUGA), with a catalogue of terrain models and impact indicators. It can receive hydrographs from TETIS.
 
 - **[Nowcast:](https://nowcast-vrain.pgtec-vrain-dataspace.eu/)** Very short-term rainfall prediction that combines AEMET radar and rain gauges, AVAMET gauges and numerical models.
 

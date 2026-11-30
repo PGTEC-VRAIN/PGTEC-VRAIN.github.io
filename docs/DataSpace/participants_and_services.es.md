@@ -113,7 +113,7 @@ Roles de TETIS: `tetis_user` da acceso a las predicciones de los modelos meteoro
 
 | Servicio | Qué hace | URL |
 |---|---|---|
-| **Hidris** | Simulación 2D de inundaciones (ecuaciones de aguas someras con ANUGA) en un clúster de computación de altas prestaciones. Elección del terreno (modelo digital de 5 m de la Comunitat Valenciana, LiDAR de 50 cm), tormentas e hidrogramas de entrada (importables desde TETIS con «Send to Hidris»), resultados 2D/3D e indicadores de impacto (superficie inundada, edificios e infraestructuras críticas afectados). Rol `hidris_user`. | [hidris-vrain.pgtec-vrain-dataspace.eu](https://hidris-vrain.pgtec-vrain-dataspace.eu/) |
+| **Hidris** | Simulación 2D de inundaciones (ecuaciones de aguas someras con ANUGA). Elección del terreno (modelo digital de 5 m de la Comunitat Valenciana, LiDAR de 50 cm), tormentas e hidrogramas de entrada (importables desde TETIS con «Send to Hidris»), resultados 2D/3D e indicadores de impacto (superficie inundada, edificios e infraestructuras críticas afectados). Rol `hidris_user`. | [hidris-vrain.pgtec-vrain-dataspace.eu](https://hidris-vrain.pgtec-vrain-dataspace.eu/) |
 | **Nowcast** | Predicción de lluvia a muy corto plazo para la alerta temprana de inundaciones, combinando radar y pluviómetros de AEMET, pluviómetros de AVAMET y modelos numéricos; verificación continua con las observaciones; mapa interactivo y API REST y NGSI-LD. | [nowcast-vrain.pgtec-vrain-dataspace.eu](https://nowcast-vrain.pgtec-vrain-dataspace.eu/) |
 | **SmartFlow API** | Predicciones meteorológicas de varios modelos en un formato único. Acceso máquina a máquina con una `MachineCredential` o desde aplicaciones web con una `ServiceCredential`, ambas con el rol `smartflow_user`. Documentación Swagger en [smartflow-vrain.pgtec-vrain-dataspace.eu/docs](https://smartflow-vrain.pgtec-vrain-dataspace.eu/docs). | Web: [smartflow-vrain.pgtec-vrain-dataspace.eu/auth](https://smartflow-vrain.pgtec-vrain-dataspace.eu/auth)<br>API: `https://apisix-vrain.pgtec-vrain-dataspace.eu/smartflow/` |
 | **Servicio de MDT** | Catálogo, recortes y edición de modelos del terreno, con importación del terreno de 50 cm del IGN. Lo usa Hidris y se expone a otras aplicaciones con el rol `dem_user`. Actualmente solo está desplegado en el entorno de desarrollo. | a través de la pasarela de VRAIN |
@@ -144,7 +144,7 @@ Los servicios se combinan entre sí a través del propio espacio de datos:
      ▼         ▼         ▼
   TETIS     Nowcast   Water4Cast
      │
-     └──► Hidris (2D simulation, HPC)
+     └──► Hidris (2D simulation)
 ```
 
 ## Cuadros de mando y portales

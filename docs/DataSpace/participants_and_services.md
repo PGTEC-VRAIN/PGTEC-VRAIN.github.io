@@ -111,7 +111,7 @@ Roles of TETIS: `tetis_user` grants the weather-model forecasts (map, hydrograph
 
 | Service | What it does | URL |
 |---|---|---|
-| **Hidris** | 2D flood simulation (shallow-water equations with ANUGA) executed on a high-performance computing cluster. Choice of terrain (5 m digital terrain model of the Comunitat Valenciana, 50 cm LiDAR), storms and inflow hydrographs (importable from TETIS with "Send to Hidris"), 2D/3D results and impact indicators (flooded area, affected buildings and critical infrastructure). Role `hidris_user`. | [hidris-vrain.pgtec-vrain-dataspace.eu](https://hidris-vrain.pgtec-vrain-dataspace.eu/) |
+| **Hidris** | 2D flood simulation (shallow-water equations with ANUGA). Choice of terrain (5 m digital terrain model of the Comunitat Valenciana, 50 cm LiDAR), storms and inflow hydrographs (importable from TETIS with "Send to Hidris"), 2D/3D results and impact indicators (flooded area, affected buildings and critical infrastructure). Role `hidris_user`. | [hidris-vrain.pgtec-vrain-dataspace.eu](https://hidris-vrain.pgtec-vrain-dataspace.eu/) |
 | **Nowcast** | Very short-term rainfall prediction for early flood warning, combining AEMET radar and rain gauges, AVAMET gauges and numerical models; continuous verification against observations; interactive map, REST and NGSI-LD APIs. | [nowcast-vrain.pgtec-vrain-dataspace.eu](https://nowcast-vrain.pgtec-vrain-dataspace.eu/) |
 | **SmartFlow API** | Weather forecasts of several models in a single format. Machine-to-machine access with a `MachineCredential` or from web applications with a `ServiceCredential`, both with role `smartflow_user`. Swagger documentation at [smartflow-vrain.pgtec-vrain-dataspace.eu/docs](https://smartflow-vrain.pgtec-vrain-dataspace.eu/docs). | Web: [smartflow-vrain.pgtec-vrain-dataspace.eu/auth](https://smartflow-vrain.pgtec-vrain-dataspace.eu/auth)<br>API: `https://apisix-vrain.pgtec-vrain-dataspace.eu/smartflow/` |
 | **DEM service** | Terrain-model catalogue, clips and editing, with IGN 50 cm terrain import. Used by Hidris and exposed to other applications with role `dem_user`. Currently deployed in the development environment only. | via VRAIN's gateway |
@@ -142,7 +142,7 @@ Services combine with each other through the data space itself:
      ▼         ▼         ▼
   TETIS     Nowcast   Water4Cast
      │
-     └──► Hidris (2D simulation, HPC)
+     └──► Hidris (2D simulation)
 ```
 
 ## Dashboards and portals

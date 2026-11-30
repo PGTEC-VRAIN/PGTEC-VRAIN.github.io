@@ -78,7 +78,7 @@ Actualmente PGTEC ofrece en el espacio de datos los siguientes servicios:
 
 - **[Water4Cast](https://water4cast-dashboard-iiama.pgtec-vrain-dataspace.eu/):** Aplicación desarrollada por el IIAMA como sistema de visualización y apoyo a la decisión para predecir variables e indicadores relevantes en la gestión eficiente de sistemas de recursos hídricos y cuencas. El caso de estudio es la cuenca del Júcar, la principal de la Comunitat Valenciana.
 
-- **[Hidris:](https://hidris-vrain.pgtec-vrain-dataspace.eu/)** Plataforma desarrollada por VRAIN para simular inundaciones en 2D (ANUGA) en un clúster de computación de altas prestaciones, con un catálogo de modelos del terreno e indicadores de impacto. Puede recibir hidrogramas de TETIS.
+- **[Hidris:](https://hidris-vrain.pgtec-vrain-dataspace.eu/)** Plataforma desarrollada por VRAIN para simular inundaciones en 2D (ANUGA), con un catálogo de modelos del terreno e indicadores de impacto. Puede recibir hidrogramas de TETIS.
 
 - **[Nowcast:](https://nowcast-vrain.pgtec-vrain-dataspace.eu/)** Predicción de lluvia a muy corto plazo que combina el radar y los pluviómetros de AEMET, los pluviómetros de AVAMET y modelos numéricos.
 
